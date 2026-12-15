@@ -41,8 +41,8 @@ function saveProgress() {
   }
 }
 
-function recordActivity() {
-  const today = new Date().toISOString().slice(0, 10);
+function localDateKey(date) {\n  const y = date.getFullYear();\n  const m = String(date.getMonth() + 1).padStart(2, '0');\n  const d = String(date.getDate()).padStart(2, '0');\n  return `${y}-${m}-${d}`;\n}\n\nfunction recordActivity() {
+  const today = localDateKey(new Date());
   if (!state.progress.activityDates.includes(today)) {
     state.progress.activityDates.push(today);
   }
@@ -109,7 +109,7 @@ async function pullProgressFromCloud(uid) {
     const doc = await firestoreDb.collection('users').doc(uid).get();
     if (doc.exists) {
       const cloud = doc.data();
-      state.progress = { cards: cloud.cards || {}, problems: cloud.problems || {}, activityDates: cloud.activityDates || [] };
+      state.progress = {\n        ...loadProgress(),\n        ...cloud,\n        cards: cloud.cards || {},\n        problems: cloud.problems || {},\n        activityDates: cloud.activityDates || [],\n        mistakeTypes: cloud.mistakeTypes || {},\n        mistakeByProblem: cloud.mistakeByProblem || {}\n      };
     } else {
       // First time this account has signed in — seed the cloud with whatever's in this browser already.
       await firestoreDb.collection('users').doc(uid).set(state.progress);
@@ -170,7 +170,7 @@ async function loadData() {
   state.guide = guide;
 }
 
-function setView(view) {
+function renderLoadError(error) {\n  const app = document.getElementById('app');\n  if (!app) return;\n  app.innerHTML = `<section class="load-error"><h1>Study content could not load</h1><p>${String(error?.message || error || 'Unknown loading error').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p><p>Check that the JSON files are available beside index.html, then retry.</p><button class="btn primary" id="retry-load">Retry loading</button></section>`;\n  document.getElementById('retry-load').addEventListener('click', () => {\n    app.innerHTML = '<p class="loading-state">Loading your study materials…</p>';\n    loadData().then(render).catch(renderLoadError);\n  });\n}\n\nfunction setView(view) {
   state.view = view;
   state.session = null;
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
@@ -366,7 +366,7 @@ function renderFlashcardSession() {
     <div class="card-stage">
       <div class="flashcard" style="--accent:${t.color}" id="flip-target">
         <div class="eyebrow">${s.flipped ? 'Answer' : 'Question'}</div>
-        <div class="content">${s.flipped ? card.back : card.front}</div>
+        <div class="content">${escapeHtml(s.flipped ? card.back : card.front)}</div>
         <div class="hint">tap to flip</div>
       </div>
     </div>
@@ -555,7 +555,7 @@ function answerProblem(prob, chosenIndex) {
   });
 }
 
-function renderMath(text) {
+function escapeHtml(value) {\n  return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');\n}\n\nfunction renderMath(text) {
   if (!text) return '';
   const parts = String(text).split(/(\$[^$]+\$)/g);
   const html = parts.map(part => {
@@ -702,10 +702,10 @@ function computeStreak() {
   let streak = 0;
   let cursor = new Date(today);
   // allow the streak to still count if today has no activity yet, starting from yesterday
-  if (!dates.has(cursor.toISOString().slice(0, 10))) {
+  if (!dates.has(localDateKey(cursor))) {
     cursor.setDate(cursor.getDate() - 1);
   }
-  while (dates.has(cursor.toISOString().slice(0, 10))) {
+  while (dates.has(localDateKey(cursor))) {
     streak += 1;
     cursor.setDate(cursor.getDate() - 1);
   }
@@ -743,7 +743,7 @@ function renderProgressHub(app) {
   `;
 
   // Build per-topic stats and recommendations
-  const topicStats = state.topics.map(t => {
+  const progressTopics = state.topics.slice();\n  if (!progressTopics.some(t => t.id === 'mixed')) progressTopics.push({ id: 'mixed', name: 'Mixed PE', color: '#6B8494', description: 'Cross-topic practice' });\n  const topicStats = progressTopics.map(t => {
     const cardsInTopic = state.flashcards.filter(c => c.topic === t.id);
     const masteredInTopic = cardsInTopic.filter(c => (state.progress.cards[c.id]?.box || 0) >= 3).length;
     const cardPct = cardsInTopic.length ? Math.round((masteredInTopic / cardsInTopic.length) * 100) : 0;
