@@ -23,21 +23,35 @@ Your app will be live at `https://<your-username>.github.io/pe-env-study-bench/`
 
 If you'd rather keep it private, GitHub Pages works on private repos too if you're on a paid plan; otherwise just use it locally, or make the repo private and skip Pages.
 
+## Alignment with the current NCEES exam specifications
+
+The NCEES PE Environmental specifications effective April 2026 organize the exam into six knowledge areas: Water (19–29 questions), Solid and Hazardous Waste (11–17), Sustainability (7–11), Air (13–20), Site Assessment and Remediation (13–20), and Environmental and Occupational Health (7–11). See the [official NCEES specifications](https://ncees.org/exams/pe-exam/environmental/).
+
+Study Bench currently organizes its materials into eight course-based topics plus Mixed PE practice. That organization is useful for learning, but it is not a one-to-one copy of the current NCEES blueprint. In particular:
+- **Sustainability is a coverage gap:** the current guide, flashcards, and problem bank do not contain a dedicated Sustainability unit.
+- **Air and Solid/Hazardous Waste are combined for study navigation** even though NCEES lists them as separate knowledge areas.
+- **Water Resources, Water Treatment, and Wastewater are separate study topics** but all fall within NCEES's broader Water area.
+- **Project Management & Economics is a supporting, cross-cutting study topic**, not a separate named NCEES knowledge area.
+
+The current bank is also multiple-choice practice, not a full exam simulator. NCEES identifies alternative item types in addition to multiple-choice questions, and the exam uses both SI and U.S. customary units. Study Bench does not yet provide alternative-item practice or a timed 80-question simulation. Use the NCEES specification and supplied reference materials as the authority for exam scope and format.
+
 ## Content
+
+Current repository counts: **298 flashcards**, **178 practice questions**, and **8 study-guide sections**. Mixed PE is a cross-topic problem set and does not currently have a separate guide or flashcard deck.
 Flashcards and problem sets are organized around the 8 folders from your course structure: Environmental Basics, Air and Solid Waste, Water Resources, Water Treatment, Wastewater, Site Assessment & Remediation, Environmental Health & Safety, and Project Management/Economics/Data Management.
 
-- **228 flashcards** — originally-written cards covering your course concepts, cards built from your own Quizlet study sets, and cards mined from the concepts covered in your Live Course folder (DNAPL/LNAPL, remediation technology types, Reynolds number, orifice discharge, Phase I/II ESA specifics, and more) — not copied text, just the underlying ideas rewritten fresh.
-- **147 problems** across three difficulty levels (easy/medium/hard), each with a **Hint** button and a full step-by-step walkthrough after you answer. Every numeric answer was computed and cross-checked programmatically.
+- **298 flashcards** — originally-written cards covering your course concepts, cards built from your own Quizlet study sets, and cards mined from the concepts covered in your Live Course folder (DNAPL/LNAPL, remediation technology types, Reynolds number, orifice discharge, Phase I/II ESA specifics, and more) — not copied text, just the underlying ideas rewritten fresh.
+- **178 problems** across three difficulty levels (easy/medium/hard), each with a **Hint** button and a full step-by-step walkthrough after you answer. Question content is maintained in JSON files and should be independently checked before relying on it for exam preparation.
 - Use the **Difficulty** and **Topic** filters together on the Problem Sets tab to target practice.
 
 ## Design
-Bright, clean, professional look with your initials as the header mark. Color tokens live at the top of `styles.css` (`:root`) — change `--slate` to re-theme the header/buttons, or edit each topic's `color` in `data/topics.json` to re-theme that topic's accent everywhere (cards, flashcards, problem eyebrows, guide headings, progress bars all pull from the same value). Fonts: Space Grotesk (headings), Inter (body), IBM Plex Mono (data/formulas) — all loaded from Google Fonts in `index.html`.
+Bright, clean, professional look with your initials as the header mark. Color tokens live at the top of `styles.css` (`:root`) — change `--slate` to re-theme the header/buttons, or edit each topic's `color` in `topics.json` to re-theme that topic's accent everywhere (cards, flashcards, problem eyebrows, guide headings, progress bars all pull from the same value). Fonts: Space Grotesk (headings), Inter (body), IBM Plex Mono (data/formulas) — all loaded from Google Fonts in `index.html`.
 
 ## Progress dashboard
-The **Progress** tab tracks flashcard mastery %, quiz accuracy % (per topic, and by difficulty under the hood), a day streak, and total days studied — all from your local browser storage, nothing sent anywhere. It also surfaces simple recommendations: topics under 70% quiz accuracy (with at least 3 attempts) get flagged, as do topics you haven't tried any problems in yet.
+The **Progress** tab tracks flashcard mastery %, quiz accuracy % (including Mixed PE), a day streak, and total days studied. Progress is stored in local browser storage; if Firebase is configured, it can also sync to the signed-in user's private record. It also surfaces simple recommendations: topics under 70% quiz accuracy (with at least 3 attempts) get flagged, as do topics you haven't tried any problems in yet.
 
 ## Study Guide
-A long-form, section-by-section guide for each topic (roughly 1,000-1,700 words per topic, ~10,400 words total) — concepts, the principles behind them, real-world application, and exam strategy, not just a formula list. Each topic opens with an "On this page" jump-nav built automatically from its `## ` section headings, so you can read straight through or jump to a specific part. Meant to be read in a sitting, not drilled like flashcards. To edit, open `data/guide.json` — each key is a topic id; use `## Section Name` for a navigable top-level section and `### Subheading` for a smaller breakdown within one (supports `**bold**` and `- bullet` lists too).
+A long-form, section-by-section guide for each topic (roughly 1,000-1,700 words per topic, ~10,400 words total) — concepts, the principles behind them, real-world application, and exam strategy, not just a formula list. Each topic opens with an "On this page" jump-nav built automatically from its `## ` section headings, so you can read straight through or jump to a specific part. Meant to be read in a sitting, not drilled like flashcards. To edit, open `guide.json` — each key is a topic id; use `## Section Name` for a navigable top-level section and `### Subheading` for a smaller breakdown within one (supports `**bold**` and `- bullet` lists too).
 
 ## Multi-user sync (study group)
 By default, progress is saved per-browser (localStorage) — fine for one person on one device, but it won't follow anyone across devices or separate multiple people sharing a link. To get real per-person, cross-device progress tracking for you and your study group, set up a free Firebase project (Google's backend-as-a-service — the free tier comfortably covers a small study group: 50,000 reads and 20,000 writes per day).
@@ -85,11 +99,11 @@ That's it. Once live, a **"Sign in to sync progress"** button appears in the hea
 If you never do this setup, the app works exactly as before — local-only, no sign-in button shown.
 
 ## Adding your own content
-Everything lives in three JSON files under `data/` — no code changes needed:
+Everything lives in four JSON files in the repository root — no code changes needed:
 
-- **`data/topics.json`** — the six exam-spec areas (Water, Air, Solid & Hazardous Waste, Site Assessment & Remediation, EHS, Associated Engineering Principles). Edit `color` per topic if you want.
-- **`data/flashcards.json`** — array of `{ id, topic, front, back }`. `id` just needs to be unique. `topic` must match a topic `id`.
-- **`data/problems.json`** — array of `{ id, topic, question, choices[], answerIndex, explanation }`.
+- **`topics.json`** — the eight study areas (Water, Air, Solid & Hazardous Waste, Site Assessment & Remediation, EHS, Associated Engineering Principles). Edit `color` per topic if you want.
+- **`flashcards.json`** — array of `{ id, topic, front, back }`. `id` just needs to be unique. `topic` must match a topic `id`.
+- **`problems.json`** — array of `{ id, topic, question, choices[], answerIndex, explanation }`.
 
 Just append new objects to the arrays and refresh the page.
 
@@ -101,10 +115,10 @@ I didn't pull content from the PDFs in your "PE Exam Prep" Drive folder (the NCE
 The fix is easy: when you build out your own cards, **write them in your own words** from what you've studied, rather than pasting handbook text. Formulas, definitions, and facts themselves aren't copyrightable — only NCEES's/School of PE's specific wording and layout are — so a card like "Darcy's Law: Q = -KA(dh/dl)" is totally fine; a paragraph lifted verbatim from the handbook isn't.
 
 ## Step-by-step walkthroughs
-Any problem with a `steps` array (see `data/problems.json`) gets a "Show step-by-step walkthrough" button after you answer — it reveals the reasoning one basic step at a time (what formula to use, why, the arithmetic, a sanity check). To add walkthroughs to your own problems, give them a `steps` array of `{ "title": "...", "detail": "..." }` objects.
+Any problem with a `steps` array (see `problems.json`) gets a "Show step-by-step walkthrough" button after you answer — it reveals the reasoning one basic step at a time (what formula to use, why, the arithmetic, a sanity check). To add walkthroughs to your own problems, give them a `steps` array of `{ "title": "...", "detail": "..." }` objects.
 
 ## Importing from Quizlet
-Flashcards tab → **Import from Quizlet**. On Quizlet's website (not the app): open your set → ⋯ menu → **Export** → set "between term and definition" to comma and "between cards" to new line → **Copy text** → paste into the import box, pick a topic, and add. Imported cards are stored in your browser (`localStorage`, key `pe-study-custom-cards-v1`) alongside the built-in ones. To make them permanent (so they survive clearing browser data, or show up if you redeploy), copy them into `data/flashcards.json` — open your browser's dev console and run `localStorage.getItem('pe-study-custom-cards-v1')` to get the JSON to paste in.
+Flashcards tab → **Import from Quizlet**. On Quizlet's website (not the app): open your set → ⋯ menu → **Export** → set "between term and definition" to comma and "between cards" to new line → **Copy text** → paste into the import box, pick a topic, and add. Imported cards are stored in your browser (`localStorage`, key `pe-study-custom-cards-v1`) alongside the built-in ones. To make them permanent (so they survive clearing browser data, or show up if you redeploy), copy them into `flashcards.json` — open your browser's dev console and run `localStorage.getItem('pe-study-custom-cards-v1')` to get the JSON to paste in.
 
 ## Progress tracking
 Flashcard progress uses a simple 5-box leitner system stored in your browser's `localStorage` (key `pe-study-progress-v1`) — cards you get right move to a higher box and come back less often; cards you miss reset to box 0. This is per-browser, not synced anywhere.

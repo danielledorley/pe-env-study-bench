@@ -1,6 +1,6 @@
 import json, math, re
 from pathlib import Path
-D=json.loads(Path('/mnt/data/problems_upgraded.json').read_text())
+D=json.loads((Path(__file__).resolve().parent / 'problems.json').read_text())
 
 # This verifier independently recomputes each quantitative problem from the numerical givens.
 # It does not read the explanation text to obtain the answer.  For conceptual questions,
@@ -167,6 +167,36 @@ def calc(x):
  if id=='lc-wr-p2':
   A=math.pi*(2/12)**2/4; v=math.sqrt(2*32.2*9); return .61*A*v
  if id=='wr-manometer-h1': return 10+846/144-62.4*2/144
+ if id=='mix-001': return 4/(math.pi*1**2/4)
+ if id=='mix-002': return .50/2.0
+ if id=='mix-003': return 8.34*3.0*25
+ if id=='mix-004': return (122-110)/2000
+ if id=='mix-005': return 40*.005/.25
+ if id=='mix-006': return None
+ if id=='mix-007': return (120000-20000)/10
+ if id=='mix-008': return (10*2+2*6)/8
+ if id=='mix-009': return .65*2.0*40
+ if id=='mix-010': return 2.5/5000
+ if id=='mix-011': return 1+(1.6/.40)*.80
+ if id=='mix-012': return 100/.80
+ if id=='mix-013': return 150-60
+ if id=='mix-014': return 50000/(1.06**5)
+ if id=='mix-015': return 6.0
+ if id=='mix-016': return (4,75)
+ if id=='mix-017': return None
+ if id=='mix-018': return None
+ if id=='mix-019': return 80/(20*2)
+ if id=='mix-020': return 90000/(50-20)
+ if id=='mix-021': return 1.5/3.0
+ if id=='mix-022': return 10+(62.4*2)/144-(846*1)/144
+ if id=='mix-023': return 1.49/.030*1.5**(2/3)*.0025**.5
+ if id=='mix-024': return 25*.004*1200
+ if id=='mix-025': return 8.34*2.0*15
+ if id=='mix-026': return (18*1+6*3+0*4)/8
+ if id=='mix-027': return 75000/(1.08**3)
+ if id=='mix-028': return 1.2/3.6*24
+ if id=='mix-029': return None
+ if id=='mix-030': return 80*.5**(8/4)
  raise KeyError(id)
 
 def extract_values(s):
@@ -193,9 +223,12 @@ for x in D:
     expected=c if isinstance(c,tuple) else (c,)
     choice=x['choices'][x['answerIndex']]
     got=extract_values(choice)
+    explanation_values = extract_values(x.get('explanation', ''))
     for ev in expected:
         if not got or min(abs(n-ev)/max(abs(ev),1e-12) for n in got)>0.03:
-            errors.append((x['id'],ev,choice,got))
+            errors.append((x['id'], 'selected-choice mismatch', ev, choice, got))
+        if not explanation_values or min(abs(n-ev)/max(abs(ev),1e-12) for n in explanation_values)>0.03:
+            errors.append((x['id'], 'explanation mismatch', ev, x.get('explanation', ''), explanation_values))
 
 print('Quantitative problems independently recomputed:',qcount)
 print('Conceptual-only problems:',len(D)-qcount)
@@ -205,3 +238,64 @@ if errors:
     raise SystemExit(1)
 else:
     print('All recomputed numeric answers match their selected choices within 3%.')
+
+# Structural and cross-file checks for the live app data.
+topics = json.loads((Path(__file__).resolve().parent / "topics.json").read_text())
+cards = json.loads((Path(__file__).resolve().parent / "flashcards.json").read_text())
+guide = json.loads((Path(__file__).resolve().parent / "guide.json").read_text())
+topic_ids = {t["id"] for t in topics}
+problem_ids = [p.get("id") for p in D]
+card_ids = [c.get("id") for c in cards]
+structural_errors = []
+if len(problem_ids) != len(set(problem_ids)):
+    structural_errors.append("Duplicate problem IDs.")
+if len(card_ids) != len(set(card_ids)):
+    structural_errors.append("Duplicate flashcard IDs.")
+for p in D:
+    pid = p.get("id", "<missing-id>")
+    for field in ("topic", "difficulty", "question", "choices", "answerIndex", "explanation"):
+        if field not in p:
+            structural_errors.append(f"{pid}: missing {field}.")
+    if p.get("topic") not in topic_ids and p.get("topic") != "mixed":
+        structural_errors.append(f"{pid}: topic is not defined in topics.json.")
+    choices = p.get("choices", [])
+    idx = p.get("answerIndex")
+    if len(choices) != 4:
+        structural_errors.append(f"{pid}: expected 4 answer choices, found {len(choices)}.")
+    if len(choices) != len(set(choices)):
+        structural_errors.append(f"{pid}: duplicate answer choice text.")
+    if not isinstance(idx, int) or not 0 <= idx < len(choices):
+        structural_errors.append(f"{pid}: invalid answerIndex.")
+    if any(re.search(r"\bwrong\s*:", str(c), re.I) for c in choices):
+        structural_errors.append(f"{pid}: answer choice contains an editorial 'wrong:' label.")
+    combined = (p.get("explanation", "") + " " +
+                " ".join(s.get("detail", "") for s in p.get("steps", [])))
+    if "The key relationship here is" in combined or "Wait:" in combined:
+        structural_errors.append(f"{pid}: leftover walkthrough editing text.")
+for c in cards:
+    if c.get("topic") not in topic_ids:
+        structural_errors.append(f"{c.get('id','<missing-id>')}: flashcard topic is not defined.")
+    if not c.get("front") or not c.get("back"):
+        structural_errors.append(f"{c.get('id','<missing-id>')}: flashcard front/back is missing.")
+if set(guide) != topic_ids:
+    structural_errors.append("Guide section IDs do not match topic IDs.")
+# Static app wiring checks: every local file referenced by the page must exist.
+root = Path(__file__).resolve().parent
+html = (root / "index.html").read_text(encoding="utf-8")
+for asset in ("styles.css", "firebase-config.js", "app.js", "topics.json", "flashcards.json", "problems.json", "guide.json"):
+    if not (root / asset).is_file():
+        structural_errors.append(f"Missing app asset: {asset}.")
+if "fetch('data/" in (root / "app.js").read_text(encoding="utf-8"):
+    structural_errors.append("app.js still points to a nonexistent data/ directory.")
+if 'href="styles.css"' in html and not (root / "styles.css").is_file():
+    structural_errors.append("index.html references a missing stylesheet.")
+if "228 flashcards" in (root / "README.md").read_text(encoding="utf-8") or "147 problems" in (root / "README.md").read_text(encoding="utf-8"):
+    structural_errors.append("README content counts are stale.")
+
+print("Flashcards:", len(cards), "| Topics:", len(topics), "| Guide sections:", len(guide))
+if structural_errors:
+    print("STRUCTURAL / APP ERRORS")
+    for e in structural_errors:
+        print(" -", e)
+    raise SystemExit(1)
+print("All numerical, structural, cross-file, and app-wiring checks passed.")

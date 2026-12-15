@@ -41,8 +41,15 @@ function saveProgress() {
   }
 }
 
+function localDateKey(date) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
 function recordActivity() {
-  const today = new Date().toISOString().slice(0, 10);
+  const today = localDateKey(new Date());
   if (!state.progress.activityDates.includes(today)) {
     state.progress.activityDates.push(today);
   }
@@ -109,7 +116,15 @@ async function pullProgressFromCloud(uid) {
     const doc = await firestoreDb.collection('users').doc(uid).get();
     if (doc.exists) {
       const cloud = doc.data();
-      state.progress = { cards: cloud.cards || {}, problems: cloud.problems || {}, activityDates: cloud.activityDates || [] };
+      state.progress = {
+        ...loadProgress(),
+        ...cloud,
+        cards: cloud.cards || {},
+        problems: cloud.problems || {},
+        activityDates: cloud.activityDates || [],
+        mistakeTypes: cloud.mistakeTypes || {},
+        mistakeByProblem: cloud.mistakeByProblem || {}
+      };
     } else {
       // First time this account has signed in — seed the cloud with whatever's in this browser already.
       await firestoreDb.collection('users').doc(uid).set(state.progress);
@@ -158,16 +173,36 @@ function renderAuthArea() {
 }
 
 async function loadData() {
+  async function loadJson(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+    return response.json();
+  }
   const [topics, flashcards, problems, guide] = await Promise.all([
-    fetch('data/topics.json').then(r => r.json()),
-    fetch('data/flashcards.json').then(r => r.json()),
-    fetch('data/problems.json').then(r => r.json()),
-    fetch('data/guide.json').then(r => r.json()),
+    loadJson('topics.json'),
+    loadJson('flashcards.json'),
+    loadJson('problems.json'),
+    loadJson('guide.json'),
   ]);
+  if (!Array.isArray(topics) || !Array.isArray(flashcards) || !Array.isArray(problems) || !guide || typeof guide !== 'object') {
+    throw new Error('Study data is present but has an unexpected format.');
+  }
   state.topics = topics;
   state.flashcards = flashcards.concat(loadCustomCards());
   state.problems = problems;
   state.guide = guide;
+}
+
+function renderLoadError(error) {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const message = String(error?.message || error || 'Unknown loading error')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  app.innerHTML = `<section class="load-error"><h1>Study content could not load</h1><p>${message}</p><p>Check that the JSON files are available beside index.html, then retry.</p><button class="btn primary" id="retry-load">Retry loading</button></section>`;
+  document.getElementById('retry-load').addEventListener('click', () => {
+    app.innerHTML = '<p class="loading-state">Loading your study materials…</p>';
+    loadData().then(render).catch(renderLoadError);
+  });
 }
 
 function setView(view) {
@@ -196,7 +231,7 @@ function renderHome(app) {
   const cardsDue = countDueCards();
   app.innerHTML = `
     <h1 class="hero">Study Bench</h1>
-    <p class="hero-sub">Flashcards and problem sets for the PE Environmental exam, organized by NCEES exam-spec area. ${cardsDue} card${cardsDue === 1 ? '' : 's'} due for review today.</p>
+    <p class="hero-sub">Flashcards and problem sets for the PE Environmental exam, organized by study topic, with a mixed practice set. ${cardsDue} card${cardsDue === 1 ? '' : 's'} due for review today.</p>
     <div class="topic-grid">
       ${state.topics.map(t => renderTopicCard(t)).join('')}
     </div>
@@ -366,7 +401,7 @@ function renderFlashcardSession() {
     <div class="card-stage">
       <div class="flashcard" style="--accent:${t.color}" id="flip-target">
         <div class="eyebrow">${s.flipped ? 'Answer' : 'Question'}</div>
-        <div class="content">${s.flipped ? card.back : card.front}</div>
+        <div class="content">${escapeHtml(s.flipped ? card.back : card.front)}</div>
         <div class="hint">tap to flip</div>
       </div>
     </div>
@@ -555,6 +590,10 @@ function answerProblem(prob, chosenIndex) {
   });
 }
 
+function escapeHtml(value) {
+  return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
 function renderMath(text) {
   if (!text) return '';
   const parts = String(text).split(/(\$[^$]+\$)/g);
@@ -702,10 +741,10 @@ function computeStreak() {
   let streak = 0;
   let cursor = new Date(today);
   // allow the streak to still count if today has no activity yet, starting from yesterday
-  if (!dates.has(cursor.toISOString().slice(0, 10))) {
+  if (!dates.has(localDateKey(cursor))) {
     cursor.setDate(cursor.getDate() - 1);
   }
-  while (dates.has(cursor.toISOString().slice(0, 10))) {
+  while (dates.has(localDateKey(cursor))) {
     streak += 1;
     cursor.setDate(cursor.getDate() - 1);
   }
@@ -718,9 +757,11 @@ function renderProgressHub(app) {
   const masteredCards = Object.values(state.progress.cards).filter(c => c.box >= 3).length;
 
   let totalAttempted = 0, totalCorrect = 0;
-  state.topics.forEach(t => {
-    const byDiff = state.progress.problems[t.id] || {};
-    Object.values(byDiff).forEach(d => { totalAttempted += d.attempted; totalCorrect += d.correct; });
+  Object.values(state.progress.problems || {}).forEach(byDiff => {
+    Object.values(byDiff || {}).forEach(d => {
+      totalAttempted += Number(d.attempted || 0);
+      totalCorrect += Number(d.correct || 0);
+    });
   });
   const overallAccuracy = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : null;
   const streak = computeStreak();
@@ -743,7 +784,11 @@ function renderProgressHub(app) {
   `;
 
   // Build per-topic stats and recommendations
-  const topicStats = state.topics.map(t => {
+  const progressTopics = state.topics.slice();
+  if (!progressTopics.some(t => t.id === 'mixed')) {
+    progressTopics.push({ id: 'mixed', name: 'Mixed PE', color: '#6B8494', description: 'Cross-topic practice' });
+  }
+  const topicStats = progressTopics.map(t => {
     const cardsInTopic = state.flashcards.filter(c => c.topic === t.id);
     const masteredInTopic = cardsInTopic.filter(c => (state.progress.cards[c.id]?.box || 0) >= 3).length;
     const cardPct = cardsInTopic.length ? Math.round((masteredInTopic / cardsInTopic.length) * 100) : 0;
@@ -818,4 +863,5 @@ function renderSyncBannerHtml() {
 
 /* ---------- INIT ---------- */
 initAuth();
-loadData().then(render);
+document.getElementById('app').innerHTML = '<p class="loading-state">Loading your study materials…</p>';
+loadData().then(render).catch(renderLoadError);

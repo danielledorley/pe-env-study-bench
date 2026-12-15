@@ -1,3 +1,28 @@
-Quantitative problems independently recomputed: 147
-Conceptual-only problems: 1
-All recomputed numeric answers match their selected choices within 3%.
+Validation run summary
+
+Problems: 178
+Quantitative problems independently recomputed: 173
+Conceptual-only problems structurally checked: 5
+Flashcards: 298
+Study-guide sections: 8
+Course topics: 8
+
+Checks passed:
+- Selected answer values match independent calculations within 3% tolerance.
+- Written explanations contain the independently calculated result within 3% tolerance.
+- Problem and flashcard IDs are unique.
+- Each problem has four choices and a valid answerIndex.
+- No duplicate answer-choice text or editorial "wrong:" labels remain.
+- Problem and flashcard topic references are valid.
+- Study-guide sections match the eight course topics.
+- No leftover walkthrough template phrases remain.
+- Required local app assets exist and app.js uses the correct root-level JSON paths.
+- JavaScript syntax check: node --check app.js.
+- Python validator: python verify_problems.py.
+
+Current remaining content gaps:
+- No dedicated Sustainability study guide, flashcards, or practice problems.
+- No alternative-item question types.
+- No timed 80-question exam simulation.
+
+This is an automated numerical and structural validation record, not a certification of every conceptual statement or regulation.

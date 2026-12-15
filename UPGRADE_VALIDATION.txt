@@ -1,37 +1,48 @@
-PE Environmental Study App — full content upgrade validation
+PE Environmental Study Bench — audit and validation record
 
-Updated resources:
-- data/problems.json: 178 problems total (148 original IDs upgraded + 30 new mixed-topic problems)
-- data/flashcards.json: 298 cards total (228 original + 70 new recognition/unit/compare/trap/formula-recognition cards)
-- data/guide.json: all 8 topic guides expanded with recognition cues, formula-use sheet, traps, comparisons, mixed-practice strategy, and miss classification guidance
-- app.js: added Mixed PE mode and incorrect-answer miss classification with progress summary
+Live app files (stored in the repository root):
+- problems.json: 178 practice questions across eight course topics plus Mixed PE.
+- flashcards.json: 298 flashcards across the eight course topics.
+- guide.json: eight study-guide sections.
+- topics.json: topic metadata required by the home page and progress dashboard.
+- styles.css: responsive stylesheet required by index.html.
 
-Structural checks
-- All JSON files parse successfully.
-- All 178 problem IDs are unique; the original 148 IDs are preserved.
-- Every problem has concept, steps, shortcut, and gotcha.
-- Every choice set is unique and every answerIndex is valid.
-- Existing SVG diagram remains well-formed.
-- Mixed problems use topic='mixed' and are available through the dedicated Mixed PE filter.
-- Mixed question/concept fields do not name the solution formula/law/equation.
-- app.js passes Node syntax validation.
+Application repairs in this audit:
+- app.js now loads the root-level JSON files that actually exist in the repository.
+- index.html and the footer now reference the current root-level asset layout.
+- A loading error and retry state are shown if a study-data request fails.
+- Mixed PE attempts are included in progress totals and topic breakdowns.
+- Cloud progress loading retains mistake classification fields.
+- Study streaks use local calendar dates.
+- Imported flashcard text is escaped before insertion into the page.
+- The missing topics.json and styles.css assets have been restored.
 
-Numeric verification
-- The original verification script independently recomputes the 147 quantitative original problems.
-- 1 original problem is conceptual-only.
-- All 147 original recomputed answers match their selected choices within 3%.
-- Mixed set numeric answers were independently checked during final validation; conceptual mixed questions were checked structurally.
+Study-content corrections:
+- Manning's U.S. customary coefficient is stated as 1.49; SI uses 1.0 with compatible SI units.
+- mix-022 manometer answer corrected to approximately 5.0 psi.
+- mix-023 Manning velocity corrected to approximately 3.25 ft/s.
+- mix-027 present worth corrected to approximately $59,525.
+- b-gas-h1 comparison step corrected to compare 61.5 L against the 65 L capacity.
+- wt-det-m1 explanation clarified to 1,396 seconds = 23.3 minutes.
+- aw-eff-m2 equality with the permit cap is described accurately.
+- Duplicate answer options and editorial wrong-answer labels were removed.
+- Redundant walkthrough template phrases were removed.
 
-Content additions
-- Problem-recognition cues
-- Formula sheet organized by when to use / inputs / output / trap
-- PE traps section
-- Compare/contrast boundaries
-- 30 mixed-topic recognition problems, 8 easy / 12 medium / 10 hard
-- Flashcards for recognition, units/constants, comparisons, traps, and formula recognition
-- Alkalinity card clarified to include hydroxide/bicarbonate/carbonate context
-- Miss classification: concept, method, units, arithmetic, misread, setup, careless
+Current NCEES alignment:
+- Guide introductions now reflect the PE Environmental specifications effective April 2026.
+- The current NCEES blueprint has six knowledge areas: Water (19–29), Solid and Hazardous Waste (11–17), Sustainability (7–11), Air (13–20), Site Assessment and Remediation (13–20), and Environmental and Occupational Health (7–11).
+- Sustainability is a documented content gap: no dedicated guide, flashcards, or problems currently exist.
+- Air and Solid/Hazardous Waste are separate NCEES areas, although grouped together in this app's course navigation.
+- Water Resources, Water Treatment, and Wastewater are study subdivisions within NCEES's Water area.
+- Project Management & Economics is cross-cutting, not a separate named NCEES area.
+- The app has multiple-choice practice only; it does not yet support alternative item types or a timed 80-question exam simulation.
 
-Source corrections retained from prior upgrade
-- b-gas-m2 corrected to 694 mg.
-- b-gas-h1 corrected to 61.5 L and fits the 65 L capacity.
+Automated validation:
+- 173 quantitative questions are independently recomputed from their numerical givens and checked against both the selected answer choice and written explanation, within 3% rounding tolerance.
+- Five conceptual questions are structurally validated rather than numerically recomputed.
+- Structural checks cover required fields, unique IDs, valid answer indexes, four answer choices per problem, duplicate choices, topic consistency, flashcard content, guide/topic alignment, and leftover authoring artifacts.
+- App-wiring checks confirm required local assets exist and app.js does not reference the missing data/ directory.
+- GitHub Actions runs node --check app.js and python verify_problems.py on pushes and pull requests.
+
+Scope note:
+Passing these automated checks does not certify every conceptual statement, regulation, or design criterion in the study guides. The NCEES specifications and current official reference materials remain authoritative. The Sustainability coverage gap and alternative-item practice gap are intentionally recorded rather than silently filled with unreviewed material.

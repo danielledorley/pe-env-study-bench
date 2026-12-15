@@ -16,11 +16,11 @@
     "steps": [
       {
         "title": "Convert mass to moles",
-        "detail": "n = 2.0 g / 32 g/mol = 0.0625 mol. The key relationship here is $n=m/MW$."
+        "detail": "n = 2.0 g / 32 g/mol = 0.0625 mol."
       },
       {
         "title": "Solve for V",
-        "detail": "V = nRT/P = 0.0625 x 0.08206 x 293 / 1. The key relationship here is $PV=nRT$."
+        "detail": "V = nRT/P = 0.0625 x 0.08206 x 293 / 1."
       },
       {
         "title": "Answer",
@@ -48,11 +48,11 @@
     "steps": [
       {
         "title": "Convert mass to moles",
-        "detail": "n = 12.5/44 = 0.284 mol. The key relationship here is $n=m/MW$."
+        "detail": "n = 12.5/44 = 0.284 mol."
       },
       {
         "title": "Solve for V",
-        "detail": "V = nRT/P. The key relationship here is $PV=nRT$."
+        "detail": "V = nRT/P."
       },
       {
         "title": "Answer",
@@ -80,15 +80,15 @@
     "steps": [
       {
         "title": "Identify the relationship needed",
-        "detail": "You have n, T, V and need P - rearrange the gas law for pressure. The key relationship here is $PV=nRT$."
+        "detail": "You have n, T, V and need P - rearrange the gas law for pressure."
       },
       {
         "title": "Solve",
-        "detail": "P = nRT/V = 3.2 x 0.08206 x 298 / 8.5. The key relationship here is $PV=nRT$."
+        "detail": "P = nRT/V = 3.2 x 0.08206 x 298 / 8.5."
       },
       {
         "title": "Compare to the limit",
-        "detail": "9.21 atm is below 15 atm. The key relationship here is $PV=nRT$."
+        "detail": "9.21 atm is below 15 atm."
       },
       {
         "title": "Answer",
@@ -116,15 +116,15 @@
     "steps": [
       {
         "title": "Convert volume to liters",
-        "detail": "500 mL = 0.5 L. The key relationship here is $PV=nRT$."
+        "detail": "500 mL = 0.5 L."
       },
       {
         "title": "Solve for moles",
-        "detail": "n = PV/RT = (1.2 atm)(0.5 L) / (0.08206)(295 K). The key relationship here is $n=m/MW$."
+        "detail": "n = PV/RT = (1.2 atm)(0.5 L) / (0.08206)(295 K)."
       },
       {
         "title": "Convert moles to mass",
-        "detail": "mass (g) = n x MW; convert to mg by x1000. The key relationship here is $n=m/MW$."
+        "detail": "mass (g) = n x MW; convert to mg by x1000."
       },
       {
         "title": "Answer",
@@ -151,24 +151,24 @@
     "explanation": "T = (80.3-32)/1.8+273.15 = 300 K. n=5/2=2.5 mol. V=nRT/P=2.5x0.08206x300/1=61.5 L, which is below the 65 L capacity.",
     "steps": [
       {
-        "title": "Convert temperature to Kelvin first",
-        "detail": "T = (80.3-32)/1.8 + 273.15 = 300 K - this step is easy to skip and is the whole trap here. The key relationship here is $PV=nRT$."
+        "title": "Convert temperature to Kelvin",
+        "detail": "T=(80.3−32)/1.8+273.15≈300 K. Use absolute temperature in the ideal gas law."
       },
       {
-        "title": "Convert mass to moles",
-        "detail": "n = 5.0/2 = 2.5 mol. The key relationship here is $n=m/MW$."
+        "title": "Convert hydrogen mass to moles",
+        "detail": "n=5.0 g ÷ 2.0 g/mol=2.5 mol H₂."
       },
       {
-        "title": "Solve for volume",
-        "detail": "V = nRT/P = 2.5 x 0.08206 x 300 / 1. The key relationship here is $PV=nRT$."
+        "title": "Solve the ideal gas law for volume",
+        "detail": "V=nRT/P=(2.5)(0.08206)(300)/1≈61.5 L."
       },
       {
-        "title": "Compare to capacity",
-        "detail": "102.6 L is more than the balloon's 65 L capacity. The key relationship here is $PV=nRT$."
+        "title": "Compare with the balloon capacity",
+        "detail": "61.5 L is below the balloon's 65 L capacity, so it fits."
       },
       {
         "title": "Answer",
-        "detail": "The completed calculation gives $\\boxed{\\text{61.5 L - fits}}$ as the correct result."
+        "detail": "The volume is approximately 61.5 L; it fits."
       }
     ],
     "concept": "A gas sample responds to its amount of gas, temperature, volume, and pressure: warming or adding gas tends to expand the sample or raise its pressure, while a larger container lowers the pressure.",
@@ -192,15 +192,15 @@
     "steps": [
       {
         "title": "Filter out irrelevant data",
-        "detail": "The cartridge's total weight (340 g) doesn't matter - only the 8.0 g of CO2 gas does. The key relationship here is $PV=nRT$."
+        "detail": "The cartridge's total weight (340 g) doesn't matter - only the 8.0 g of CO2 gas does."
       },
       {
         "title": "Convert temperature and mass",
-        "detail": "T = 15+273 = 288 K. n = 8.0/44 = 0.182 mol. The key relationship here is $PV=nRT$."
+        "detail": "T = 15+273 = 288 K. n = 8.0/44 = 0.182 mol."
       },
       {
         "title": "Solve for volume",
-        "detail": "V = nRT/P = 0.182 x 0.08206 x 288 / 2.0. The key relationship here is $PV=nRT$."
+        "detail": "V = nRT/P = 0.182 x 0.08206 x 288 / 2.0."
       },
       {
         "title": "Answer",
@@ -228,11 +228,11 @@
     "steps": [
       {
         "title": "Apply the definition",
-        "detail": "pH = -log10[H+]. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "pH = -log10[H+]."
       },
       {
         "title": "Compute",
-        "detail": "-log(4.0 x 10^-4) is approximately 3.40. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "-log(4.0 x 10^-4) is approximately 3.40."
       },
       {
         "title": "Answer",
@@ -260,11 +260,11 @@
     "steps": [
       {
         "title": "Recall the relationship",
-        "detail": "pH + pOH = 14. The key relationship here is $pH+pOH=14$."
+        "detail": "pH + pOH = 14."
       },
       {
         "title": "Solve",
-        "detail": "pH = 14 - 5.3. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "pH = 14 - 5.3."
       },
       {
         "title": "Answer",
@@ -292,15 +292,15 @@
     "steps": [
       {
         "title": "Find moles of NaOH",
-        "detail": "moles = M x V = 0.2 x 0.5 = 0.1 mol. The key relationship here is $n=MV$."
+        "detail": "moles = M x V = 0.2 x 0.5 = 0.1 mol."
       },
       {
         "title": "Apply the 1:1 mole ratio",
-        "detail": "HCl needed = 0.1 mol (same as NaOH, per the balanced equation). The key relationship here is $n=MV$."
+        "detail": "HCl needed = 0.1 mol (same as NaOH, per the balanced equation)."
       },
       {
         "title": "Solve for concentration",
-        "detail": "M(HCl) = moles/volume = 0.1/0.3. The key relationship here is $M=n/V$."
+        "detail": "M(HCl) = moles/volume = 0.1/0.3."
       },
       {
         "title": "Answer",
@@ -328,11 +328,11 @@
     "steps": [
       {
         "title": "Reverse the pH definition",
-        "detail": "[H+] = 10^(-pH). The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "[H+] = 10^(-pH)."
       },
       {
         "title": "Plug in",
-        "detail": "[H+] = 10^-9.1. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "[H+] = 10^-9.1."
       },
       {
         "title": "Answer",
@@ -360,19 +360,19 @@
     "steps": [
       {
         "title": "Ignore the irrelevant beaker",
-        "detail": "An empty beaker being rinsed in adds no acid and no meaningful volume - it's a distractor. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "An empty beaker being rinsed in adds no acid and no meaningful volume - it's a distractor."
       },
       {
         "title": "Find total moles of acid",
-        "detail": "(0.2)(0.5) + (0.4)(0.1) = 0.10+0.04 = 0.14 mol. The key relationship here is $n=MV$."
+        "detail": "(0.2)(0.5) + (0.4)(0.1) = 0.10+0.04 = 0.14 mol."
       },
       {
         "title": "Find total volume",
-        "detail": "0.2 + 0.4 = 0.6 L. The key relationship here is $V_{total}=V_1+V_2$."
+        "detail": "0.2 + 0.4 = 0.6 L."
       },
       {
         "title": "Divide",
-        "detail": "0.14/0.6. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "0.14/0.6."
       },
       {
         "title": "Answer",
@@ -400,15 +400,15 @@
     "steps": [
       {
         "title": "Find [H+] from pH first",
-        "detail": "[H+] = 10^-4.5. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "[H+] = 10^-4.5."
       },
       {
         "title": "Use water's ion product to find [OH-]",
-        "detail": "Kw = [H+][OH-] = 1.0x10^-14, so [OH-] = Kw/[H+]. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "Kw = [H+][OH-] = 1.0x10^-14, so [OH-] = Kw/[H+]."
       },
       {
         "title": "Compute",
-        "detail": "[OH-] = 1x10^-14 / 3.16e-05. The key relationship here is $pH=-\\log_{10}[H^+]$."
+        "detail": "[OH-] = 1x10^-14 / 3.16e-05."
       },
       {
         "title": "Answer",
@@ -436,11 +436,11 @@
     "steps": [
       {
         "title": "Apply first-order decay",
-        "detail": "C = C0 e^(-kt). The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C = C0 e^(-kt)."
       },
       {
         "title": "Plug in",
-        "detail": "C = 100 x e^(-0.25 x 6) = 100 x e^-1.5. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C = 100 x e^(-0.25 x 6) = 100 x e^-1.5."
       },
       {
         "title": "Answer",
@@ -468,11 +468,11 @@
     "steps": [
       {
         "title": "Recall the half-life relationship",
-        "detail": "half-life = ln(2)/k, so k = ln(2)/half-life. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "half-life = ln(2)/k, so k = ln(2)/half-life."
       },
       {
         "title": "Plug in",
-        "detail": "k = 0.693/5. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "k = 0.693/5."
       },
       {
         "title": "Answer",
@@ -500,15 +500,15 @@
     "steps": [
       {
         "title": "Set up the ratio",
-        "detail": "C/C0 = 0.25 = e^(-kt). The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C/C0 = 0.25 = e^(-kt)."
       },
       {
         "title": "Take the natural log of both sides",
-        "detail": "ln(0.25) = -kt, so t = -ln(0.25)/k = ln(4)/k. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "ln(0.25) = -kt, so t = -ln(0.25)/k = ln(4)/k."
       },
       {
         "title": "Plug in",
-        "detail": "t = ln(4)/0.15 = 1.386/0.15. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "t = ln(4)/0.15 = 1.386/0.15."
       },
       {
         "title": "Answer",
@@ -536,15 +536,15 @@
     "steps": [
       {
         "title": "Find remaining concentration",
-        "detail": "C = C0 e^(-kt) = 80 x e^(-0.4x6). The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C = C0 e^(-kt) = 80 x e^(-0.4x6)."
       },
       {
         "title": "Compute",
-        "detail": "C ≈ 7.26 mg/L. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C ≈ 7.26 mg/L."
       },
       {
         "title": "Find percent removed",
-        "detail": "% removed = (1 - C/C0) x 100. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "% removed = (1 - C/C0) x 100."
       },
       {
         "title": "Answer",
@@ -565,22 +565,22 @@
       "2.1 mg/L",
       "4.1 mg/L",
       "8.2 mg/L",
-      "46.0 mg/L (wrong: linear scaling)"
+      "46.0 mg/L"
     ],
     "answerIndex": 1,
     "explanation": "k=-ln(18.4/50)/2=0.500/hr. C(5)=50e^(-0.500x5)=4.1 mg/L.",
     "steps": [
       {
         "title": "Find k from the given pair",
-        "detail": "k = -ln(C/C0)/t = -ln(18.4/50)/2. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "k = -ln(C/C0)/t = -ln(18.4/50)/2."
       },
       {
         "title": "Compute k",
-        "detail": "k ≈ 0.500 /hr. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "k ≈ 0.500 /hr."
       },
       {
         "title": "Apply k to the new time",
-        "detail": "C(5) = 50 x e^(-k x 5). The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "C(5) = 50 x e^(-k x 5)."
       },
       {
         "title": "Answer",
@@ -608,15 +608,15 @@
     "steps": [
       {
         "title": "Find remaining mass first",
-        "detail": "mass_remaining = 25 x e^(-0.6x3). The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "mass_remaining = 25 x e^(-0.6x3)."
       },
       {
         "title": "Compute",
-        "detail": "mass_remaining ≈ 4.13 kg. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "mass_remaining ≈ 4.13 kg."
       },
       {
         "title": "Subtract to find what degraded (this is what's actually asked)",
-        "detail": "degraded = 25 - remaining. The key relationship here is $C=C_0e^{-kt}$."
+        "detail": "degraded = 25 - remaining."
       },
       {
         "title": "Answer",
@@ -644,11 +644,11 @@
     "steps": [
       {
         "title": "Recall the efficiency relationship",
-        "detail": "Efficiency = (Cin-Cout)/Cin, so Cout = Cin(1-efficiency). The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Efficiency = (Cin-Cout)/Cin, so Cout = Cin(1-efficiency)."
       },
       {
         "title": "Plug in",
-        "detail": "Cout = 4.0 x (1-0.72). The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Cout = 4.0 x (1-0.72)."
       },
       {
         "title": "Answer",
@@ -676,11 +676,11 @@
     "steps": [
       {
         "title": "Apply the definition",
-        "detail": "Efficiency = (Cin-Cout)/Cin x 100. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Efficiency = (Cin-Cout)/Cin x 100."
       },
       {
         "title": "Plug in",
-        "detail": "(1.8-0.3)/1.8 x 100. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "(1.8-0.3)/1.8 x 100."
       },
       {
         "title": "Answer",
@@ -698,7 +698,7 @@
     "hint": "When two devices are in series, think about what fraction survives each stage in sequence.",
     "question": "Gas passes through a cyclone (60% efficient) followed by a scrubber (50% efficient on what remains). What is the overall system removal efficiency?",
     "choices": [
-      "110% (wrong: simple addition)",
+      "110%",
       "80%",
       "60%",
       "100%"
@@ -708,11 +708,11 @@
     "steps": [
       {
         "title": "Think in terms of what survives, not what's removed",
-        "detail": "After the cyclone, 1-0.6=40% remains. After the scrubber, 50% of THAT remains: 0.4x0.5=0.20, or 20%. The key relationship here is $f_{survive}=\\prod(1-\\eta_i)$."
+        "detail": "After the cyclone, 1-0.6=40% remains. After the scrubber, 50% of THAT remains: 0.4x0.5=0.20, or 20%."
       },
       {
         "title": "Convert back to overall efficiency",
-        "detail": "Overall efficiency = 1 - fraction remaining = 1-0.20. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Overall efficiency = 1 - fraction remaining = 1-0.20."
       },
       {
         "title": "Answer",
@@ -733,22 +733,22 @@
       "Outlet = 0.60 gr/scf - fails",
       "Outlet = 0.30 gr/scf - fails",
       "Outlet = 0.30 gr/scf - meets limit",
-      "Outlet = 0.3 gr/scf - meets limit exactly"
+      "Outlet = 0.35 gr/scf - fails"
     ],
     "answerIndex": 2,
-    "explanation": "Cout = 5.0(1-0.94) = 0.30 gr/scf, which is below the 0.3 gr/scf limit.",
+    "explanation": "Cout=Cin(1−efficiency)=5.0(1−0.94)=0.30 gr/scf. This equals the permit cap of 0.30 gr/scf, so the device meets the limit exactly.",
     "steps": [
       {
         "title": "Find the actual outlet concentration",
-        "detail": "Cout = Cin(1-efficiency) = 5.0(1-0.94). The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Cout = Cin(1-efficiency) = 5.0(1-0.94)."
       },
       {
         "title": "Compute",
-        "detail": "Cout = 0.30 gr/scf. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Cout = 0.30 gr/scf."
       },
       {
         "title": "Compare to the permit limit",
-        "detail": "0.30 < 0.3, so it meets the limit. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "0.30 gr/scf equals the 0.30 gr/scf permit cap, so it meets the limit exactly."
       },
       {
         "title": "Answer",
@@ -766,7 +766,7 @@
     "hint": "Break this into two stages: find the concentration after stage one, then figure out what the second stage still needs to do.",
     "question": "A facility needs 97% overall particulate removal from an inlet loading of 6.0 gr/scf. The first control device (a cyclone) only achieves 70% efficiency. What efficiency must a second device (in series) achieve to meet the overall target?",
     "choices": [
-      "27% (wrong: simple subtraction)",
+      "27%",
       "90%",
       "97%",
       "50%"
@@ -776,15 +776,15 @@
     "steps": [
       {
         "title": "Find the concentration leaving the first device",
-        "detail": "Cout1 = Cin(1-e1) = 6.0(1-0.70) = 1.80 gr/scf. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Cout1 = Cin(1-e1) = 6.0(1-0.70) = 1.80 gr/scf."
       },
       {
         "title": "Find the target final outlet concentration",
-        "detail": "Cout_final = Cin(1-overall target) = 6.0(1-0.97) = 0.18 gr/scf. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "Cout_final = Cin(1-overall target) = 6.0(1-0.97) = 0.18 gr/scf."
       },
       {
         "title": "Find what the second device must remove from its inlet (1.80 gr/scf)",
-        "detail": "e2 = 1 - (Cout_final/Cout1) = 1 - (0.18/1.80). The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "e2 = 1 - (Cout_final/Cout1) = 1 - (0.18/1.80)."
       },
       {
         "title": "Answer",
@@ -812,15 +812,15 @@
     "steps": [
       {
         "title": "Identify which density matters",
-        "detail": "Airspace 'consumed' in the landfill is measured after compaction, so use the compacted (in-place) specific weight, not the pre-compaction value. The key relationship here is $V=m/\\gamma$."
+        "detail": "Airspace 'consumed' in the landfill is measured after compaction, so use the compacted (in-place) specific weight, not the pre-compaction value."
       },
       {
         "title": "Convert tons to pounds",
-        "detail": "15,000 tons x 2,000 lb/ton = 30,000,000 lb. The key relationship here is $\\eta=(C_{in}-C_{out})/C_{in}$."
+        "detail": "15,000 tons x 2,000 lb/ton = 30,000,000 lb."
       },
       {
         "title": "Divide by compacted density",
-        "detail": "30,000,000 / 1,400 lb/yd3. The key relationship here is $V=m/\\gamma$."
+        "detail": "30,000,000 / 1,400 lb/yd3."
       },
       {
         "title": "Answer",
@@ -848,15 +848,15 @@
     "steps": [
       {
         "title": "Convert fuel to moles",
-        "detail": "20/16 = 1.25 lbmol CH4. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "20/16 = 1.25 lbmol CH4."
       },
       {
         "title": "Find O2 needed from the balanced equation",
-        "detail": "1.25 x 2 = 2.5 lbmol O2 = 2.5x32 = 80 lb O2. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "1.25 x 2 = 2.5 lbmol O2 = 2.5x32 = 80 lb O2."
       },
       {
         "title": "Convert O2 to air",
-        "detail": "air = O2/0.232 = 80/0.232. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "air = O2/0.232 = 80/0.232."
       },
       {
         "title": "Answer",
@@ -884,15 +884,15 @@
     "steps": [
       {
         "title": "Convert fuel to moles",
-        "detail": "10/44 = 0.227 lbmol. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "10/44 = 0.227 lbmol."
       },
       {
         "title": "Find O2 needed",
-        "detail": "0.227 x 5 x 32 = 36.4 lb O2. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "0.227 x 5 x 32 = 36.4 lb O2."
       },
       {
         "title": "Convert to air",
-        "detail": "36.4 / 0.232. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "36.4 / 0.232."
       },
       {
         "title": "Answer",
@@ -920,11 +920,11 @@
     "steps": [
       {
         "title": "Recall what excess air means",
-        "detail": "Actual air supplied = theoretical air x (1 + %excess as a decimal). The key relationship here is $m_{air,actual}=m_{air,theoretical}(1+\\%EA)$."
+        "detail": "Actual air supplied = theoretical air x (1 + %excess as a decimal)."
       },
       {
         "title": "Plug in",
-        "detail": "172 x 1.20. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "172 x 1.20."
       },
       {
         "title": "Answer",
@@ -952,15 +952,15 @@
     "steps": [
       {
         "title": "Find theoretical air requirement first",
-        "detail": "Convert fuel to moles, find O2 needed, convert to air (same as the easy-tier problems). The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "Convert fuel to moles, find O2 needed, convert to air (same as the easy-tier problems)."
       },
       {
         "title": "Compute theoretical air",
-        "detail": "≈ 862 lb. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "≈ 862 lb."
       },
       {
         "title": "Apply the excess air factor",
-        "detail": "Actual air = theoretical x 1.15. The key relationship here is $m_{air,actual}=m_{air,theoretical}(1+\\%EA)$."
+        "detail": "Actual air = theoretical x 1.15."
       },
       {
         "title": "Answer",
@@ -988,11 +988,11 @@
     "steps": [
       {
         "title": "Recall the excess air relationship",
-        "detail": "Actual = Theoretical x (1 + %excess/100), so %excess = (Actual/Theoretical - 1) x 100. The key relationship here is $m_{air,actual}=m_{air,theoretical}(1+\\%EA)$."
+        "detail": "Actual = Theoretical x (1 + %excess/100), so %excess = (Actual/Theoretical - 1) x 100."
       },
       {
         "title": "Plug in",
-        "detail": "(650/500 - 1) x 100. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "(650/500 - 1) x 100."
       },
       {
         "title": "Answer",
@@ -1020,19 +1020,19 @@
     "steps": [
       {
         "title": "Find the actual air supplied",
-        "detail": "Same combustion + excess-air chain as before: convert fuel to O2 needed, then to theoretical air, then apply the excess factor. The key relationship here is $m_{air,actual}=m_{air,theoretical}(1+\\%EA)$."
+        "detail": "Same combustion + excess-air chain as before: convert fuel to O2 needed, then to theoretical air, then apply the excess factor."
       },
       {
         "title": "Compute actual air",
-        "detail": "≈ 517 lb. The key relationship here is $m_{air,actual}=m_{air,theoretical}(1+\\%EA)$."
+        "detail": "≈ 517 lb."
       },
       {
         "title": "Recognize that N2 doesn't react in combustion",
-        "detail": "Nitrogen just passes through - it's 76.8% of the air supplied by weight. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "Nitrogen just passes through - it's 76.8% of the air supplied by weight."
       },
       {
         "title": "Apply the N2 fraction",
-        "detail": "517 x 0.768. The key relationship here is $m_{air}=m_{O_2}/w_{O_2}$."
+        "detail": "517 x 0.768."
       },
       {
         "title": "Answer",
@@ -1060,11 +1060,11 @@
     "steps": [
       {
         "title": "Convert tons to pounds",
-        "detail": "12,000 x 2,000 = 24,000,000 lb. The key relationship here is $V=m/\\gamma$."
+        "detail": "12,000 x 2,000 = 24,000,000 lb."
       },
       {
         "title": "Divide by specific weight",
-        "detail": "24,000,000 / 1,100. The key relationship here is $V=m/\\gamma$."
+        "detail": "24,000,000 / 1,100."
       },
       {
         "title": "Answer",
@@ -1092,11 +1092,11 @@
     "steps": [
       {
         "title": "Recall the definition",
-        "detail": "CR = Vi/Vf. The key relationship here is $V=m/\\gamma$."
+        "detail": "CR = Vi/Vf."
       },
       {
         "title": "Plug in",
-        "detail": "30/6. The key relationship here is $V=m/\\gamma$."
+        "detail": "30/6."
       },
       {
         "title": "Answer",
@@ -1124,11 +1124,11 @@
     "steps": [
       {
         "title": "Rearrange CR = Vi/Vf for Vf",
-        "detail": "Vf = Vi/CR. The key relationship here is $V=m/\\gamma$."
+        "detail": "Vf = Vi/CR."
       },
       {
         "title": "Plug in",
-        "detail": "48/4. The key relationship here is $V=m/\\gamma$."
+        "detail": "48/4."
       },
       {
         "title": "Answer",
@@ -1156,15 +1156,15 @@
     "steps": [
       {
         "title": "Find total annual waste generation (lb)",
-        "detail": "45,000 people x 4.5 lb/person/day x 365 days/year. The key relationship here is $V=m/\\gamma$."
+        "detail": "45,000 people x 4.5 lb/person/day x 365 days/year."
       },
       {
         "title": "Compute",
-        "detail": "≈ 73,912,500 lb/year. The key relationship here is $V=m/\\gamma$."
+        "detail": "≈ 73,912,500 lb/year."
       },
       {
         "title": "Convert to airspace volume using the compacted density",
-        "detail": "Volume = weight(lb) / density (lb/yd3). The key relationship here is $V=m/\\gamma$."
+        "detail": "Volume = weight(lb) / density (lb/yd3)."
       },
       {
         "title": "Answer",
@@ -1184,7 +1184,7 @@
     "choices": [
       "389,820 yd3",
       "779,640 yd3",
-      "657,000 yd3 (wrong: uses only starting population)",
+      "657,000 yd3",
       "1,169,460 yd3"
     ],
     "answerIndex": 1,
@@ -1192,15 +1192,15 @@
     "steps": [
       {
         "title": "Recognize population isn't constant",
-        "detail": "With arithmetic growth, each year's population (and therefore waste) is different - using only the starting population underestimates total capacity needed. The key relationship here is $V=m/\\gamma$."
+        "detail": "With arithmetic growth, each year's population (and therefore waste) is different - using only the starting population underestimates total capacity needed."
       },
       {
         "title": "Sum waste generation year by year (or use the average population over the period as a shortcut)",
-        "detail": "Average population over 15 years ≈ start + growth x(years-1)/2. The key relationship here is $V=m/\\gamma$."
+        "detail": "Average population over 15 years ≈ start + growth x(years-1)/2."
       },
       {
         "title": "Convert total waste to airspace",
-        "detail": "Divide total waste (lb) by the compacted density. The key relationship here is $V=m/\\gamma$."
+        "detail": "Divide total waste (lb) by the compacted density."
       },
       {
         "title": "Answer",
@@ -1218,7 +1218,7 @@
     "hint": "Not all generated waste ends up in the landfill - some is diverted.",
     "question": "A city of 60,000 generates 3.8 lb/person/day of waste, but a recycling program diverts 35% of it before landfilling. Remaining waste is compacted at 1250 lb/yd3. What annual landfill airspace volume (yd3) is required?",
     "choices": [
-      "66,576 yd3 (wrong: ignores recycling)",
+      "66,576 yd3",
       "43,274 yd3",
       "86,549 yd3",
       "54,093,000 yd3"
@@ -1228,15 +1228,15 @@
     "steps": [
       {
         "title": "Find gross waste generation",
-        "detail": "60,000 x 3.8 x 365. The key relationship here is $V=m/\\gamma$."
+        "detail": "60,000 x 3.8 x 365."
       },
       {
         "title": "Subtract the diverted (recycled) fraction",
-        "detail": "Net waste = gross x (1 - 0.35) = gross x 0.65. The key relationship here is $V=m/\\gamma$."
+        "detail": "Net waste = gross x (1 - 0.35) = gross x 0.65."
       },
       {
         "title": "Convert net waste to airspace",
-        "detail": "Volume = net weight / compacted density. The key relationship here is $V=m/\\gamma$."
+        "detail": "Volume = net weight / compacted density."
       },
       {
         "title": "Answer",
@@ -1264,11 +1264,11 @@
     "steps": [
       {
         "title": "Find the pipe's cross-sectional area",
-        "detail": "A = pi D^2/4 = pi(1.5)^2/4. The key relationship here is $Q=Av$."
+        "detail": "A = pi D^2/4 = pi(1.5)^2/4."
       },
       {
         "title": "Apply Q = Av",
-        "detail": "v = Q/A = 10/1.77. The key relationship here is $Q=Av$."
+        "detail": "v = Q/A = 10/1.77."
       },
       {
         "title": "Answer",
@@ -1297,11 +1297,11 @@
     "steps": [
       {
         "title": "Convert diameter to feet",
-        "detail": "8 in = 0.667 ft. The key relationship here is $Q=Av$."
+        "detail": "8 in = 0.667 ft."
       },
       {
         "title": "Find area then flow",
-        "detail": "A = pi D^2/4; Q = Av. The key relationship here is $Q=Av$."
+        "detail": "A = pi D^2/4; Q = Av."
       },
       {
         "title": "Answer",
@@ -1330,15 +1330,15 @@
     "steps": [
       {
         "title": "Recognize Q is constant through the pipeline",
-        "detail": "Continuity: A1v1=A2v2=Q, regardless of how many diameter changes occur. The key relationship here is $Q=Av$."
+        "detail": "Continuity: A1v1=A2v2=Q, regardless of how many diameter changes occur."
       },
       {
         "title": "Find the area of the smaller pipe",
-        "detail": "D=6 in=0.5 ft. A=pi(0.5)^2/4=0.196 ft2. The key relationship here is $Q=Av$."
+        "detail": "D=6 in=0.5 ft. A=pi(0.5)^2/4=0.196 ft2."
       },
       {
         "title": "Solve for velocity there",
-        "detail": "v = Q/A = 5/0.196. The key relationship here is $Q=Av$."
+        "detail": "v = Q/A = 5/0.196."
       },
       {
         "title": "Answer",
@@ -1360,7 +1360,7 @@
       "1.8 ft/s",
       "3.7 ft/s",
       "7.4 ft/s",
-      "1650.1 ft/s (wrong: no unit conversion)"
+      "1650.1 ft/s"
     ],
     "answerIndex": 1,
     "explanation": "Q=900/448.8=2.01 cfs. A=pi(0.833)^2/4=0.545 ft2. v=2.01/0.545=3.7 ft/s.",
@@ -1400,15 +1400,15 @@
     "steps": [
       {
         "title": "Find the area of each pipe",
-        "detail": "A=piD^2/4 for D=10/12 ft and D=8/12 ft. The key relationship here is $Q=Av$."
+        "detail": "A=piD^2/4 for D=10/12 ft and D=8/12 ft."
       },
       {
         "title": "Find the flow in each pipe at the given velocity",
-        "detail": "Q=Av for each. The key relationship here is $Q=Av$."
+        "detail": "Q=Av for each."
       },
       {
         "title": "Add the two flows for parallel pipes",
-        "detail": "Total Q = Q10 + Q8. The key relationship here is $Q=Av$."
+        "detail": "Total Q = Q10 + Q8."
       },
       {
         "title": "Answer",
@@ -1427,7 +1427,7 @@
     "hint": "A utility is proposing to upsize a pipe - continuity tells you how much velocity (and therefore erosion/wear potential) actually changes.",
     "question": "A utility is considering upsizing a pipe from 12 inches to 15 inches to carry the same 15 cfs design flow. By what percentage does velocity decrease?",
     "choices": [
-      "25% (wrong: uses diameter ratio directly)",
+      "25%",
       "36%",
       "72%",
       "15%"
@@ -1437,15 +1437,15 @@
     "steps": [
       {
         "title": "Find velocity in both pipe sizes",
-        "detail": "v=Q/A for D=12 in and D=15 in, using the same Q for both. The key relationship here is $Q=Av$."
+        "detail": "v=Q/A for D=12 in and D=15 in, using the same Q for both."
       },
       {
         "title": "Compute both velocities",
-        "detail": "v12≈19.10 ft/s, v15≈12.22 ft/s. The key relationship here is $Q=Av$."
+        "detail": "v12≈19.10 ft/s, v15≈12.22 ft/s."
       },
       {
         "title": "Find percent decrease",
-        "detail": "(v12-v15)/v12 x 100. The key relationship here is $Q=Av$."
+        "detail": "(v12-v15)/v12 x 100."
       },
       {
         "title": "Answer",
@@ -1474,15 +1474,15 @@
     "steps": [
       {
         "title": "Identify the given quantities",
-        "detail": "n=0.013 (roughness), R=1.5 ft (hydraulic radius), S=0.002 (slope). The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "n=0.013 (roughness), R=1.5 ft (hydraulic radius), S=0.002 (slope)."
       },
       {
         "title": "Apply the open-channel velocity formula",
-        "detail": "v=(1.49/n)R^(2/3)S^(1/2). The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
       },
       {
         "title": "Compute",
-        "detail": "(1.49/0.013)=114.6; (1.5)^0.667≈1.31; (0.002)^0.5≈0.0447. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "(1.49/0.013)=114.6; (1.5)^0.667≈1.31; (0.002)^0.5≈0.0447."
       },
       {
         "title": "Answer",
@@ -1511,11 +1511,11 @@
     "steps": [
       {
         "title": "Apply the formula",
-        "detail": "v=(1.49/n)R^(2/3)S^(1/2). The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
       },
       {
         "title": "Plug in",
-        "detail": "(1.49/0.025)(0.8)^0.667(0.0015)^0.5. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "(1.49/0.025)(0.8)^0.667(0.0015)^0.5."
       },
       {
         "title": "Answer",
@@ -1537,22 +1537,22 @@
       "55 cfs",
       "110 cfs",
       "220 cfs",
-      "4 cfs (forgot to multiply by area)"
+      "4 cfs"
     ],
     "answerIndex": 1,
     "explanation": "v=(1.49/0.017)(2.0)^0.667(0.001)^0.5=4.40 ft/s. Q=vA=4.40x25=110 cfs.",
     "steps": [
       {
         "title": "Find velocity from roughness, hydraulic radius, and slope",
-        "detail": "v=(1.49/n)R^(2/3)S^(1/2). The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
       },
       {
         "title": "Compute",
-        "detail": "v≈4.40 ft/s. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v≈4.40 ft/s."
       },
       {
         "title": "Convert to discharge using continuity",
-        "detail": "Q = vA. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "Q = vA."
       },
       {
         "title": "Answer",
@@ -1581,11 +1581,11 @@
     "steps": [
       {
         "title": "Convert percent slope to a decimal",
-        "detail": "0.15% = 0.0015 ft/ft - this is the step that's easy to skip. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "0.15% = 0.0015 ft/ft - this is the step that's easy to skip."
       },
       {
         "title": "Apply the velocity formula",
-        "detail": "v=(1.49/n)R^(2/3)S^(1/2) with S=0.0015. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2) with S=0.0015."
       },
       {
         "title": "Answer",
@@ -1614,11 +1614,11 @@
     "steps": [
       {
         "title": "Rearrange the formula to isolate S",
-        "detail": "From v=(1.49/n)R^(2/3)S^(1/2): S^(1/2)=vn/(1.49R^(2/3)), so S=[vn/(1.49R^(2/3))]^2. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "From v=(1.49/n)R^(2/3)S^(1/2): S^(1/2)=vn/(1.49R^(2/3)), so S=[vn/(1.49R^(2/3))]^2."
       },
       {
         "title": "Plug in the values",
-        "detail": "S=[6.0x0.015/(1.49x1.8^0.667)]^2. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "S=[6.0x0.015/(1.49x1.8^0.667)]^2."
       },
       {
         "title": "Answer",
@@ -1640,26 +1640,26 @@
       "Capacity ≈ 39 cfs - inadequate",
       "Capacity ≈ 79 cfs - adequate",
       "Capacity ≈ 79 cfs - inadequate (wrong conclusion)",
-      "Capacity ≈ 3 cfs (forgot to multiply by area)"
+      "Capacity ≈ 3 cfs"
     ],
     "answerIndex": 1,
     "explanation": "v=(1.49/0.022)(1.6)^0.667(0.0008)^0.5=2.62 ft/s. Q=vA=2.62x30=78.6 cfs, which is above the 45 cfs design flow.",
     "steps": [
       {
         "title": "Find the channel's velocity",
-        "detail": "v=(1.49/n)R^(2/3)S^(1/2). The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
       },
       {
         "title": "Convert to capacity (discharge)",
-        "detail": "Q=vA. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "Q=vA."
       },
       {
         "title": "Compute",
-        "detail": "Q≈78.6 cfs. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "Q≈78.6 cfs."
       },
       {
         "title": "Compare to the design flow",
-        "detail": "78.6 vs 45 cfs required. The key relationship here is $v=(1.49/n)R^{2/3}S^{1/2}$."
+        "detail": "78.6 vs 45 cfs required."
       },
       {
         "title": "Answer",
@@ -1688,11 +1688,11 @@
     "steps": [
       {
         "title": "Apply the peak runoff formula",
-        "detail": "Q = C i A (C dimensionless, i in in/hr, A in acres, Q in cfs). The key relationship here is $Q=CiA$."
+        "detail": "Q = C i A (C dimensionless, i in in/hr, A in acres, Q in cfs)."
       },
       {
         "title": "Plug in",
-        "detail": "0.85 x 2.5 x 8. The key relationship here is $Q=CiA$."
+        "detail": "0.85 x 2.5 x 8."
       },
       {
         "title": "Answer",
@@ -1721,11 +1721,11 @@
     "steps": [
       {
         "title": "Apply the formula",
-        "detail": "Q = C i A. The key relationship here is $Q=CiA$."
+        "detail": "Q = C i A."
       },
       {
         "title": "Plug in",
-        "detail": "0.35 x 3.2 x 15. The key relationship here is $Q=CiA$."
+        "detail": "0.35 x 3.2 x 15."
       },
       {
         "title": "Answer",
@@ -1746,7 +1746,7 @@
     "choices": [
       "9.8 cfs",
       "19.6 cfs",
-      "24.1 cfs (wrong: simple average of C, not area-weighted)",
+      "24.1 cfs",
       "39.2 cfs"
     ],
     "answerIndex": 1,
@@ -1754,15 +1754,15 @@
     "steps": [
       {
         "title": "Find the area-weighted composite runoff coefficient",
-        "detail": "Ccomp = (A1C1+A2C2)/(A1+A2) = (5x0.9+10x0.25)/15. The key relationship here is $Q=CiA$."
+        "detail": "Ccomp = (A1C1+A2C2)/(A1+A2) = (5x0.9+10x0.25)/15."
       },
       {
         "title": "Compute Ccomp",
-        "detail": "≈0.467. The key relationship here is $Q=CiA$."
+        "detail": "≈0.467."
       },
       {
         "title": "Apply the Rational Method with the composite C",
-        "detail": "Q = Ccomp x i x total area. The key relationship here is $Q=CiA$."
+        "detail": "Q = Ccomp x i x total area."
       },
       {
         "title": "Answer",
@@ -1781,21 +1781,21 @@
     "hint": "The rainfall intensity is given in the wrong units for this US-customary formula - convert first.",
     "question": "A 12-acre site (C=0.6) has a design storm intensity of 45 mm/hr. What is the peak runoff in cfs? (1 in = 25.4 mm)",
     "choices": [
-      "162.0 cfs (wrong: mm/hr used directly)",
+      "162.0 cfs",
       "12.8 cfs",
       "25.5 cfs",
-      "324.0 cfs (wrong: mm/hr used directly)"
+      "324.0 cfs"
     ],
     "answerIndex": 1,
     "explanation": "i=45/25.4=1.77 in/hr. Q=0.6x1.77x12=12.8 cfs.",
     "steps": [
       {
         "title": "Convert intensity to in/hr",
-        "detail": "45 mm/hr / 25.4 mm/in = 1.77 in/hr - the Rational Method's Q=CiA form assumes i is in in/hr. The key relationship here is $Q=CiA$."
+        "detail": "45 mm/hr / 25.4 mm/in = 1.77 in/hr - the Rational Method's Q=CiA form assumes i is in in/hr."
       },
       {
         "title": "Apply the Rational Method",
-        "detail": "Q = C i A = 0.6 x 1.77 x 12. The key relationship here is $Q=CiA$."
+        "detail": "Q = C i A = 0.6 x 1.77 x 12."
       },
       {
         "title": "Answer",
@@ -1814,9 +1814,9 @@
     "hint": "This is really two Rational Method calculations - before and after - then a comparison.",
     "question": "A 20-acre site currently has C=0.3 (undeveloped). After development it will have C=0.75. At a design intensity of 3.0 in/hr, how much additional peak runoff (cfs) will the development generate, and would a detention basin need to handle this difference to maintain pre-development discharge rates?",
     "choices": [
-      "45.0 cfs (wrong: post-development flow only)",
+      "45.0 cfs",
       "27.0 cfs additional",
-      "18.0 cfs (wrong: pre-development flow only)",
+      "18.0 cfs",
       "54.0 cfs additional"
     ],
     "answerIndex": 1,
@@ -1824,15 +1824,15 @@
     "steps": [
       {
         "title": "Calculate pre-development peak flow",
-        "detail": "Qpre = Cpre x i x A = 0.3x3.0x20. The key relationship here is $Q=CiA$."
+        "detail": "Qpre = Cpre x i x A = 0.3x3.0x20."
       },
       {
         "title": "Calculate post-development peak flow",
-        "detail": "Qpost = Cpost x i x A = 0.75x3.0x20. The key relationship here is $Q=CiA$."
+        "detail": "Qpost = Cpost x i x A = 0.75x3.0x20."
       },
       {
         "title": "Find the difference detention must handle",
-        "detail": "Increase = Qpost - Qpre. The key relationship here is $Q=CiA$."
+        "detail": "Increase = Qpost - Qpre."
       },
       {
         "title": "Answer",
@@ -1851,25 +1851,25 @@
     "hint": "An IDF curve gives different intensities for different storm durations - make sure you're using the intensity for the duration that actually applies to this site's time of concentration, not just the first number you see.",
     "question": "A site's time of concentration is 25 minutes. An IDF curve shows the 5-minute intensity as 6.2 in/hr and the 25-minute intensity as 3.4 in/hr for the design storm. For an 8.5-acre site with C=0.55, what is the peak runoff?",
     "choices": [
-      "29.0 cfs (wrong: used 5-min intensity)",
+      "29.0 cfs",
       "15.9 cfs",
       "31.8 cfs",
-      "22.4 cfs (wrong: averaged both intensities)"
+      "22.4 cfs"
     ],
     "answerIndex": 1,
     "explanation": "Time of concentration (25 min) means the 25-min intensity applies: Q=0.55x3.4x8.5=15.9 cfs.",
     "steps": [
       {
         "title": "Match the storm duration to the time of concentration",
-        "detail": "The Rational Method uses the rainfall intensity for a duration equal to the time of concentration - here that's 25 minutes, not 5. The key relationship here is $Q=CiA$."
+        "detail": "The Rational Method uses the rainfall intensity for a duration equal to the time of concentration - here that's 25 minutes, not 5."
       },
       {
         "title": "Select the correct intensity",
-        "detail": "i = 3.4 in/hr (the 25-minute value). The key relationship here is $Q=CiA$."
+        "detail": "i = 3.4 in/hr (the 25-minute value)."
       },
       {
         "title": "Apply the Rational Method",
-        "detail": "Q = C i A = 0.55 x 3.4 x 8.5. The key relationship here is $Q=CiA$."
+        "detail": "Q = C i A = 0.55 x 3.4 x 8.5."
       },
       {
         "title": "Answer",
@@ -1898,11 +1898,11 @@
     "steps": [
       {
         "title": "Convert flow to cfs",
-        "detail": "1.5 x 1.547 = 2.32 cfs. The key relationship here is $V=Qt$."
+        "detail": "1.5 x 1.547 = 2.32 cfs."
       },
       {
         "title": "Apply V=Qt",
-        "detail": "V = 2.32 x 25. The key relationship here is $V=Qt$."
+        "detail": "V = 2.32 x 25."
       },
       {
         "title": "Answer",
@@ -1931,11 +1931,11 @@
     "steps": [
       {
         "title": "Convert flow to cfs and time to seconds",
-        "detail": "3x1.547=4.64 cfs; 15 min=900 s. The key relationship here is $V=Qt$."
+        "detail": "3x1.547=4.64 cfs; 15 min=900 s."
       },
       {
         "title": "Apply V=Qt",
-        "detail": "4.64 x 900. The key relationship here is $V=Qt$."
+        "detail": "4.64 x 900."
       },
       {
         "title": "Answer",
@@ -1960,23 +1960,23 @@
       "t≈1800 s exactly"
     ],
     "answerIndex": 1,
-    "explanation": "V=30x15x12=5400 ft3. Q=2.5x1.547=3.87 cfs. t=V/Q=5400/3.87=1396 s ≈ 23.3 min, which is below the 30-min requirement.",
+    "explanation": "V=30x15x12=5,400 ft³. Q=2.5 MGD x 1.547=3.87 cfs. t=V/Q=5,400/3.87=1,396 s=23.3 min, which is below the 30-min requirement.",
     "steps": [
       {
         "title": "Find the tank volume",
-        "detail": "V = L x W x H = 30x15x12. The key relationship here is $V=Qt$."
+        "detail": "V = L x W x H = 30x15x12."
       },
       {
         "title": "Convert flow to cfs",
-        "detail": "2.5 MGD x 1.547 = 3.87 cfs. The key relationship here is $V=Qt$."
+        "detail": "2.5 MGD x 1.547 = 3.87 cfs."
       },
       {
         "title": "Find actual detention time",
-        "detail": "t = V/Q. The key relationship here is $V=Qt$."
+        "detail": "t = V/Q."
       },
       {
         "title": "Compare to the 30-minute (1,800 s) target",
-        "detail": "1396 s is below 1,800 s. The key relationship here is $V=Qt$."
+        "detail": "1396 s is below 1,800 s."
       },
       {
         "title": "Answer",
@@ -1998,22 +1998,22 @@
       "7520 ft3",
       "15040 ft3",
       "30080 ft3",
-      "112500 ft3 (wrong: no unit conversion)"
+      "112500 ft3"
     ],
     "answerIndex": 1,
     "explanation": "Q=2500/448.8=5.57 cfs. V=Qt=5.57x(45x60)=15040 ft3.",
     "steps": [
       {
         "title": "Convert flow to cfs",
-        "detail": "2,500/448.8 = 5.57 cfs. The key relationship here is $V=Qt$."
+        "detail": "2,500/448.8 = 5.57 cfs."
       },
       {
         "title": "Convert time to seconds",
-        "detail": "45 min x 60 = 2,700 s. The key relationship here is $V=Qt$."
+        "detail": "45 min x 60 = 2,700 s."
       },
       {
         "title": "Apply V=Qt",
-        "detail": "5.57 x 2,700. The key relationship here is $V=Qt$."
+        "detail": "5.57 x 2,700."
       },
       {
         "title": "Answer",
@@ -2042,19 +2042,19 @@
     "steps": [
       {
         "title": "Convert flow to cfs once (used for both tanks)",
-        "detail": "4.0 x 1.547 = 6.19 cfs. The key relationship here is $V=Qt$."
+        "detail": "4.0 x 1.547 = 6.19 cfs."
       },
       {
         "title": "Size the rapid mix tank",
-        "detail": "V_rm = 6.19 x 30 s. The key relationship here is $V=Qt$."
+        "detail": "V_rm = 6.19 x 30 s."
       },
       {
         "title": "Size the flocculation basin",
-        "detail": "V_fl = 6.19 x (20x60) s. The key relationship here is $V=Qt$."
+        "detail": "V_fl = 6.19 x (20x60) s."
       },
       {
         "title": "Add both volumes for the combined total",
-        "detail": "V_total = V_rm + V_fl. The key relationship here is $V=Qt$."
+        "detail": "V_total = V_rm + V_fl."
       },
       {
         "title": "Answer",
@@ -2073,7 +2073,7 @@
     "hint": "The plant flow is split evenly across multiple parallel trains - size just one train, not the whole plant flow.",
     "question": "A 6.0 MGD plant splits its flow evenly across 3 parallel flocculation trains, each needing 25 minutes of detention time. What volume must EACH train provide?",
     "choices": [
-      "13923 ft3 (wrong: sized for full plant flow)",
+      "13923 ft3",
       "4641 ft3",
       "9282 ft3",
       "9 ft3"
@@ -2083,15 +2083,15 @@
     "steps": [
       {
         "title": "Find total plant flow in cfs",
-        "detail": "6.0 x 1.547 = 9.28 cfs. The key relationship here is $V=Qt$."
+        "detail": "6.0 x 1.547 = 9.28 cfs."
       },
       {
         "title": "Divide by the number of parallel trains",
-        "detail": "9.28 / 3 = 3.09 cfs per train. The key relationship here is $V=Qt$."
+        "detail": "9.28 / 3 = 3.09 cfs per train."
       },
       {
         "title": "Size one train using its share of the flow",
-        "detail": "V = 3.09 x (25x60). The key relationship here is $V=Qt$."
+        "detail": "V = 3.09 x (25x60)."
       },
       {
         "title": "Answer",
@@ -2120,11 +2120,11 @@
     "steps": [
       {
         "title": "Apply the standard dosing formula",
-        "detail": "lb/day = dose(mg/L) x flow(MGD) x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = dose(mg/L) x flow(MGD) x 8.34."
       },
       {
         "title": "Plug in",
-        "detail": "15 x 3.0 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "15 x 3.0 x 8.34."
       },
       {
         "title": "Answer",
@@ -2152,11 +2152,11 @@
     "steps": [
       {
         "title": "Apply the formula",
-        "detail": "lb/day = dose x flow x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = dose x flow x 8.34."
       },
       {
         "title": "Plug in",
-        "detail": "2.5 x 8.0 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "2.5 x 8.0 x 8.34."
       },
       {
         "title": "Answer",
@@ -2184,11 +2184,11 @@
     "steps": [
       {
         "title": "Rearrange for dose",
-        "detail": "dose(mg/L) = lb/day / (flow(MGD) x 8.34). The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "dose(mg/L) = lb/day / (flow(MGD) x 8.34)."
       },
       {
         "title": "Plug in",
-        "detail": "250 / (5.0 x 8.34). The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "250 / (5.0 x 8.34)."
       },
       {
         "title": "Answer",
@@ -2206,7 +2206,7 @@
     "hint": "The chemical isn't 100% pure - you need more of the actual product to deliver the same effective dose.",
     "question": "A plant needs a dose equivalent to 20 mg/L of active chemical at a flow of 4.0 MGD, but the commercial product is only 65% pure. How many lb/day of the commercial PRODUCT must be fed?",
     "choices": [
-      "667 lb/day (wrong: ignores purity)",
+      "667 lb/day",
       "1026 lb/day",
       "2053 lb/day",
       "434 lb/day (wrong direction)"
@@ -2216,15 +2216,15 @@
     "steps": [
       {
         "title": "Find the pure (active) chemical needed first",
-        "detail": "lb/day (pure) = dose x flow x 8.34 = 20x4.0x8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day (pure) = dose x flow x 8.34 = 20x4.0x8.34."
       },
       {
         "title": "Compute",
-        "detail": "≈667 lb/day of pure chemical. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "≈667 lb/day of pure chemical."
       },
       {
         "title": "Account for product purity - you need MORE product since it's not 100% pure",
-        "detail": "Product needed = pure amount / purity fraction. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "Product needed = pure amount / purity fraction."
       },
       {
         "title": "Answer",
@@ -2252,11 +2252,11 @@
     "steps": [
       {
         "title": "Find the daily chemical feed rate",
-        "detail": "lb/day = 18 x 6.5 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = 18 x 6.5 x 8.34."
       },
       {
         "title": "Compute",
-        "detail": "≈976 lb/day. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "≈976 lb/day."
       },
       {
         "title": "Find annual usage and cost",
@@ -2281,14 +2281,14 @@
       "$180,820 only (using only the low dose)",
       "$180,820 to $331,502",
       "$331,502 only (using only the high dose)",
-      "$512,322 (wrong: summed instead of ranged)"
+      "$512,322"
     ],
     "answerIndex": 1,
     "explanation": "Low: lb/day=550, annual=$180,820. High: lb/day=1009, annual=$331,502.",
     "steps": [
       {
         "title": "Recognize this needs two calculations, not one",
-        "detail": "A dose range means the cost should be presented as a range, from the low-dose cost to the high-dose cost. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "A dose range means the cost should be presented as a range, from the low-dose cost to the high-dose cost."
       },
       {
         "title": "Calculate annual cost at the low end of the dose range",
@@ -2324,11 +2324,11 @@
     "steps": [
       {
         "title": "Apply the conversion factor",
-        "detail": "Hardness as CaCO3 = Ca concentration x 2.5. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Hardness as CaCO3 = Ca concentration x 2.5."
       },
       {
         "title": "Plug in",
-        "detail": "80 x 2.5. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "80 x 2.5."
       },
       {
         "title": "Answer",
@@ -2356,11 +2356,11 @@
     "steps": [
       {
         "title": "Apply the conversion",
-        "detail": "Hardness as CaCO3 = Mg concentration x 4.1. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Hardness as CaCO3 = Mg concentration x 4.1."
       },
       {
         "title": "Plug in",
-        "detail": "15 x 4.1. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "15 x 4.1."
       },
       {
         "title": "Answer",
@@ -2388,15 +2388,15 @@
     "steps": [
       {
         "title": "Convert calcium to CaCO3 equivalent",
-        "detail": "95 x 2.5 = 237.5 mg/L. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "95 x 2.5 = 237.5 mg/L."
       },
       {
         "title": "Convert magnesium to CaCO3 equivalent",
-        "detail": "22 x 4.1 = 90.2 mg/L. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "22 x 4.1 = 90.2 mg/L."
       },
       {
         "title": "Add both contributions",
-        "detail": "Total hardness = 237.5 + 90.2. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Total hardness = 237.5 + 90.2."
       },
       {
         "title": "Answer",
@@ -2416,23 +2416,23 @@
     "choices": [
       "65 mg/L",
       "130 mg/L",
-      "310 mg/L (wrong: used total hardness)",
-      "180 mg/L (wrong: used alkalinity)"
+      "310 mg/L",
+      "180 mg/L"
     ],
     "answerIndex": 1,
     "explanation": "Carbonate hardness=min(310,180)=180. Non-carbonate hardness=total-carbonate=310-180=130 mg/L.",
     "steps": [
       {
         "title": "Recall the relationship",
-        "detail": "Carbonate hardness = the smaller of (total hardness, alkalinity). Non-carbonate hardness = total hardness - carbonate hardness. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Carbonate hardness = the smaller of (total hardness, alkalinity). Non-carbonate hardness = total hardness - carbonate hardness."
       },
       {
         "title": "Find carbonate hardness",
-        "detail": "min(310, 180) = 180 mg/L. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "min(310, 180) = 180 mg/L."
       },
       {
         "title": "Find non-carbonate hardness",
-        "detail": "310 - 180. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "310 - 180."
       },
       {
         "title": "Answer",
@@ -2450,7 +2450,7 @@
     "hint": "This chains a hardness-to-lime stoichiometric conversion with a purity correction, similar to the chemical dosing problems.",
     "question": "Removing 280 mg/L of carbonate hardness (as CaCO3) requires an equivalent amount of lime, Ca(OH)2 (MW=74), on a roughly 1:1 molar-equivalent basis by CaCO3 weight-equivalence (74 lb lime per 100 lb CaCO3 hardness). If the available hydrated lime is only 90% pure, what dose (mg/L, as product) is needed?",
     "choices": [
-      "207 mg/L (wrong: ignores purity)",
+      "207 mg/L",
       "230 mg/L",
       "460 mg/L",
       "280 mg/L"
@@ -2460,15 +2460,15 @@
     "steps": [
       {
         "title": "Find the pure lime dose needed using the stoichiometric ratio",
-        "detail": "280 x (74/100) = pure lime dose. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "280 x (74/100) = pure lime dose."
       },
       {
         "title": "Compute",
-        "detail": "≈207 mg/L of pure Ca(OH)2. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "≈207 mg/L of pure Ca(OH)2."
       },
       {
         "title": "Correct for the product's purity",
-        "detail": "Actual product dose = pure dose / purity fraction = 207/0.90. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Actual product dose = pure dose / purity fraction = 207/0.90."
       },
       {
         "title": "Answer",
@@ -2486,7 +2486,7 @@
     "hint": "This is a weighted-average mixing problem across three water sources with different hardness levels.",
     "question": "A utility blends three groundwater sources in the ratio 40:35:25 (by volume) with hardness levels of 250, 310, and 180 mg/L as CaCO3 respectively. What is the hardness of the blended water?",
     "choices": [
-      "247 mg/L (wrong: simple average, ignores blend ratio)",
+      "247 mg/L",
       "254 mg/L",
       "304 mg/L",
       "310 mg/L (highest source only)"
@@ -2496,11 +2496,11 @@
     "steps": [
       {
         "title": "Recognize this needs a volume-weighted average, not a simple average",
-        "detail": "Each source contributes to the blend in proportion to its volume fraction. The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "Each source contributes to the blend in proportion to its volume fraction."
       },
       {
         "title": "Apply the weights",
-        "detail": "250(0.40)+310(0.35)+180(0.25). The key relationship here is $\\text{Hardness as CaCO}_3=C\\times\\text{conversion factor}$."
+        "detail": "250(0.40)+310(0.35)+180(0.25)."
       },
       {
         "title": "Answer",
@@ -2528,11 +2528,11 @@
     "steps": [
       {
         "title": "Apply the definition",
-        "detail": "BOD5 = DO_initial - DO_final. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "BOD5 = DO_initial - DO_final."
       },
       {
         "title": "Plug in",
-        "detail": "8.2-4.0. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "8.2-4.0."
       },
       {
         "title": "Answer",
@@ -2560,11 +2560,11 @@
     "steps": [
       {
         "title": "Apply the definition",
-        "detail": "BOD5=DO_i - DO_f. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "BOD5=DO_i - DO_f."
       },
       {
         "title": "Plug in",
-        "detail": "9.0-2.3. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "9.0-2.3."
       },
       {
         "title": "Answer",
@@ -2582,7 +2582,7 @@
     "hint": "When a sample is diluted before incubation, the raw DO drop has to be scaled up by the dilution factor.",
     "question": "A wastewater sample is diluted 1:10 before the BOD test. The diluted bottle's DO drops from 8.0 to 5.5 mg/L over 5 days. What is the BOD5 of the ORIGINAL (undiluted) sample?",
     "choices": [
-      "2.5 mg/L (wrong: forgot the dilution factor)",
+      "2.5 mg/L",
       "25.0 mg/L",
       "50.0 mg/L",
       "80.0 mg/L"
@@ -2592,11 +2592,11 @@
     "steps": [
       {
         "title": "Find the DO drop in the diluted bottle",
-        "detail": "8.0 - 5.5 = 2.5 mg/L. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "8.0 - 5.5 = 2.5 mg/L."
       },
       {
         "title": "Scale up by the dilution factor",
-        "detail": "BOD5 (original) = DO drop x dilution factor = 2.5 x 10. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "BOD5 (original) = DO drop x dilution factor = 2.5 x 10."
       },
       {
         "title": "Answer",
@@ -2614,7 +2614,7 @@
     "hint": "The seed used to inoculate the bottle also consumes oxygen, and that has to be subtracted out.",
     "question": "A seeded BOD bottle's DO drops from 8.5 to 3.0 mg/L over 5 days. The seed itself is known to account for 0.4 mg/L of that oxygen consumption. What is the sample's true BOD5?",
     "choices": [
-      "5.5 mg/L (wrong: ignores seed correction)",
+      "5.5 mg/L",
       "5.1 mg/L",
       "5.9 mg/L",
       "0.4 mg/L"
@@ -2624,11 +2624,11 @@
     "steps": [
       {
         "title": "Find the total DO drop",
-        "detail": "8.5-3.0=5.5 mg/L. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "8.5-3.0=5.5 mg/L."
       },
       {
         "title": "Subtract the seed's own oxygen demand",
-        "detail": "True sample BOD5 = total drop - seed correction = 5.5-0.4. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "True sample BOD5 = total drop - seed correction = 5.5-0.4."
       },
       {
         "title": "Answer",
@@ -2656,11 +2656,11 @@
     "steps": [
       {
         "title": "Recognize BOD5 is a fraction of the ultimate demand",
-        "detail": "BOD5 = BODu x (fraction exerted by day 5), so BODu = BOD5 / fraction. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "BOD5 = BODu x (fraction exerted by day 5), so BODu = BOD5 / fraction."
       },
       {
         "title": "Plug in",
-        "detail": "180 / 0.68. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "180 / 0.68."
       },
       {
         "title": "Answer",
@@ -2680,23 +2680,23 @@
     "choices": [
       "3363 lb/day",
       "6725 lb/day",
-      "91 lb/day (wrong: this is a percentage, not a mass)",
-      "7356 lb/day (wrong: uses inlet BOD only)"
+      "91 lb/day",
+      "7356 lb/day"
     ],
     "answerIndex": 1,
     "explanation": "Removed conc=210-18=192 mg/L. lb/day=192x4.2x8.34=6725.",
     "steps": [
       {
         "title": "Find the concentration actually removed",
-        "detail": "192 mg/L = 210-18. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "192 mg/L = 210-18."
       },
       {
         "title": "Apply the standard mass-loading formula to the REMOVED concentration",
-        "detail": "lb/day = (removed mg/L) x flow(MGD) x 8.34. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "lb/day = (removed mg/L) x flow(MGD) x 8.34."
       },
       {
         "title": "Plug in",
-        "detail": "192 x 4.2 x 8.34. The key relationship here is $BOD_5=DO_i-DO_f$."
+        "detail": "192 x 4.2 x 8.34."
       },
       {
         "title": "Answer",
@@ -2724,11 +2724,11 @@
     "steps": [
       {
         "title": "Apply the F/M definition",
-        "detail": "F/M = BOD load (lb/day) / MLVSS (lb). The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "F/M = BOD load (lb/day) / MLVSS (lb)."
       },
       {
         "title": "Plug in",
-        "detail": "1200/6000. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "1200/6000."
       },
       {
         "title": "Answer",
@@ -2756,11 +2756,11 @@
     "steps": [
       {
         "title": "Apply the formula",
-        "detail": "F/M = BOD load / MLVSS. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "F/M = BOD load / MLVSS."
       },
       {
         "title": "Plug in",
-        "detail": "800/3200. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "800/3200."
       },
       {
         "title": "Answer",
@@ -2781,22 +2781,22 @@
       "0.37 /day",
       "0.74 /day",
       "1.48 /day",
-      "0.08 /day (wrong: used raw concentrations, not masses)"
+      "0.08 /day"
     ],
     "answerIndex": 1,
     "explanation": "BOD load=190x2.8x8.34=4437 lb/day. MLVSS mass=2400x0.3x8.34=6005 lb. F/M=4437/6005=0.74.",
     "steps": [
       {
         "title": "Convert BOD concentration and flow to a mass loading",
-        "detail": "BOD load = 190 x 2.8 x 8.34 lb/day. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "BOD load = 190 x 2.8 x 8.34 lb/day."
       },
       {
         "title": "Convert MLVSS concentration and tank volume to a mass",
-        "detail": "MLVSS mass = 2400 x 0.3 x 8.34 lb. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "MLVSS mass = 2400 x 0.3 x 8.34 lb."
       },
       {
         "title": "Divide load by mass",
-        "detail": "F/M = BOD load / MLVSS mass. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "F/M = BOD load / MLVSS mass."
       },
       {
         "title": "Answer",
@@ -2824,11 +2824,11 @@
     "steps": [
       {
         "title": "Recall the SRT definition",
-        "detail": "SRT = total solids in the system (lb) / solids wasted per day (lb/day). The key relationship here is $SRT=\\text{MLVSS}/\\text{WAS per day}$."
+        "detail": "SRT = total solids in the system (lb) / solids wasted per day (lb/day)."
       },
       {
         "title": "Plug in",
-        "detail": "8500/1800. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "8500/1800."
       },
       {
         "title": "Answer",
@@ -2849,18 +2849,18 @@
       "562 lb/day",
       "1125 lb/day",
       "2250 lb/day",
-      "72000 lb/day (wrong: multiplied instead of divided)"
+      "72000 lb/day"
     ],
     "answerIndex": 1,
     "explanation": "WAS=MLVSS/SRT=9000/8=1125 lb/day.",
     "steps": [
       {
         "title": "Rearrange SRT = MLVSS/WAS for WAS",
-        "detail": "WAS = MLVSS/SRT. The key relationship here is $SRT=\\text{MLVSS}/\\text{WAS per day}$."
+        "detail": "WAS = MLVSS/SRT."
       },
       {
         "title": "Plug in",
-        "detail": "9000/8. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "9000/8."
       },
       {
         "title": "Answer",
@@ -2881,22 +2881,22 @@
       "0.13 MG",
       "0.27 MG",
       "0.54 MG",
-      "0.79 MG (wrong: ignores F/M target and 8.34)"
+      "0.79 MG"
     ],
     "answerIndex": 1,
     "explanation": "MLVSS mass needed=BODload/target F/M=2200/0.35=6286 lb. Volume(MG)=mass/(conc x8.34)=6286/(2800x8.34)=0.27 MG.",
     "steps": [
       {
         "title": "Find the MLVSS mass needed to hit the target F/M",
-        "detail": "MLVSS mass = BOD load / target F/M = 2200/0.35. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "MLVSS mass = BOD load / target F/M = 2200/0.35."
       },
       {
         "title": "Compute",
-        "detail": "≈6286 lb of MLVSS needed. The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "≈6286 lb of MLVSS needed."
       },
       {
         "title": "Convert that mass to a tank volume using the MLVSS concentration",
-        "detail": "Volume(MG) = mass(lb) / (concentration(mg/L) x 8.34). The key relationship here is $F/M=\\text{BOD load}/\\text{MLVSS mass}$."
+        "detail": "Volume(MG) = mass(lb) / (concentration(mg/L) x 8.34)."
       },
       {
         "title": "Answer",
@@ -2924,11 +2924,11 @@
     "steps": [
       {
         "title": "Apply the standard mass-loading formula",
-        "detail": "lb/day = mg/L x MGD x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = mg/L x MGD x 8.34."
       },
       {
         "title": "Plug in",
-        "detail": "260 x 5.0 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "260 x 5.0 x 8.34."
       },
       {
         "title": "Answer",
@@ -2956,11 +2956,11 @@
     "steps": [
       {
         "title": "Apply the formula",
-        "detail": "lb/day = mg/L x MGD x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = mg/L x MGD x 8.34."
       },
       {
         "title": "Plug in",
-        "detail": "180 x 3.2 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "180 x 3.2 x 8.34."
       },
       {
         "title": "Answer",
@@ -2981,22 +2981,22 @@
       "619 gpd/ft2",
       "1238 gpd/ft2",
       "2476 gpd/ft2",
-      "58333 gpd/ft2 (wrong: divided by diameter, not area)"
+      "58333 gpd/ft2"
     ],
     "answerIndex": 1,
     "explanation": "A=pi(30)^2=2827 ft2. SOR=3,500,000/2827=1238 gpd/ft2.",
     "steps": [
       {
         "title": "Find the clarifier's surface area from its diameter",
-        "detail": "A = pi r^2 = pi(30)^2. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "A = pi r^2 = pi(30)^2."
       },
       {
         "title": "Convert flow to gpd",
-        "detail": "3.5 MGD = 3,500,000 gpd. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "3.5 MGD = 3,500,000 gpd."
       },
       {
         "title": "Divide flow by area",
-        "detail": "SOR = Q/A. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "SOR = Q/A."
       },
       {
         "title": "Answer",
@@ -3015,9 +3015,9 @@
     "hint": "Find the mass actually captured by the primary clarifier - not the mass that entered, and not the percentage.",
     "question": "A primary clarifier receives 6.0 MGD at 220 mg/L TSS and discharges at 140 mg/L TSS. How many lb/day of solids are captured?",
     "choices": [
-      "11009 lb/day (wrong: uses influent only)",
+      "11009 lb/day",
       "4003 lb/day",
-      "36 lb/day (wrong: this is a percent, not a mass)",
+      "36 lb/day",
       "8006 lb/day"
     ],
     "answerIndex": 1,
@@ -3025,11 +3025,11 @@
     "steps": [
       {
         "title": "Find the concentration actually removed",
-        "detail": "220-140=80 mg/L. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "220-140=80 mg/L."
       },
       {
         "title": "Apply the mass-loading formula to that removed concentration",
-        "detail": "lb/day = 80 x 6.0 x 8.34. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = 80 x 6.0 x 8.34."
       },
       {
         "title": "Answer",
@@ -3050,22 +3050,22 @@
       "12,157 gal/day",
       "24,314 gal/day",
       "48,627 gal/day",
-      "9,307 gal/day (wrong: this is a mass in lb, not a volume in gallons)"
+      "9,307 gal/day"
     ],
     "answerIndex": 1,
     "explanation": "Solids captured=240x7.5x8.34x0.62=9307 lb/day. Sludge volume(gal)=lb/(8.34xSGxsolids fraction)=9307/(8.34x1.02x0.045)=24,314 gal/day.",
     "steps": [
       {
         "title": "Find the mass of solids actually captured",
-        "detail": "lb/day = TSS x Q x 8.34 x capture efficiency = 240x7.5x8.34x0.62. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "lb/day = TSS x Q x 8.34 x capture efficiency = 240x7.5x8.34x0.62."
       },
       {
         "title": "Compute",
-        "detail": "≈9307 lb/day of solids captured. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "≈9307 lb/day of solids captured."
       },
       {
         "title": "Convert that solids mass into a sludge volume",
-        "detail": "Sludge volume(gal) = solids mass(lb) / (8.34 x specific gravity x solids fraction) - since the sludge is mostly water, dividing by the (small) solids fraction gives a much larger volume than the dry solids mass alone. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "Sludge volume(gal) = solids mass(lb) / (8.34 x specific gravity x solids fraction) - since the sludge is mostly water, dividing by the (small) solids fraction gives a much larger volume than the dry solids mass alone."
       },
       {
         "title": "Answer",
@@ -3087,26 +3087,26 @@
       "180 scfm",
       "359 scfm",
       "719 scfm",
-      "9007 scfm (wrong: this is lb O2/day, not an air flow rate)"
+      "9007 scfm"
     ],
     "answerIndex": 1,
     "explanation": "BOD removed=200x5.0x8.34x0.90=7506 lb/day. O2 required=7506x1.2=9007 lb/day. Air=9007/0.232=38824 lb/day = 38824/0.075=517655 ft3/day = /1440 min/day = 359 scfm.",
     "steps": [
       {
         "title": "Find the BOD mass actually removed",
-        "detail": "200 x 5.0 x 8.34 x 0.90. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "200 x 5.0 x 8.34 x 0.90."
       },
       {
         "title": "Find the oxygen required",
-        "detail": "O2 = BOD removed x 1.2 lb O2/lb BOD. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "O2 = BOD removed x 1.2 lb O2/lb BOD."
       },
       {
         "title": "Convert O2 mass to air mass",
-        "detail": "air = O2/0.232. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "air = O2/0.232."
       },
       {
         "title": "Convert air mass to a volumetric flow rate (scfm)",
-        "detail": "Divide by air density (0.075 lb/ft3), then by 1,440 minutes/day. The key relationship here is $\\text{lb/day}=8.34QC$."
+        "detail": "Divide by air density (0.075 lb/ft3), then by 1,440 minutes/day."
       },
       {
         "title": "Answer",
@@ -3134,11 +3134,11 @@
     "steps": [
       {
         "title": "Apply Darcy's Law",
-        "detail": "Q=KAi. The key relationship here is $Q=KAi$."
+        "detail": "Q=KAi."
       },
       {
         "title": "Plug in",
-        "detail": "35 x 400 x 0.0018. The key relationship here is $Q=KAi$."
+        "detail": "35 x 400 x 0.0018."
       },
       {
         "title": "Answer",
@@ -3167,11 +3167,11 @@
     "steps": [
       {
         "title": "Apply Darcy's Law",
-        "detail": "Q=KAi. The key relationship here is $Q=KAi$."
+        "detail": "Q=KAi."
       },
       {
         "title": "Plug in",
-        "detail": "12x150x0.004. The key relationship here is $Q=KAi$."
+        "detail": "12x150x0.004."
       },
       {
         "title": "Answer",
@@ -3193,22 +3193,22 @@
       "48.6 ft3/day",
       "97.2 ft3/day",
       "194.4 ft3/day",
-      "24300.0 ft3/day (wrong: forgot to divide by distance)"
+      "24300.0 ft3/day"
     ],
     "answerIndex": 1,
     "explanation": "i=(142.5-138.0)/250=0.0180. Q=18x300x0.0180=97.20 ft3/day.",
     "steps": [
       {
         "title": "Find the hydraulic gradient",
-        "detail": "i = (head difference)/(distance) = (142.5-138.0)/250. The key relationship here is $Q=KAi$."
+        "detail": "i = (head difference)/(distance) = (142.5-138.0)/250."
       },
       {
         "title": "Compute",
-        "detail": "i ≈0.0180. The key relationship here is $Q=KAi$."
+        "detail": "i ≈0.0180."
       },
       {
         "title": "Apply Darcy's Law",
-        "detail": "Q=KAi=18x300x0.0180. The key relationship here is $Q=KAi$."
+        "detail": "Q=KAi=18x300x0.0180."
       },
       {
         "title": "Answer",
@@ -3230,18 +3230,18 @@
       "23 ft3/day",
       "45 ft3/day",
       "91 ft3/day",
-      "0.0160 ft3/day (wrong: no unit conversion)"
+      "0.0160 ft3/day"
     ],
     "answerIndex": 1,
     "explanation": "K=0.002 cm/sx2834.6=5.67 ft/day. Q=5.67x800x0.01=45 ft3/day.",
     "steps": [
       {
         "title": "Convert K to ft/day",
-        "detail": "0.002 cm/s x 2,834.6 (ft/day per cm/s) = 5.67 ft/day. The key relationship here is $Q=KAi$."
+        "detail": "0.002 cm/s x 2,834.6 (ft/day per cm/s) = 5.67 ft/day."
       },
       {
         "title": "Apply Darcy's Law with the converted K",
-        "detail": "Q = KAi = 5.67 x 800 x 0.01. The key relationship here is $Q=KAi$."
+        "detail": "Q = KAi = 5.67 x 800 x 0.01."
       },
       {
         "title": "Answer",
@@ -3263,26 +3263,26 @@
       "2400 days",
       "4800 days",
       "9600 days",
-      "16000 days (wrong: uses Darcy velocity instead of seepage velocity)"
+      "16000 days"
     ],
     "answerIndex": 1,
     "explanation": "Darcy velocity=Kxi=20x0.0025=0.05 ft/day. Seepage velocity=0.05/0.30=0.1667 ft/day. Time=800/0.1667=4800 days.",
     "steps": [
       {
         "title": "Find the Darcy velocity (specific discharge)",
-        "detail": "v_Darcy = K x i = 20 x 0.0025 = 0.05 ft/day. The key relationship here is $Q=KAi$."
+        "detail": "v_Darcy = K x i = 20 x 0.0025 = 0.05 ft/day."
       },
       {
         "title": "Convert to seepage (linear) velocity using porosity",
-        "detail": "v_seepage = v_Darcy / porosity = 0.05/0.30. The key relationship here is $v_s=(Ki)/n_e$."
+        "detail": "v_seepage = v_Darcy / porosity = 0.05/0.30."
       },
       {
         "title": "Compute",
-        "detail": "v_seepage ≈0.1667 ft/day. The key relationship here is $Q=KAi$."
+        "detail": "v_seepage ≈0.1667 ft/day."
       },
       {
         "title": "Find travel time",
-        "detail": "time = distance / v_seepage = 800/0.1667. The key relationship here is $v_s=(Ki)/n_e$."
+        "detail": "time = distance / v_seepage = 800/0.1667."
       },
       {
         "title": "Answer",
@@ -3304,26 +3304,26 @@
       "11.4 years",
       "45.7 years",
       "182.6 years",
-      "36.5 years (wrong: skips both porosity and retardation)"
+      "36.5 years"
     ],
     "answerIndex": 1,
     "explanation": "v_Darcy=15x0.003=0.045. v_seep=0.045/0.25=0.18. v_contam=0.18/5=0.036 ft/day. time=600/0.036=16667 days=45.7 yr.",
     "steps": [
       {
         "title": "Find the Darcy velocity",
-        "detail": "K x i = 15 x 0.003 = 0.045 ft/day. The key relationship here is $Q=KAi$."
+        "detail": "K x i = 15 x 0.003 = 0.045 ft/day."
       },
       {
         "title": "Convert to seepage velocity using porosity",
-        "detail": "0.045/0.25 = 0.18 ft/day. The key relationship here is $v_s=(Ki)/n_e$."
+        "detail": "0.045/0.25 = 0.18 ft/day."
       },
       {
         "title": "Convert to contaminant velocity using retardation",
-        "detail": "0.18/5 = 0.036 ft/day. The key relationship here is $Q=KAi$."
+        "detail": "0.18/5 = 0.036 ft/day."
       },
       {
         "title": "Find travel time and convert to years",
-        "detail": "600/0.036 days, then /365. The key relationship here is $v_s=(Ki)/n_e$."
+        "detail": "600/0.036 days, then /365."
       },
       {
         "title": "Answer",
@@ -3352,7 +3352,7 @@
     "steps": [
       {
         "title": "Apply T=Kb",
-        "detail": "45 x 30. The key relationship here is $T=Kb$."
+        "detail": "45 x 30."
       },
       {
         "title": "Answer",
@@ -3374,18 +3374,18 @@
       "22 ft/day",
       "45 ft/day",
       "90 ft/day",
-      "18000 ft/day (wrong: multiplied instead of divided)"
+      "18000 ft/day"
     ],
     "answerIndex": 1,
     "explanation": "K=T/b=900/20=45 ft/day.",
     "steps": [
       {
         "title": "Rearrange T=Kb for K",
-        "detail": "K=T/b. The key relationship here is $T=Kb$."
+        "detail": "K=T/b."
       },
       {
         "title": "Plug in",
-        "detail": "900/20. The key relationship here is $T=Kb$."
+        "detail": "900/20."
       },
       {
         "title": "Answer",
@@ -3404,7 +3404,7 @@
     "hint": "For layers in parallel (horizontal flow), total transmissivity is the sum of each layer's transmissivity - then divide by total thickness to get an average K.",
     "question": "An aquifer has two horizontal layers: 10 ft thick with K=40 ft/day, and 15 ft thick with K=8 ft/day. What is the aquifer's overall (average) hydraulic conductivity?",
     "choices": [
-      "24.0 ft/day (wrong: simple average of K, ignores thickness weighting)",
+      "24.0 ft/day",
       "20.8 ft/day",
       "41.6 ft/day",
       "40.0 ft/day (top layer only)"
@@ -3414,15 +3414,15 @@
     "steps": [
       {
         "title": "Find each layer's transmissivity",
-        "detail": "Layer 1: 40x10=400 ft2/day. Layer 2: 8x15=120 ft2/day. The key relationship here is $T=Kb$."
+        "detail": "Layer 1: 40x10=400 ft2/day. Layer 2: 8x15=120 ft2/day."
       },
       {
         "title": "Sum for total transmissivity",
-        "detail": "T_total = 400+120=520 ft2/day. The key relationship here is $T=Kb$."
+        "detail": "T_total = 400+120=520 ft2/day."
       },
       {
         "title": "Divide by total thickness to get thickness-weighted average K",
-        "detail": "K_avg = T_total/(b1+b2) = 520/25. The key relationship here is $T=Kb$."
+        "detail": "K_avg = T_total/(b1+b2) = 520/25."
       },
       {
         "title": "Answer",
@@ -3451,11 +3451,11 @@
     "steps": [
       {
         "title": "Find flow per unit width using transmissivity",
-        "detail": "q = T x i = 650 x 0.002. The key relationship here is $T=Kb$."
+        "detail": "q = T x i = 650 x 0.002."
       },
       {
         "title": "Multiply by the width of the flow section",
-        "detail": "Q_total = q x width = 1.3 x 500. The key relationship here is $T=Kb$."
+        "detail": "Q_total = q x width = 1.3 x 500."
       },
       {
         "title": "Answer",
@@ -3477,26 +3477,26 @@
       "1.78 ft",
       "3.56 ft",
       "7.13 ft",
-      "497.36 ft (wrong: used linear difference instead of ln ratio)"
+      "497.36 ft"
     ],
     "answerIndex": 1,
     "explanation": "s1-s2=15000/(2x3.1416x1200)xln(300/50)=1.989xln(6)=1.989x1.792=3.56 ft.",
     "steps": [
       {
         "title": "Recall the Thiem equation form",
-        "detail": "s1-s2 = Q/(2πT) x ln(r2/r1) - note it's the natural log of the RATIO of distances, not their difference. The key relationship here is $T=Kb$."
+        "detail": "s1-s2 = Q/(2πT) x ln(r2/r1) - note it's the natural log of the RATIO of distances, not their difference."
       },
       {
         "title": "Compute the coefficient",
-        "detail": "Q/(2πT) = 15,000/(2x3.1416x1200) ≈ 1.989. The key relationship here is $T=Kb$."
+        "detail": "Q/(2πT) = 15,000/(2x3.1416x1200) ≈ 1.989."
       },
       {
         "title": "Compute the log term",
-        "detail": "ln(300/50) = ln(6) ≈ 1.792. The key relationship here is $T=Kb$."
+        "detail": "ln(300/50) = ln(6) ≈ 1.792."
       },
       {
         "title": "Multiply",
-        "detail": "1.989 x 1.792. The key relationship here is $T=Kb$."
+        "detail": "1.989 x 1.792."
       },
       {
         "title": "Answer",
@@ -3518,18 +3518,18 @@
       "2667 ft",
       "5333 ft",
       "10667 ft",
-      "213333 ft (wrong: omits aquifer thickness)"
+      "213333 ft"
     ],
     "answerIndex": 1,
     "explanation": "Capture width=8000/(25x40x0.0015)=5333 ft.",
     "steps": [
       {
         "title": "Identify all three aquifer parameters needed",
-        "detail": "K (conductivity), b (thickness), and i (gradient) all belong in the denominator - leaving one out is a common shortcut error. The key relationship here is $T=Kb$."
+        "detail": "K (conductivity), b (thickness), and i (gradient) all belong in the denominator - leaving one out is a common shortcut error."
       },
       {
         "title": "Apply the capture-width relationship",
-        "detail": "width = Q/(K x b x i) = 8000/(25x40x0.0015). The key relationship here is $W\\approx Q/(Kbi)$."
+        "detail": "width = Q/(K x b x i) = 8000/(25x40x0.0015)."
       },
       {
         "title": "Answer",
@@ -3551,18 +3551,18 @@
       "20 ft",
       "40 ft",
       "80 ft",
-      "80 ft (wrong: ignores retardation)"
+      "60 ft"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.8/2=0.4 ft/day. distance=0.4x100=40 ft.",
     "steps": [
       {
         "title": "Find contaminant velocity",
-        "detail": "v_contam=v_groundwater/R=0.8/2. The key relationship here is $v_c=v_g/R$."
+        "detail": "v_contam=v_groundwater/R=0.8/2."
       },
       {
         "title": "Multiply by time",
-        "detail": "0.4x100. The key relationship here is $v_c=v_g/R$."
+        "detail": "0.4x100."
       },
       {
         "title": "Answer",
@@ -3584,18 +3584,18 @@
       "12 ft",
       "24 ft",
       "48 ft",
-      "72 ft (wrong: ignores R)"
+      "72 ft"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=1.2/3=0.4. dist=0.4x60=24 ft.",
     "steps": [
       {
         "title": "Find contaminant velocity",
-        "detail": "1.2/3. The key relationship here is $v_c=v_g/R$."
+        "detail": "1.2/3."
       },
       {
         "title": "Multiply by time",
-        "detail": "0.4x60. The key relationship here is $v_c=v_g/R$."
+        "detail": "0.4x60."
       },
       {
         "title": "Answer",
@@ -3617,18 +3617,18 @@
       "938 days",
       "1875 days",
       "3750 days",
-      "750 days (wrong: ignores retardation)"
+      "750 days"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.6/2.5=0.24. time=450/0.24=1875 days.",
     "steps": [
       {
         "title": "Find contaminant velocity",
-        "detail": "0.6/2.5=0.24 ft/day. The key relationship here is $v_c=v_g/R$."
+        "detail": "0.6/2.5=0.24 ft/day."
       },
       {
         "title": "Find time",
-        "detail": "time=distance/velocity=450/0.24. The key relationship here is $v_c=v_g/R$."
+        "detail": "time=distance/velocity=450/0.24."
       },
       {
         "title": "Answer",
@@ -3649,7 +3649,7 @@
     "choices": [
       "R=4.1, v=0.121 ft/day",
       "R=8.3, v=0.060 ft/day",
-      "R=8.3, v=0.500 ft/day (wrong: forgot to divide by R)",
+      "R=8.3, v=0.500 ft/day",
       "R=1.0, v=0.500 ft/day"
     ],
     "answerIndex": 1,
@@ -3657,15 +3657,15 @@
     "steps": [
       {
         "title": "Calculate R from the soil/chemical properties",
-        "detail": "R = 1 + (bulk density/porosity) x Kd = 1+(1.7/0.35)x1.5. The key relationship here is $v_c=v_g/R$."
+        "detail": "R = 1 + (bulk density/porosity) x Kd = 1+(1.7/0.35)x1.5."
       },
       {
         "title": "Compute R",
-        "detail": "R≈8.29. The key relationship here is $v_c=v_g/R$."
+        "detail": "R≈8.29."
       },
       {
         "title": "Apply R to find contaminant velocity",
-        "detail": "v_contam = v_groundwater/R = 0.5/8.29. The key relationship here is $v_c=v_g/R$."
+        "detail": "v_contam = v_groundwater/R = 0.5/8.29."
       },
       {
         "title": "Answer",
@@ -3687,22 +3687,22 @@
       "4.4 years",
       "8.8 years",
       "17.5 years",
-      "0 years (wrong: assumes both travel at the same rate)"
+      "0 years"
     ],
     "answerIndex": 1,
     "explanation": "v_A=0.7/2=0.35, t_A=560/0.35=1,600 days. v_B=0.7/6=0.1167, t_B=560/0.1167=4,800 days. Diff=(4800-1600)/365=8.8 yr.",
     "steps": [
       {
         "title": "Find each contaminant's travel time separately",
-        "detail": "t = distance / (v_groundwater/R) for each contaminant. The key relationship here is $v_c=v_g/R$."
+        "detail": "t = distance / (v_groundwater/R) for each contaminant."
       },
       {
         "title": "Compute both",
-        "detail": "t_A≈1600 days, t_B≈4800 days. The key relationship here is $v_c=v_g/R$."
+        "detail": "t_A≈1600 days, t_B≈4800 days."
       },
       {
         "title": "Find the difference and convert to years",
-        "detail": "(t_B - t_A)/365. The key relationship here is $v_c=v_g/R$."
+        "detail": "(t_B - t_A)/365."
       },
       {
         "title": "Answer",
@@ -3724,22 +3724,22 @@
       "0.034",
       "0.068",
       "0.135",
-      "1.0 (wrong: ignores degradation entirely)"
+      "1.0"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.9/4=0.225 ft/day. t=700/0.225=3111 days. Fraction remaining=0.5^(3111/800)=0.068.",
     "steps": [
       {
         "title": "Find contaminant travel time (retardation slows it down)",
-        "detail": "v_contam=0.9/4=0.225 ft/day; t=700/0.225. The key relationship here is $v_c=v_g/R$."
+        "detail": "v_contam=0.9/4=0.225 ft/day; t=700/0.225."
       },
       {
         "title": "Compute travel time",
-        "detail": "t≈3111 days. The key relationship here is $v_c=v_g/R$."
+        "detail": "t≈3111 days."
       },
       {
         "title": "Apply first-order decay over that travel time",
-        "detail": "fraction remaining = 0.5^(t/half-life) = 0.5^(3111/800). The key relationship here is $v_c=v_g/R$."
+        "detail": "fraction remaining = 0.5^(t/half-life) = 0.5^(3111/800)."
       },
       {
         "title": "Answer",
@@ -3761,18 +3761,18 @@
       "10 mrem/hr",
       "20 mrem/hr",
       "40 mrem/hr",
-      "40 mrem/hr (wrong: linear halving)"
+      "30 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "I2=80(3/6)^2=80x0.25=20 mrem/hr.",
     "steps": [
       {
         "title": "Apply the inverse square law",
-        "detail": "I2=I1(d1/d2)^2. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I2=I1(d1/d2)^2."
       },
       {
         "title": "Plug in",
-        "detail": "80x(3/6)^2=80x0.25. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "80x(3/6)^2=80x0.25."
       },
       {
         "title": "Answer",
@@ -3794,18 +3794,18 @@
       "4 mrem/hr",
       "8 mrem/hr",
       "16 mrem/hr",
-      "40 mrem/hr (wrong: linear scaling)"
+      "40 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "I2=200(1/5)^2=200x0.04=8 mrem/hr.",
     "steps": [
       {
         "title": "Apply the inverse square law",
-        "detail": "I2=I1(d1/d2)^2. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I2=I1(d1/d2)^2."
       },
       {
         "title": "Plug in",
-        "detail": "200x(1/5)^2. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "200x(1/5)^2."
       },
       {
         "title": "Answer",
@@ -3827,18 +3827,18 @@
       "5.0 ft",
       "10.0 ft",
       "20.0 ft",
-      "50.0 ft (wrong: linear scaling)"
+      "50.0 ft"
     ],
     "answerIndex": 1,
     "explanation": "d2=d1xsqrt(I1/I2)=2xsqrt(500/20)=2xsqrt(25)=2x5=10.0 ft.",
     "steps": [
       {
         "title": "Rearrange the inverse square law for distance",
-        "detail": "From I2=I1(d1/d2)^2: d2 = d1 x sqrt(I1/I2). The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "From I2=I1(d1/d2)^2: d2 = d1 x sqrt(I1/I2)."
       },
       {
         "title": "Plug in",
-        "detail": "2 x sqrt(500/20) = 2 x sqrt(25). The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "2 x sqrt(500/20) = 2 x sqrt(25)."
       },
       {
         "title": "Answer",
@@ -3859,7 +3859,7 @@
     "choices": [
       "4.9 mrem/hr",
       "9.7 mrem/hr",
-      "87.5 mrem/hr (wrong: used 8 as feet, not yards)",
+      "87.5 mrem/hr",
       "19.4 mrem/hr"
     ],
     "answerIndex": 1,
@@ -3867,11 +3867,11 @@
     "steps": [
       {
         "title": "Convert the distance to consistent units",
-        "detail": "8 yards x 3 ft/yard = 24 ft. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "8 yards x 3 ft/yard = 24 ft."
       },
       {
         "title": "Apply the inverse square law",
-        "detail": "I2=I1(d1/d2)^2=350(4/24)^2. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I2=I1(d1/d2)^2=350(4/24)^2."
       },
       {
         "title": "Answer",
@@ -3890,21 +3890,21 @@
     "hint": "This combines two separate reductions: distance (inverse square) AND shielding - apply them in sequence, not added together.",
     "question": "A source reads 1000 mrem/hr at 2 ft. A worker stands 10 ft away, behind a shield that provides 90% attenuation. What dose rate does the worker actually experience?",
     "choices": [
-      "40.0 mrem/hr (wrong: forgot the shielding)",
+      "40.0 mrem/hr",
       "4.0 mrem/hr",
       "8.0 mrem/hr",
-      "20.0 mrem/hr (wrong: linear distance scaling)"
+      "20.0 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "Distance alone: I=1000(2/10)^2=1000x0.04=40 mrem/hr. Shielding removes 90%: 40x(1-0.90)=4.0 mrem/hr.",
     "steps": [
       {
         "title": "Apply the inverse square law for distance first",
-        "detail": "I(at 10 ft, no shield) = 1000(2/10)^2 = 40 mrem/hr. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I(at 10 ft, no shield) = 1000(2/10)^2 = 40 mrem/hr."
       },
       {
         "title": "Then apply the shield's attenuation to that result",
-        "detail": "I(final) = 40 x (1-0.90). The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I(final) = 40 x (1-0.90)."
       },
       {
         "title": "Answer",
@@ -3925,7 +3925,7 @@
     "choices": [
       "27.1 mrem",
       "54.2 mrem",
-      "18.1 mrem (wrong: this is the rate, not the total dose)",
+      "18.1 mrem",
       "108.3 mrem"
     ],
     "answerIndex": 1,
@@ -3933,15 +3933,15 @@
     "steps": [
       {
         "title": "Find the dose RATE at the worker's distance",
-        "detail": "I2=I1(d1/d2)^2=650(1.5/9)^2. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I2=I1(d1/d2)^2=650(1.5/9)^2."
       },
       {
         "title": "Compute",
-        "detail": "I2≈18.06 mrem/hr. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "I2≈18.06 mrem/hr."
       },
       {
         "title": "Multiply by exposure time to find total dose",
-        "detail": "Total dose = rate x time = 18.06 x 3. The key relationship here is $I_1r_1^2=I_2r_2^2$."
+        "detail": "Total dose = rate x time = 18.06 x 3."
       },
       {
         "title": "Answer",
@@ -3962,7 +3962,7 @@
     "choices": [
       "29 ppm",
       "58 ppm",
-      "50 ppm (wrong: simple average, ignores time weighting)",
+      "50 ppm",
       "115 ppm"
     ],
     "answerIndex": 1,
@@ -3970,11 +3970,11 @@
     "steps": [
       {
         "title": "Apply the TWA formula",
-        "detail": "TWA=sum(conc x time)/total time. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "TWA=sum(conc x time)/total time."
       },
       {
         "title": "Plug in",
-        "detail": "(80x5+20x3)/8. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "(80x5+20x3)/8."
       },
       {
         "title": "Answer",
@@ -3995,18 +3995,18 @@
       "2.14",
       "4.27",
       "8.55",
-      "8.00 (wrong: raw count, no normalization)"
+      "8.00"
     ],
     "answerIndex": 1,
     "explanation": "Total hours=180x2080=374,400. IR=8x200,000/374,400=4.27.",
     "steps": [
       {
         "title": "Find total hours worked",
-        "detail": "180 x 2,080. The key relationship here is $IR=(N\\times200{,}000)/H$."
+        "detail": "180 x 2,080."
       },
       {
         "title": "Apply the incidence rate formula",
-        "detail": "IR=(incidents x 200,000)/total hours. The key relationship here is $IR=(N\\times200{,}000)/H$."
+        "detail": "IR=(incidents x 200,000)/total hours."
       },
       {
         "title": "Answer",
@@ -4024,9 +4024,9 @@
     "hint": "The shift is 8 hours total, but exposure data is only given for part of it - the remaining time counts as zero exposure, not as missing data to exclude.",
     "question": "During an 8-hour shift, a worker is exposed to 120 ppm for 3 hours and 60 ppm for 2 hours, with no exposure the rest of the shift. What is the 8-hour TWA?",
     "choices": [
-      "96 ppm (wrong: divided by 5 hours instead of the full 8-hour shift)",
-      "60 ppm",
       "96 ppm",
+      "60 ppm",
+      "75 ppm",
       "90 ppm"
     ],
     "answerIndex": 1,
@@ -4034,15 +4034,15 @@
     "steps": [
       {
         "title": "Include the full 8-hour shift in the denominator, even the unexposed time",
-        "detail": "TWA = sum(conc x time)/8 hours, not /5 hours (the exposed time only). The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "TWA = sum(conc x time)/8 hours, not /5 hours (the exposed time only)."
       },
       {
         "title": "Compute the numerator",
-        "detail": "120x3 + 60x2 + 0x3 = 480. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "120x3 + 60x2 + 0x3 = 480."
       },
       {
         "title": "Divide by the full shift length",
-        "detail": "480/8. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "480/8."
       },
       {
         "title": "Answer",
@@ -4063,18 +4063,18 @@
       "0.59",
       "1.18",
       "2.35",
-      "10.00 (wrong: made up a different hours base)"
+      "10.00"
     ],
     "answerIndex": 1,
     "explanation": "IR=5x200,000/850,000=1.18.",
     "steps": [
       {
         "title": "Apply the incidence rate formula directly with the given total hours",
-        "detail": "IR = (incidents x 200,000) / total hours. The key relationship here is $IR=(N\\times200{,}000)/H$."
+        "detail": "IR = (incidents x 200,000) / total hours."
       },
       {
         "title": "Plug in",
-        "detail": "5 x 200,000 / 850,000. The key relationship here is $IR=(N\\times200{,}000)/H$."
+        "detail": "5 x 200,000 / 850,000."
       },
       {
         "title": "Answer",
@@ -4094,7 +4094,7 @@
     "choices": [
       "23.3 ppm",
       "46.6 ppm",
-      "250.0 ppm (wrong: this is the peak, not the TWA)",
+      "250.0 ppm",
       "145.0 ppm"
     ],
     "answerIndex": 1,
@@ -4102,15 +4102,15 @@
     "steps": [
       {
         "title": "Recognize two separate questions are embedded here",
-        "detail": "Whether the STEL was exceeded (yes, 250>200) is separate from what the overall TWA is - the question asks specifically for the TWA. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "Whether the STEL was exceeded (yes, 250>200) is separate from what the overall TWA is - the question asks specifically for the TWA."
       },
       {
         "title": "Apply the TWA formula over the full 8-hour shift",
-        "detail": "TWA=(250x0.25+40x7.75)/8. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "TWA=(250x0.25+40x7.75)/8."
       },
       {
         "title": "Compute",
-        "detail": "(62.5+310)/8. The key relationship here is $TWA=\\sum C_it_i/\\sum t_i$."
+        "detail": "(62.5+310)/8."
       },
       {
         "title": "Answer",
@@ -4131,18 +4131,18 @@
       "25 mCi",
       "50 mCi",
       "100 mCi",
-      "100 mCi (wrong: linear decay)"
+      "75 mCi"
     ],
     "answerIndex": 1,
     "explanation": "n=30/10=3 half-lives. N=400x(0.5)^3=50 mCi.",
     "steps": [
       {
         "title": "Find number of half-lives elapsed",
-        "detail": "30/10=3. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "30/10=3."
       },
       {
         "title": "Apply the halving",
-        "detail": "400 -> 200 -> 100 -> 50. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "400 -> 200 -> 100 -> 50."
       },
       {
         "title": "Answer",
@@ -4170,11 +4170,11 @@
     "steps": [
       {
         "title": "Find half-lives elapsed",
-        "detail": "15/5=3. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "15/5=3."
       },
       {
         "title": "Apply halving three times",
-        "detail": "1000->500->250->125. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "1000->500->250->125."
       },
       {
         "title": "Answer",
@@ -4195,18 +4195,18 @@
       "12 days",
       "24 days",
       "48 days",
-      "8 days (wrong: just the half-life itself)"
+      "8 days"
     ],
     "answerIndex": 1,
     "explanation": "600/75=8=2^3, so 3 half-lives. t=3x8=24 days.",
     "steps": [
       {
         "title": "Find how many half-lives are needed",
-        "detail": "600/75=8, and 8=2^3, so 3 half-lives are needed. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "600/75=8, and 8=2^3, so 3 half-lives are needed."
       },
       {
         "title": "Convert to actual time",
-        "detail": "3 half-lives x 8 days/half-life. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "3 half-lives x 8 days/half-life."
       },
       {
         "title": "Answer",
@@ -4227,18 +4227,18 @@
       "7 days",
       "13 days",
       "27 days",
-      "20 days (wrong: arbitrary halving of elapsed time)"
+      "20 days"
     ],
     "answerIndex": 1,
     "explanation": "250/31.25=8=2^3, so 3 half-lives occurred in 40 days. Half-life=40/3=13.3 days.",
     "steps": [
       {
         "title": "Find how many half-lives occurred",
-        "detail": "250/31.25=8=2^3, so 3 half-lives. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "250/31.25=8=2^3, so 3 half-lives."
       },
       {
         "title": "Divide elapsed time by the number of half-lives",
-        "detail": "40 days / 3 half-lives. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "40 days / 3 half-lives."
       },
       {
         "title": "Answer",
@@ -4259,22 +4259,22 @@
       "40%",
       "80%",
       "160%",
-      "0% (wrong: assumes decay alone is already sufficient)"
+      "0%"
     ],
     "answerIndex": 1,
     "explanation": "After 18 days (3 half-lives): N=2000x0.5^3=250 mCi. Still above 50 mCi limit, so shielding must reduce it further: reduction=1-(50/250)=80%.",
     "steps": [
       {
         "title": "Find the activity remaining after decay alone",
-        "detail": "18/6=3 half-lives. N=2000x0.5^3=250 mCi. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "18/6=3 half-lives. N=2000x0.5^3=250 mCi."
       },
       {
         "title": "Compare to the limit",
-        "detail": "250 mCi is still well above the 50 mCi limit - decay alone isn't enough. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "250 mCi is still well above the 50 mCi limit - decay alone isn't enough."
       },
       {
         "title": "Find the additional shielding attenuation needed",
-        "detail": "reduction = 1-(limit/current activity) = 1-(50/250). The key relationship here is $A=A_{decay}(1-\\text{attenuation})$."
+        "detail": "reduction = 1-(limit/current activity) = 1-(50/250)."
       },
       {
         "title": "Answer",
@@ -4302,15 +4302,15 @@
     "steps": [
       {
         "title": "Find %LEL",
-        "detail": "%LEL=(reading/LEL)x100=(1.2/4.5)x100. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "%LEL=(reading/LEL)x100=(1.2/4.5)x100."
       },
       {
         "title": "Find the alarm threshold in the same units (% gas concentration)",
-        "detail": "threshold = LEL x 10% = 4.5 x 0.10. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "threshold = LEL x 10% = 4.5 x 0.10."
       },
       {
         "title": "Compare the actual reading to the threshold",
-        "detail": "1.2% gas vs 0.45% gas threshold - the reading is well above it. The key relationship here is $A=A_0(1/2)^{t/t_{1/2}}$."
+        "detail": "1.2% gas vs 0.45% gas threshold - the reading is well above it."
       },
       {
         "title": "Answer",
@@ -4338,11 +4338,11 @@
     "steps": [
       {
         "title": "Apply the present worth formula",
-        "detail": "P=F/(1+i)^n. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "P=F/(1+i)^n."
       },
       {
         "title": "Plug in",
-        "detail": "30,000/(1.07)^8. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "30,000/(1.07)^8."
       },
       {
         "title": "Answer",
@@ -4370,11 +4370,11 @@
     "steps": [
       {
         "title": "Apply the future worth formula",
-        "detail": "F=P(1+i)^n. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "F=P(1+i)^n."
       },
       {
         "title": "Plug in",
-        "detail": "10,000x(1.05)^6. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "10,000x(1.05)^6."
       },
       {
         "title": "Answer",
@@ -4395,18 +4395,18 @@
       "3.6 years",
       "7.3 years",
       "14.5 years",
-      "9.4 years (wrong: simple interest approach)"
+      "9.4 years"
     ],
     "answerIndex": 1,
     "explanation": "n=ln(14000/8000)/ln(1.08)=7.3 years.",
     "steps": [
       {
         "title": "Set up the compound interest equation",
-        "detail": "F=P(1+i)^n, so n=ln(F/P)/ln(1+i). The key relationship here is $P=F/(1+i)^n$."
+        "detail": "F=P(1+i)^n, so n=ln(F/P)/ln(1+i)."
       },
       {
         "title": "Plug in",
-        "detail": "ln(14000/8000)/ln(1.08). The key relationship here is $P=F/(1+i)^n$."
+        "detail": "ln(14000/8000)/ln(1.08)."
       },
       {
         "title": "Answer",
@@ -4426,7 +4426,7 @@
     "choices": [
       "$6,891",
       "$13,782",
-      "$13,960 (wrong: ignores quarterly compounding)",
+      "$13,960",
       "$27,563"
     ],
     "answerIndex": 1,
@@ -4434,11 +4434,11 @@
     "steps": [
       {
         "title": "Convert to a per-period rate and count of periods",
-        "detail": "i_period=6%/4=1.5%; n_periods=10x4=40 quarters. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "i_period=6%/4=1.5%; n_periods=10x4=40 quarters."
       },
       {
         "title": "Apply the present worth formula with the period values",
-        "detail": "P=F/(1+i_period)^n_periods. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "P=F/(1+i_period)^n_periods."
       },
       {
         "title": "Answer",
@@ -4466,15 +4466,15 @@
     "steps": [
       {
         "title": "Find the present worth of the lump sum alone",
-        "detail": "PW = 20,000/(1.07)^5. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "PW = 20,000/(1.07)^5."
       },
       {
         "title": "Find the present worth of the annual payment series",
-        "detail": "Sum 3,000/(1.07)^t for t=1 through 5. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "Sum 3,000/(1.07)^t for t=1 through 5."
       },
       {
         "title": "Add both present worths together",
-        "detail": "Total PW = PW(lump) + PW(series). The key relationship here is $P=F/(1+i)^n$."
+        "detail": "Total PW = PW(lump) + PW(series)."
       },
       {
         "title": "Answer",
@@ -4492,25 +4492,25 @@
     "hint": "When both a real return target and inflation are given, you need to combine them into a single nominal rate before discounting.",
     "question": "An engineer wants a real (inflation-adjusted) return of 4% per year, with inflation running at 3%/year. What is the present worth of $50,000 received in 12 years, using the equivalent nominal discount rate?",
     "choices": [
-      "$31,230 (wrong: ignores inflation entirely)",
+      "$31,230",
       "$21,904",
       "$32,856",
-      "$22,201 (wrong: simply added the two rates)"
+      "$22,201"
     ],
     "answerIndex": 1,
     "explanation": "Nominal rate=(1.04)(1.03)-1=0.0712. PV=50000/(1+0.0712)^12=21,904.",
     "steps": [
       {
         "title": "Combine real return and inflation into a nominal rate",
-        "detail": "nominal = (1+real)(1+inflation)-1 = (1.04)(1.03)-1 - this is NOT simply adding the two rates. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "nominal = (1+real)(1+inflation)-1 = (1.04)(1.03)-1 - this is NOT simply adding the two rates."
       },
       {
         "title": "Compute the nominal rate",
-        "detail": "≈7.12%. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "≈7.12%."
       },
       {
         "title": "Discount the future value using the nominal rate",
-        "detail": "PV=50,000/(1+nominal)^12. The key relationship here is $P=F/(1+i)^n$."
+        "detail": "PV=50,000/(1+nominal)^12."
       },
       {
         "title": "Answer",
@@ -4531,18 +4531,18 @@
       "1250 units",
       "2500 units",
       "5000 units",
-      "1429 units (wrong: ignores variable cost)"
+      "1429 units"
     ],
     "answerIndex": 1,
     "explanation": "BE=40000/(28-12)=2500 units.",
     "steps": [
       {
         "title": "Apply the breakeven formula",
-        "detail": "BE=FC/(Price-VC). The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "BE=FC/(Price-VC)."
       },
       {
         "title": "Plug in",
-        "detail": "40,000/(28-12). The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "40,000/(28-12)."
       },
       {
         "title": "Answer",
@@ -4563,18 +4563,18 @@
       "$2,500",
       "$5,000",
       "$10,000",
-      "$5,455 (wrong: ignores salvage value)"
+      "$5,455"
     ],
     "answerIndex": 1,
     "explanation": "dep=(60000-5000)/11=5,000.",
     "steps": [
       {
         "title": "Apply straight-line depreciation",
-        "detail": "dep=(Cost-Salvage)/Life. The key relationship here is $D=(C-S)/n$."
+        "detail": "dep=(Cost-Salvage)/Life."
       },
       {
         "title": "Plug in",
-        "detail": "(60,000-5,000)/11. The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "(60,000-5,000)/11."
       },
       {
         "title": "Answer",
@@ -4592,21 +4592,21 @@
     "hint": "Reaching a target PROFIT (not just breaking even) means treating the target profit like an additional fixed cost to cover.",
     "question": "Fixed costs are $75,000, variable cost is $18/unit, price is $45/unit. How many units must be sold to earn a profit of $30,000 (not just break even)?",
     "choices": [
-      "2778 units (wrong: this is just the breakeven point, ignoring the profit target)",
+      "2778 units",
       "3889 units",
       "7778 units",
-      "1111 units (wrong: ignores fixed costs entirely)"
+      "1111 units"
     ],
     "answerIndex": 1,
     "explanation": "Units=(FC+target profit)/(Price-VC)=(75000+30000)/(45-18)=3889.",
     "steps": [
       {
         "title": "Treat the target profit as an additional amount to cover, like fixed costs",
-        "detail": "Units = (Fixed Costs + Target Profit)/(Price - Variable Cost). The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "Units = (Fixed Costs + Target Profit)/(Price - Variable Cost)."
       },
       {
         "title": "Plug in",
-        "detail": "(75,000+30,000)/(45-18). The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "(75,000+30,000)/(45-18)."
       },
       {
         "title": "Answer",
@@ -4624,25 +4624,25 @@
     "hint": "Book value is what's left after subtracting accumulated depreciation - not the annual depreciation amount itself.",
     "question": "Equipment costs $120,000, salvage $15,000, 8-year life, straight-line depreciation. What is the book value after 3 years?",
     "choices": [
-      "$39,375 (wrong: this is accumulated depreciation, not book value)",
+      "$39,375",
       "$80,625",
       "$56,438",
-      "$120,000 (wrong: no depreciation applied)"
+      "$120,000"
     ],
     "answerIndex": 1,
     "explanation": "dep/yr=(120000-15000)/8=13,125. Accumulated after 3 yr=39,375. Book value=120000-39,375=80,625.",
     "steps": [
       {
         "title": "Find annual depreciation",
-        "detail": "(120,000-15,000)/8. The key relationship here is $D=(C-S)/n$."
+        "detail": "(120,000-15,000)/8."
       },
       {
         "title": "Find accumulated depreciation over 3 years",
-        "detail": "dep/yr x 3. The key relationship here is $D=(C-S)/n$."
+        "detail": "dep/yr x 3."
       },
       {
         "title": "Subtract from original cost to find book value",
-        "detail": "Book value = Cost - accumulated depreciation. The key relationship here is $D=(C-S)/n$."
+        "detail": "Book value = Cost - accumulated depreciation."
       },
       {
         "title": "Answer",
@@ -4663,18 +4663,18 @@
       "1500 units",
       "3000 units",
       "6000 units",
-      "-3000 units (wrong sign in denominator)"
+      "-3000 units"
     ],
     "answerIndex": 1,
     "explanation": "FC_A+VC_A x Q=FC_B+VC_B x Q. 20000+25Q=50000+15Q. 10Q=30000. Q=3000.",
     "steps": [
       {
         "title": "Set total cost of A equal to total cost of B",
-        "detail": "FC_A + VC_A(Q) = FC_B + VC_B(Q). The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "FC_A + VC_A(Q) = FC_B + VC_B(Q)."
       },
       {
         "title": "Solve for Q",
-        "detail": "20,000+25Q = 50,000+15Q, so 10Q=30,000. The key relationship here is $TC=FC+VC\\,Q$."
+        "detail": "20,000+25Q = 50,000+15Q, so 10Q=30,000."
       },
       {
         "title": "Answer",
@@ -4692,17 +4692,17 @@
     "hint": "Selling an asset above its book value triggers a taxable gain - find book value first, then the gain, then the tax owed on that gain.",
     "question": "Equipment ($200,000 cost, $20,000 salvage, 10-year life, straight-line) is sold after 4 years for $140,000. At a 30% tax rate, what tax is owed on the sale (if any)?",
     "choices": [
-      "$60,000 (wrong: taxed the full original cost)",
+      "$60,000",
       "$3,600",
-      "$42,000 (wrong: taxed the full sale price)",
-      "$0 (wrong: assumes no gain occurred)"
+      "$42,000",
+      "$0"
     ],
     "answerIndex": 1,
     "explanation": "dep/yr=(200000-20000)/10=18000. Book value after 4 yr=200000-18000x4=128,000. Gain=140000-128,000=12,000. Tax=gain x0.30=3,600.",
     "steps": [
       {
         "title": "Find annual depreciation and book value at time of sale",
-        "detail": "dep/yr=(200,000-20,000)/10=18,000/yr. Book value after 4 years = 200,000-18,000x4. The key relationship here is $D=(C-S)/n$."
+        "detail": "dep/yr=(200,000-20,000)/10=18,000/yr. Book value after 4 years = 200,000-18,000x4."
       },
       {
         "title": "Compute book value",
@@ -4710,11 +4710,11 @@
       },
       {
         "title": "Find the taxable gain (sale price minus book value)",
-        "detail": "Gain = 140,000 - book value. The key relationship here is $D=(C-S)/n$."
+        "detail": "Gain = 140,000 - book value."
       },
       {
         "title": "Apply the tax rate to the gain only",
-        "detail": "Tax = gain x 0.30. The key relationship here is $\\text{Tax}=\\text{gain}\\times\\text{tax rate}$."
+        "detail": "Tax = gain x 0.30."
       },
       {
         "title": "Answer",
@@ -4742,11 +4742,11 @@
     "steps": [
       {
         "title": "Apply the cost index formula",
-        "detail": "Cost_new=Cost_old x(Index_new/Index_old). The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "Cost_new=Cost_old x(Index_new/Index_old)."
       },
       {
         "title": "Plug in",
-        "detail": "150,000 x (600/480). The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "150,000 x (600/480)."
       },
       {
         "title": "Answer",
@@ -4774,11 +4774,11 @@
     "steps": [
       {
         "title": "Apply the effective rate formula",
-        "detail": "eff=(1+r/m)^m - 1. The key relationship here is $i_{eff}=(1+r/m)^m-1$."
+        "detail": "eff=(1+r/m)^m - 1."
       },
       {
         "title": "Plug in",
-        "detail": "(1+0.09/12)^12 - 1. The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "(1+0.09/12)^12 - 1."
       },
       {
         "title": "Answer",
@@ -4798,7 +4798,7 @@
     "choices": [
       "$54,643",
       "$109,286",
-      "$101,494 (wrong: assumed a flat 3% annual escalation instead of using the actual index)",
+      "$101,494",
       "$218,571"
     ],
     "answerIndex": 1,
@@ -4806,7 +4806,7 @@
     "steps": [
       {
         "title": "Apply the cost index ratio directly",
-        "detail": "Cost_new=Cost_old x (Index_new/Index_old) = 85,000x(540/420). The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "Cost_new=Cost_old x (Index_new/Index_old) = 85,000x(540/420)."
       },
       {
         "title": "Answer",
@@ -4824,7 +4824,7 @@
     "hint": "Find the effective annual rate first, then use it (not the nominal rate) in the compound growth formula.",
     "question": "$15,000 is invested at a nominal 8% annual rate, compounded quarterly, for 5 years. What is the future worth?",
     "choices": [
-      "$22,040 (wrong: used nominal rate directly, ignoring quarterly compounding)",
+      "$22,040",
       "$22,289",
       "$28,976",
       "$15,000"
@@ -4834,15 +4834,15 @@
     "steps": [
       {
         "title": "Convert the nominal rate to an effective annual rate first",
-        "detail": "eff=(1+0.08/4)^4-1. The key relationship here is $i_{eff}=(1+r/m)^m-1$."
+        "detail": "eff=(1+0.08/4)^4-1."
       },
       {
         "title": "Compute",
-        "detail": "eff≈8.24%. The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "eff≈8.24%."
       },
       {
         "title": "Use the effective rate in the future worth formula",
-        "detail": "F=P(1+eff)^n=15,000(1+0.0824)^5. The key relationship here is $i_{eff}=(1+r/m)^m-1$."
+        "detail": "F=P(1+eff)^n=15,000(1+0.0824)^5."
       },
       {
         "title": "Answer",
@@ -4860,17 +4860,17 @@
     "hint": "This chains a cost-index escalation with a subsequent depreciation calculation - escalate the cost first, then depreciate the escalated value.",
     "question": "A piece of equipment cost $95,000 when the cost index was 350. Today's index is 490. If a NEW unit is purchased today at the escalated cost, with a 8,000 salvage value and 15-year life, what is the annual straight-line depreciation?",
     "choices": [
-      "$5,800 (wrong: used the old, non-escalated cost)",
+      "$5,800",
       "$8,333",
       "$16,667",
-      "$8,867 (wrong: ignored salvage value)"
+      "$8,867"
     ],
     "answerIndex": 1,
     "explanation": "Escalated cost=95000x(490/350)=133,000. Annual dep=(133,000-8000)/15=8,333.",
     "steps": [
       {
         "title": "Escalate the original cost to today's dollars using the cost index",
-        "detail": "Cost_today=95,000x(490/350). The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "Cost_today=95,000x(490/350)."
       },
       {
         "title": "Compute",
@@ -4878,7 +4878,7 @@
       },
       {
         "title": "Apply straight-line depreciation to the ESCALATED cost",
-        "detail": "dep=(Cost_today - Salvage)/Life. The key relationship here is $D=(C_{today}-S)/n$."
+        "detail": "dep=(Cost_today - Salvage)/Life."
       },
       {
         "title": "Answer",
@@ -4896,7 +4896,7 @@
     "hint": "Continuous compounding uses e^(rn) rather than the standard (1+r/m)^m form - recognize which compounding scenario you're in.",
     "question": "$40,000 grows at a nominal 10% annual rate, compounded CONTINUOUSLY, for 6 years. What is the future worth? (F=Pe^(rn))",
     "choices": [
-      "$70,862 (wrong: used annual compounding instead of continuous)",
+      "$70,862",
       "$72,885",
       "$87,462",
       "$40,000"
@@ -4906,11 +4906,11 @@
     "steps": [
       {
         "title": "Recognize continuous compounding needs the exponential form",
-        "detail": "F=Pe^(rn), not the standard (1+i)^n form used for discrete compounding. The key relationship here is $F=Pe^{rn}$."
+        "detail": "F=Pe^(rn), not the standard (1+i)^n form used for discrete compounding."
       },
       {
         "title": "Plug in",
-        "detail": "F=40,000 x e^(0.10x6) = 40,000 x e^0.6. The key relationship here is $C_2=C_1(I_2/I_1)$."
+        "detail": "F=40,000 x e^(0.10x6) = 40,000 x e^0.6."
       },
       {
         "title": "Answer",
@@ -4938,15 +4938,15 @@
     "steps": [
       {
         "title": "Convert mass concentration to molar concentration",
-        "detail": "0.0237 mol/m3 = 1,850 mg/m3 ÷ 78,000 mg/mol (78 g/mol converted to mg/mol). The key relationship here is $ppm_V=(\\text{mol gas}/\\text{mol air})\\times10^6$."
+        "detail": "0.0237 mol/m3 = 1,850 mg/m3 ÷ 78,000 mg/mol (78 g/mol converted to mg/mol)."
       },
       {
         "title": "Convert moles to an equivalent gas volume using molar volume",
-        "detail": "0.0237 mol/m3 x 24.45 L/mol = 0.579 L of benzene vapor per m3 of air. The key relationship here is $ppm_V=(\\text{mol gas}/\\text{mol air})\\times10^6$."
+        "detail": "0.0237 mol/m3 x 24.45 L/mol = 0.579 L of benzene vapor per m3 of air."
       },
       {
         "title": "Convert that volume ratio to ppmV",
-        "detail": "0.579 L per 1,000 L of air = 579 parts per million by volume. The key relationship here is $ppm_V=(\\text{mol gas}/\\text{mol air})\\times10^6$."
+        "detail": "0.579 L per 1,000 L of air = 579 parts per million by volume."
       },
       {
         "title": "Answer",
@@ -4974,11 +4974,11 @@
     "steps": [
       {
         "title": "Recall what a Phase I ESA covers",
-        "detail": "Records review, site reconnaissance, and interviews are all standard, required Phase I components. The key relationship here is $\\text{Phase I}\\rightarrow\\text{records/reconnaissance};\\ \\text{Phase II}\\rightarrow\\text{sampling/testing}$."
+        "detail": "Records review, site reconnaissance, and interviews are all standard, required Phase I components."
       },
       {
         "title": "Recall what it explicitly excludes",
-        "detail": "Sampling of any kind (soil, groundwater, etc.) is outside Phase I's scope by definition. The key relationship here is $\\text{Phase I}\\rightarrow\\text{records/reconnaissance};\\ \\text{Phase II}\\rightarrow\\text{sampling/testing}$."
+        "detail": "Sampling of any kind (soil, groundwater, etc.) is outside Phase I's scope by definition."
       },
       {
         "title": "Answer",
@@ -5006,19 +5006,19 @@
     "steps": [
       {
         "title": "Recall the Reynolds number formula",
-        "detail": "Re = vD/ν, using velocity, diameter, and kinematic viscosity in consistent units. The key relationship here is $Re=vD/\\nu$."
+        "detail": "Re = vD/ν, using velocity, diameter, and kinematic viscosity in consistent units."
       },
       {
         "title": "Plug in",
-        "detail": "Re = (0.8 ft/s)(0.5 ft) / (1.059x10^-5 ft2/s). The key relationship here is $Re=vD/\\nu$."
+        "detail": "Re = (0.8 ft/s)(0.5 ft) / (1.059x10^-5 ft2/s)."
       },
       {
         "title": "Compute",
-        "detail": "0.4 / 1.059x10^-5 ≈ 37,770. The key relationship here is $Re=vD/\\nu$."
+        "detail": "0.4 / 1.059x10^-5 ≈ 37,770."
       },
       {
         "title": "Compare to the turbulent threshold",
-        "detail": "37,770 is well above ~4,000. The key relationship here is $Re=vD/\\nu$."
+        "detail": "37,770 is well above ~4,000."
       },
       {
         "title": "Answer",
@@ -5701,22 +5701,30 @@
     "difficulty": "hard",
     "question": "A manometer contains water and mercury. Starting at point A, you move 2 ft downward through water and then 1 ft upward through mercury to point B. If A is 10.0 psi, what is B approximately? Use γwater=62.4 and γHg=846 lb/ft³.",
     "choices": [
-      "4.9 psi",
+      "5.0 psi",
       "6.2 psi",
       "8.2 psi",
       "14.7 psi"
     ],
-    "answerIndex": 2,
-    "explanation": "Point B is approximately 8.2 psi.",
+    "answerIndex": 0,
+    "explanation": "Walking from A to B: moving 2 ft down through water adds (62.4)(2)/144 = 0.867 psi; moving 1 ft up through mercury subtracts (846)(1)/144 = 5.875 psi. P_B=10.0+0.867-5.875=4.99 psi, approximately 5.0 psi.",
     "concept": "Manometer direction determines the signs.",
     "steps": [
       {
-        "title": "Walk the pressure path",
-        "detail": "Going down through water adds pressure; going up through mercury subtracts pressure."
+        "title": "Start at point A",
+        "detail": "The pressure at A is 10.0 psi."
       },
       {
-        "title": "Calculate",
-        "detail": "$P_B=10+(62.4)(2)/144-(846)(1)/144=8.20\\,psi$. $\\boxed{P_B\\approx8.2\\,psi}$"
+        "title": "Move down through water",
+        "detail": "Pressure increases by γh=(62.4 lb/ft³)(2 ft)/144=0.867 psi."
+      },
+      {
+        "title": "Move up through mercury",
+        "detail": "Pressure decreases by γh=(846 lb/ft³)(1 ft)/144=5.875 psi."
+      },
+      {
+        "title": "Calculate pressure at B",
+        "detail": "P_B=10.0+0.867−5.875=4.99 psi, approximately 5.0 psi."
       }
     ],
     "shortcut": "Do not use water specific weight for the mercury segment.",
@@ -5729,22 +5737,30 @@
     "difficulty": "hard",
     "question": "A channel has roughness n=0.030, hydraulic radius 1.5 ft, and slope 0.0025. What is the approximate velocity?",
     "choices": [
-      "0.18 ft/s",
+      "3.25 ft/s",
       "0.75 ft/s",
       "1.06 ft/s",
       "2.50 ft/s"
     ],
-    "answerIndex": 2,
-    "explanation": "The velocity is approximately 1.06 ft/s.",
+    "answerIndex": 0,
+    "explanation": "For U.S. customary units, v=(1.49/n)R^(2/3)S^(1/2)=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=3.25 ft/s.",
     "concept": "Roughness, hydraulic radius, and slope are the recognition trio.",
     "steps": [
       {
         "title": "Recognize the open-channel setup",
-        "detail": "Roughness, hydraulic radius, and slope identify an open-channel resistance relationship."
+        "detail": "Roughness n, hydraulic radius R, and slope S identify Manning's equation."
       },
       {
-        "title": "Calculate",
-        "detail": "$v=(1/0.030)(1.5)^{2/3}(0.0025)^{1/2}\\approx1.06\\,ft/s$. $\\boxed{v\\approx1.06\\,ft/s}$"
+        "title": "Use the U.S. customary Manning equation",
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
+      },
+      {
+        "title": "Substitute the values",
+        "detail": "v=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=3.25 ft/s."
+      },
+      {
+        "title": "Answer",
+        "detail": "The approximate mean velocity is 3.25 ft/s."
       }
     ],
     "shortcut": "Do not use pipe diameter in place of hydraulic radius.",
@@ -5842,12 +5858,12 @@
     "question": "A $75,000 cost occurs 3 years from now at 8% annual interest. What is its present worth?",
     "choices": [
       "$59,500",
-      "$66,140",
+      "$59,525",
       "$75,000",
       "$94,460"
     ],
     "answerIndex": 1,
-    "explanation": "The present worth is about $59,500.",
+    "explanation": "Present worth discounts a future cost: P=F/(1+i)^n=75,000/(1.08)^3=$59,525 (approximately).",
     "concept": "Moving a future value to today means dividing by the growth factor.",
     "steps": [
       {
@@ -5856,7 +5872,7 @@
       },
       {
         "title": "Calculate",
-        "detail": "$P=75000/(1.08)^3\\approx59,525$. $\\boxed{P\\approx\\$59,500}$"
+        "detail": "$P=75000/(1.08)^3\\approx59,525$. $\\boxed{P\\approx\\$59,525}$"
       }
     ],
     "shortcut": "Do not compound the future cost again.",
@@ -5935,12 +5951,12 @@
     "concept": "Count half-lives before calculating.",
     "steps": [
       {
-        "title": "Recognize the time pattern",
-        "detail": "Eight years equals two half-lives of four years each."
+        "title": "Calculate the number of half-lives",
+        "detail": "8 years ÷ 4 years per half-life = 2 half-lives."
       },
       {
-        "title": "Apply the repeated reduction",
-        "detail": "After one half-life: 40 mg/L. After two: 20 mg/L. Wait: starting at 80, two half-lives gives $80(1/2)^2=20\\,mg/L$. $\\boxed{C=20\\,mg/L}$"
+        "title": "Apply the repeated halving",
+        "detail": "After 1 half-life: 80/2 = 40 mg/L. After 2 half-lives: 40/2 = 20 mg/L. Equivalently, C=80(1/2)^2=20 mg/L."
       }
     ],
     "shortcut": "Do not halve only once when two half-lives have elapsed.",
