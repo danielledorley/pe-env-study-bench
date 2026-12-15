@@ -164,7 +164,7 @@
       },
       {
         "title": "Compare with the balloon capacity",
-        "detail": "61.5 L is less than the 65 L capacity, so the gas fits."
+        "detail": "61.5 L is below the balloon's 65 L capacity, so it fits."
       },
       {
         "title": "Answer",
@@ -565,7 +565,7 @@
       "2.1 mg/L",
       "4.1 mg/L",
       "8.2 mg/L",
-      "46.0 mg/L (wrong: linear scaling)"
+      "46.0 mg/L"
     ],
     "answerIndex": 1,
     "explanation": "k=-ln(18.4/50)/2=0.500/hr. C(5)=50e^(-0.500x5)=4.1 mg/L.",
@@ -698,7 +698,7 @@
     "hint": "When two devices are in series, think about what fraction survives each stage in sequence.",
     "question": "Gas passes through a cyclone (60% efficient) followed by a scrubber (50% efficient on what remains). What is the overall system removal efficiency?",
     "choices": [
-      "110% (wrong: simple addition)",
+      "110%",
       "80%",
       "60%",
       "100%"
@@ -733,10 +733,10 @@
       "Outlet = 0.60 gr/scf - fails",
       "Outlet = 0.30 gr/scf - fails",
       "Outlet = 0.30 gr/scf - meets limit",
-      "Outlet = 0.3 gr/scf - meets limit exactly"
+      "Outlet = 0.35 gr/scf - fails"
     ],
     "answerIndex": 2,
-    "explanation": "Cout = 5.0(1-0.94) = 0.30 gr/scf, which is below the 0.3 gr/scf limit.",
+    "explanation": "Cout=Cin(1−efficiency)=5.0(1−0.94)=0.30 gr/scf. This equals the permit cap of 0.30 gr/scf, so the device meets the limit exactly.",
     "steps": [
       {
         "title": "Find the actual outlet concentration",
@@ -748,7 +748,7 @@
       },
       {
         "title": "Compare to the permit limit",
-        "detail": "0.30 < 0.3, so it meets the limit."
+        "detail": "0.30 gr/scf equals the 0.30 gr/scf permit cap, so it meets the limit exactly."
       },
       {
         "title": "Answer",
@@ -766,7 +766,7 @@
     "hint": "Break this into two stages: find the concentration after stage one, then figure out what the second stage still needs to do.",
     "question": "A facility needs 97% overall particulate removal from an inlet loading of 6.0 gr/scf. The first control device (a cyclone) only achieves 70% efficiency. What efficiency must a second device (in series) achieve to meet the overall target?",
     "choices": [
-      "27% (wrong: simple subtraction)",
+      "27%",
       "90%",
       "97%",
       "50%"
@@ -1184,7 +1184,7 @@
     "choices": [
       "389,820 yd3",
       "779,640 yd3",
-      "657,000 yd3 (wrong: uses only starting population)",
+      "657,000 yd3",
       "1,169,460 yd3"
     ],
     "answerIndex": 1,
@@ -1218,7 +1218,7 @@
     "hint": "Not all generated waste ends up in the landfill - some is diverted.",
     "question": "A city of 60,000 generates 3.8 lb/person/day of waste, but a recycling program diverts 35% of it before landfilling. Remaining waste is compacted at 1250 lb/yd3. What annual landfill airspace volume (yd3) is required?",
     "choices": [
-      "66,576 yd3 (wrong: ignores recycling)",
+      "66,576 yd3",
       "43,274 yd3",
       "86,549 yd3",
       "54,093,000 yd3"
@@ -1360,7 +1360,7 @@
       "1.8 ft/s",
       "3.7 ft/s",
       "7.4 ft/s",
-      "1650.1 ft/s (wrong: no unit conversion)"
+      "1650.1 ft/s"
     ],
     "answerIndex": 1,
     "explanation": "Q=900/448.8=2.01 cfs. A=pi(0.833)^2/4=0.545 ft2. v=2.01/0.545=3.7 ft/s.",
@@ -1427,7 +1427,7 @@
     "hint": "A utility is proposing to upsize a pipe - continuity tells you how much velocity (and therefore erosion/wear potential) actually changes.",
     "question": "A utility is considering upsizing a pipe from 12 inches to 15 inches to carry the same 15 cfs design flow. By what percentage does velocity decrease?",
     "choices": [
-      "25% (wrong: uses diameter ratio directly)",
+      "25%",
       "36%",
       "72%",
       "15%"
@@ -1537,7 +1537,7 @@
       "55 cfs",
       "110 cfs",
       "220 cfs",
-      "4 cfs (forgot to multiply by area)"
+      "4 cfs"
     ],
     "answerIndex": 1,
     "explanation": "v=(1.49/0.017)(2.0)^0.667(0.001)^0.5=4.40 ft/s. Q=vA=4.40x25=110 cfs.",
@@ -1640,7 +1640,7 @@
       "Capacity ≈ 39 cfs - inadequate",
       "Capacity ≈ 79 cfs - adequate",
       "Capacity ≈ 79 cfs - inadequate (wrong conclusion)",
-      "Capacity ≈ 3 cfs (forgot to multiply by area)"
+      "Capacity ≈ 3 cfs"
     ],
     "answerIndex": 1,
     "explanation": "v=(1.49/0.022)(1.6)^0.667(0.0008)^0.5=2.62 ft/s. Q=vA=2.62x30=78.6 cfs, which is above the 45 cfs design flow.",
@@ -1746,7 +1746,7 @@
     "choices": [
       "9.8 cfs",
       "19.6 cfs",
-      "24.1 cfs (wrong: simple average of C, not area-weighted)",
+      "24.1 cfs",
       "39.2 cfs"
     ],
     "answerIndex": 1,
@@ -1781,10 +1781,10 @@
     "hint": "The rainfall intensity is given in the wrong units for this US-customary formula - convert first.",
     "question": "A 12-acre site (C=0.6) has a design storm intensity of 45 mm/hr. What is the peak runoff in cfs? (1 in = 25.4 mm)",
     "choices": [
-      "162.0 cfs (wrong: mm/hr used directly)",
+      "162.0 cfs",
       "12.8 cfs",
       "25.5 cfs",
-      "324.0 cfs (wrong: mm/hr used directly)"
+      "324.0 cfs"
     ],
     "answerIndex": 1,
     "explanation": "i=45/25.4=1.77 in/hr. Q=0.6x1.77x12=12.8 cfs.",
@@ -1814,9 +1814,9 @@
     "hint": "This is really two Rational Method calculations - before and after - then a comparison.",
     "question": "A 20-acre site currently has C=0.3 (undeveloped). After development it will have C=0.75. At a design intensity of 3.0 in/hr, how much additional peak runoff (cfs) will the development generate, and would a detention basin need to handle this difference to maintain pre-development discharge rates?",
     "choices": [
-      "45.0 cfs (wrong: post-development flow only)",
+      "45.0 cfs",
       "27.0 cfs additional",
-      "18.0 cfs (wrong: pre-development flow only)",
+      "18.0 cfs",
       "54.0 cfs additional"
     ],
     "answerIndex": 1,
@@ -1851,10 +1851,10 @@
     "hint": "An IDF curve gives different intensities for different storm durations - make sure you're using the intensity for the duration that actually applies to this site's time of concentration, not just the first number you see.",
     "question": "A site's time of concentration is 25 minutes. An IDF curve shows the 5-minute intensity as 6.2 in/hr and the 25-minute intensity as 3.4 in/hr for the design storm. For an 8.5-acre site with C=0.55, what is the peak runoff?",
     "choices": [
-      "29.0 cfs (wrong: used 5-min intensity)",
+      "29.0 cfs",
       "15.9 cfs",
       "31.8 cfs",
-      "22.4 cfs (wrong: averaged both intensities)"
+      "22.4 cfs"
     ],
     "answerIndex": 1,
     "explanation": "Time of concentration (25 min) means the 25-min intensity applies: Q=0.55x3.4x8.5=15.9 cfs.",
@@ -1998,7 +1998,7 @@
       "7520 ft3",
       "15040 ft3",
       "30080 ft3",
-      "112500 ft3 (wrong: no unit conversion)"
+      "112500 ft3"
     ],
     "answerIndex": 1,
     "explanation": "Q=2500/448.8=5.57 cfs. V=Qt=5.57x(45x60)=15040 ft3.",
@@ -2073,7 +2073,7 @@
     "hint": "The plant flow is split evenly across multiple parallel trains - size just one train, not the whole plant flow.",
     "question": "A 6.0 MGD plant splits its flow evenly across 3 parallel flocculation trains, each needing 25 minutes of detention time. What volume must EACH train provide?",
     "choices": [
-      "13923 ft3 (wrong: sized for full plant flow)",
+      "13923 ft3",
       "4641 ft3",
       "9282 ft3",
       "9 ft3"
@@ -2206,7 +2206,7 @@
     "hint": "The chemical isn't 100% pure - you need more of the actual product to deliver the same effective dose.",
     "question": "A plant needs a dose equivalent to 20 mg/L of active chemical at a flow of 4.0 MGD, but the commercial product is only 65% pure. How many lb/day of the commercial PRODUCT must be fed?",
     "choices": [
-      "667 lb/day (wrong: ignores purity)",
+      "667 lb/day",
       "1026 lb/day",
       "2053 lb/day",
       "434 lb/day (wrong direction)"
@@ -2281,7 +2281,7 @@
       "$180,820 only (using only the low dose)",
       "$180,820 to $331,502",
       "$331,502 only (using only the high dose)",
-      "$512,322 (wrong: summed instead of ranged)"
+      "$512,322"
     ],
     "answerIndex": 1,
     "explanation": "Low: lb/day=550, annual=$180,820. High: lb/day=1009, annual=$331,502.",
@@ -2416,8 +2416,8 @@
     "choices": [
       "65 mg/L",
       "130 mg/L",
-      "310 mg/L (wrong: used total hardness)",
-      "180 mg/L (wrong: used alkalinity)"
+      "310 mg/L",
+      "180 mg/L"
     ],
     "answerIndex": 1,
     "explanation": "Carbonate hardness=min(310,180)=180. Non-carbonate hardness=total-carbonate=310-180=130 mg/L.",
@@ -2450,7 +2450,7 @@
     "hint": "This chains a hardness-to-lime stoichiometric conversion with a purity correction, similar to the chemical dosing problems.",
     "question": "Removing 280 mg/L of carbonate hardness (as CaCO3) requires an equivalent amount of lime, Ca(OH)2 (MW=74), on a roughly 1:1 molar-equivalent basis by CaCO3 weight-equivalence (74 lb lime per 100 lb CaCO3 hardness). If the available hydrated lime is only 90% pure, what dose (mg/L, as product) is needed?",
     "choices": [
-      "207 mg/L (wrong: ignores purity)",
+      "207 mg/L",
       "230 mg/L",
       "460 mg/L",
       "280 mg/L"
@@ -2486,7 +2486,7 @@
     "hint": "This is a weighted-average mixing problem across three water sources with different hardness levels.",
     "question": "A utility blends three groundwater sources in the ratio 40:35:25 (by volume) with hardness levels of 250, 310, and 180 mg/L as CaCO3 respectively. What is the hardness of the blended water?",
     "choices": [
-      "247 mg/L (wrong: simple average, ignores blend ratio)",
+      "247 mg/L",
       "254 mg/L",
       "304 mg/L",
       "310 mg/L (highest source only)"
@@ -2582,7 +2582,7 @@
     "hint": "When a sample is diluted before incubation, the raw DO drop has to be scaled up by the dilution factor.",
     "question": "A wastewater sample is diluted 1:10 before the BOD test. The diluted bottle's DO drops from 8.0 to 5.5 mg/L over 5 days. What is the BOD5 of the ORIGINAL (undiluted) sample?",
     "choices": [
-      "2.5 mg/L (wrong: forgot the dilution factor)",
+      "2.5 mg/L",
       "25.0 mg/L",
       "50.0 mg/L",
       "80.0 mg/L"
@@ -2614,7 +2614,7 @@
     "hint": "The seed used to inoculate the bottle also consumes oxygen, and that has to be subtracted out.",
     "question": "A seeded BOD bottle's DO drops from 8.5 to 3.0 mg/L over 5 days. The seed itself is known to account for 0.4 mg/L of that oxygen consumption. What is the sample's true BOD5?",
     "choices": [
-      "5.5 mg/L (wrong: ignores seed correction)",
+      "5.5 mg/L",
       "5.1 mg/L",
       "5.9 mg/L",
       "0.4 mg/L"
@@ -2680,8 +2680,8 @@
     "choices": [
       "3363 lb/day",
       "6725 lb/day",
-      "91 lb/day (wrong: this is a percentage, not a mass)",
-      "7356 lb/day (wrong: uses inlet BOD only)"
+      "91 lb/day",
+      "7356 lb/day"
     ],
     "answerIndex": 1,
     "explanation": "Removed conc=210-18=192 mg/L. lb/day=192x4.2x8.34=6725.",
@@ -2781,7 +2781,7 @@
       "0.37 /day",
       "0.74 /day",
       "1.48 /day",
-      "0.08 /day (wrong: used raw concentrations, not masses)"
+      "0.08 /day"
     ],
     "answerIndex": 1,
     "explanation": "BOD load=190x2.8x8.34=4437 lb/day. MLVSS mass=2400x0.3x8.34=6005 lb. F/M=4437/6005=0.74.",
@@ -2849,7 +2849,7 @@
       "562 lb/day",
       "1125 lb/day",
       "2250 lb/day",
-      "72000 lb/day (wrong: multiplied instead of divided)"
+      "72000 lb/day"
     ],
     "answerIndex": 1,
     "explanation": "WAS=MLVSS/SRT=9000/8=1125 lb/day.",
@@ -2881,7 +2881,7 @@
       "0.13 MG",
       "0.27 MG",
       "0.54 MG",
-      "0.79 MG (wrong: ignores F/M target and 8.34)"
+      "0.79 MG"
     ],
     "answerIndex": 1,
     "explanation": "MLVSS mass needed=BODload/target F/M=2200/0.35=6286 lb. Volume(MG)=mass/(conc x8.34)=6286/(2800x8.34)=0.27 MG.",
@@ -2981,7 +2981,7 @@
       "619 gpd/ft2",
       "1238 gpd/ft2",
       "2476 gpd/ft2",
-      "58333 gpd/ft2 (wrong: divided by diameter, not area)"
+      "58333 gpd/ft2"
     ],
     "answerIndex": 1,
     "explanation": "A=pi(30)^2=2827 ft2. SOR=3,500,000/2827=1238 gpd/ft2.",
@@ -3015,9 +3015,9 @@
     "hint": "Find the mass actually captured by the primary clarifier - not the mass that entered, and not the percentage.",
     "question": "A primary clarifier receives 6.0 MGD at 220 mg/L TSS and discharges at 140 mg/L TSS. How many lb/day of solids are captured?",
     "choices": [
-      "11009 lb/day (wrong: uses influent only)",
+      "11009 lb/day",
       "4003 lb/day",
-      "36 lb/day (wrong: this is a percent, not a mass)",
+      "36 lb/day",
       "8006 lb/day"
     ],
     "answerIndex": 1,
@@ -3050,7 +3050,7 @@
       "12,157 gal/day",
       "24,314 gal/day",
       "48,627 gal/day",
-      "9,307 gal/day (wrong: this is a mass in lb, not a volume in gallons)"
+      "9,307 gal/day"
     ],
     "answerIndex": 1,
     "explanation": "Solids captured=240x7.5x8.34x0.62=9307 lb/day. Sludge volume(gal)=lb/(8.34xSGxsolids fraction)=9307/(8.34x1.02x0.045)=24,314 gal/day.",
@@ -3087,7 +3087,7 @@
       "180 scfm",
       "359 scfm",
       "719 scfm",
-      "9007 scfm (wrong: this is lb O2/day, not an air flow rate)"
+      "9007 scfm"
     ],
     "answerIndex": 1,
     "explanation": "BOD removed=200x5.0x8.34x0.90=7506 lb/day. O2 required=7506x1.2=9007 lb/day. Air=9007/0.232=38824 lb/day = 38824/0.075=517655 ft3/day = /1440 min/day = 359 scfm.",
@@ -3193,7 +3193,7 @@
       "48.6 ft3/day",
       "97.2 ft3/day",
       "194.4 ft3/day",
-      "24300.0 ft3/day (wrong: forgot to divide by distance)"
+      "24300.0 ft3/day"
     ],
     "answerIndex": 1,
     "explanation": "i=(142.5-138.0)/250=0.0180. Q=18x300x0.0180=97.20 ft3/day.",
@@ -3230,7 +3230,7 @@
       "23 ft3/day",
       "45 ft3/day",
       "91 ft3/day",
-      "0.0160 ft3/day (wrong: no unit conversion)"
+      "0.0160 ft3/day"
     ],
     "answerIndex": 1,
     "explanation": "K=0.002 cm/sx2834.6=5.67 ft/day. Q=5.67x800x0.01=45 ft3/day.",
@@ -3263,7 +3263,7 @@
       "2400 days",
       "4800 days",
       "9600 days",
-      "16000 days (wrong: uses Darcy velocity instead of seepage velocity)"
+      "16000 days"
     ],
     "answerIndex": 1,
     "explanation": "Darcy velocity=Kxi=20x0.0025=0.05 ft/day. Seepage velocity=0.05/0.30=0.1667 ft/day. Time=800/0.1667=4800 days.",
@@ -3304,7 +3304,7 @@
       "11.4 years",
       "45.7 years",
       "182.6 years",
-      "36.5 years (wrong: skips both porosity and retardation)"
+      "36.5 years"
     ],
     "answerIndex": 1,
     "explanation": "v_Darcy=15x0.003=0.045. v_seep=0.045/0.25=0.18. v_contam=0.18/5=0.036 ft/day. time=600/0.036=16667 days=45.7 yr.",
@@ -3374,7 +3374,7 @@
       "22 ft/day",
       "45 ft/day",
       "90 ft/day",
-      "18000 ft/day (wrong: multiplied instead of divided)"
+      "18000 ft/day"
     ],
     "answerIndex": 1,
     "explanation": "K=T/b=900/20=45 ft/day.",
@@ -3404,7 +3404,7 @@
     "hint": "For layers in parallel (horizontal flow), total transmissivity is the sum of each layer's transmissivity - then divide by total thickness to get an average K.",
     "question": "An aquifer has two horizontal layers: 10 ft thick with K=40 ft/day, and 15 ft thick with K=8 ft/day. What is the aquifer's overall (average) hydraulic conductivity?",
     "choices": [
-      "24.0 ft/day (wrong: simple average of K, ignores thickness weighting)",
+      "24.0 ft/day",
       "20.8 ft/day",
       "41.6 ft/day",
       "40.0 ft/day (top layer only)"
@@ -3477,7 +3477,7 @@
       "1.78 ft",
       "3.56 ft",
       "7.13 ft",
-      "497.36 ft (wrong: used linear difference instead of ln ratio)"
+      "497.36 ft"
     ],
     "answerIndex": 1,
     "explanation": "s1-s2=15000/(2x3.1416x1200)xln(300/50)=1.989xln(6)=1.989x1.792=3.56 ft.",
@@ -3518,7 +3518,7 @@
       "2667 ft",
       "5333 ft",
       "10667 ft",
-      "213333 ft (wrong: omits aquifer thickness)"
+      "213333 ft"
     ],
     "answerIndex": 1,
     "explanation": "Capture width=8000/(25x40x0.0015)=5333 ft.",
@@ -3551,7 +3551,7 @@
       "20 ft",
       "40 ft",
       "80 ft",
-      "80 ft (wrong: ignores retardation)"
+      "80 ft"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.8/2=0.4 ft/day. distance=0.4x100=40 ft.",
@@ -3584,7 +3584,7 @@
       "12 ft",
       "24 ft",
       "48 ft",
-      "72 ft (wrong: ignores R)"
+      "72 ft"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=1.2/3=0.4. dist=0.4x60=24 ft.",
@@ -3617,7 +3617,7 @@
       "938 days",
       "1875 days",
       "3750 days",
-      "750 days (wrong: ignores retardation)"
+      "750 days"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.6/2.5=0.24. time=450/0.24=1875 days.",
@@ -3649,7 +3649,7 @@
     "choices": [
       "R=4.1, v=0.121 ft/day",
       "R=8.3, v=0.060 ft/day",
-      "R=8.3, v=0.500 ft/day (wrong: forgot to divide by R)",
+      "R=8.3, v=0.500 ft/day",
       "R=1.0, v=0.500 ft/day"
     ],
     "answerIndex": 1,
@@ -3687,7 +3687,7 @@
       "4.4 years",
       "8.8 years",
       "17.5 years",
-      "0 years (wrong: assumes both travel at the same rate)"
+      "0 years"
     ],
     "answerIndex": 1,
     "explanation": "v_A=0.7/2=0.35, t_A=560/0.35=1,600 days. v_B=0.7/6=0.1167, t_B=560/0.1167=4,800 days. Diff=(4800-1600)/365=8.8 yr.",
@@ -3724,7 +3724,7 @@
       "0.034",
       "0.068",
       "0.135",
-      "1.0 (wrong: ignores degradation entirely)"
+      "1.0"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.9/4=0.225 ft/day. t=700/0.225=3111 days. Fraction remaining=0.5^(3111/800)=0.068.",
@@ -3761,7 +3761,7 @@
       "10 mrem/hr",
       "20 mrem/hr",
       "40 mrem/hr",
-      "40 mrem/hr (wrong: linear halving)"
+      "40 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "I2=80(3/6)^2=80x0.25=20 mrem/hr.",
@@ -3794,7 +3794,7 @@
       "4 mrem/hr",
       "8 mrem/hr",
       "16 mrem/hr",
-      "40 mrem/hr (wrong: linear scaling)"
+      "40 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "I2=200(1/5)^2=200x0.04=8 mrem/hr.",
@@ -3827,7 +3827,7 @@
       "5.0 ft",
       "10.0 ft",
       "20.0 ft",
-      "50.0 ft (wrong: linear scaling)"
+      "50.0 ft"
     ],
     "answerIndex": 1,
     "explanation": "d2=d1xsqrt(I1/I2)=2xsqrt(500/20)=2xsqrt(25)=2x5=10.0 ft.",
@@ -3859,7 +3859,7 @@
     "choices": [
       "4.9 mrem/hr",
       "9.7 mrem/hr",
-      "87.5 mrem/hr (wrong: used 8 as feet, not yards)",
+      "87.5 mrem/hr",
       "19.4 mrem/hr"
     ],
     "answerIndex": 1,
@@ -3890,10 +3890,10 @@
     "hint": "This combines two separate reductions: distance (inverse square) AND shielding - apply them in sequence, not added together.",
     "question": "A source reads 1000 mrem/hr at 2 ft. A worker stands 10 ft away, behind a shield that provides 90% attenuation. What dose rate does the worker actually experience?",
     "choices": [
-      "40.0 mrem/hr (wrong: forgot the shielding)",
+      "40.0 mrem/hr",
       "4.0 mrem/hr",
       "8.0 mrem/hr",
-      "20.0 mrem/hr (wrong: linear distance scaling)"
+      "20.0 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "Distance alone: I=1000(2/10)^2=1000x0.04=40 mrem/hr. Shielding removes 90%: 40x(1-0.90)=4.0 mrem/hr.",
@@ -3925,7 +3925,7 @@
     "choices": [
       "27.1 mrem",
       "54.2 mrem",
-      "18.1 mrem (wrong: this is the rate, not the total dose)",
+      "18.1 mrem",
       "108.3 mrem"
     ],
     "answerIndex": 1,
@@ -3962,7 +3962,7 @@
     "choices": [
       "29 ppm",
       "58 ppm",
-      "50 ppm (wrong: simple average, ignores time weighting)",
+      "50 ppm",
       "115 ppm"
     ],
     "answerIndex": 1,
@@ -3995,7 +3995,7 @@
       "2.14",
       "4.27",
       "8.55",
-      "8.00 (wrong: raw count, no normalization)"
+      "8.00"
     ],
     "answerIndex": 1,
     "explanation": "Total hours=180x2080=374,400. IR=8x200,000/374,400=4.27.",
@@ -4024,9 +4024,9 @@
     "hint": "The shift is 8 hours total, but exposure data is only given for part of it - the remaining time counts as zero exposure, not as missing data to exclude.",
     "question": "During an 8-hour shift, a worker is exposed to 120 ppm for 3 hours and 60 ppm for 2 hours, with no exposure the rest of the shift. What is the 8-hour TWA?",
     "choices": [
-      "96 ppm (wrong: divided by 5 hours instead of the full 8-hour shift)",
-      "60 ppm",
       "96 ppm",
+      "60 ppm",
+      "75 ppm",
       "90 ppm"
     ],
     "answerIndex": 1,
@@ -4063,7 +4063,7 @@
       "0.59",
       "1.18",
       "2.35",
-      "10.00 (wrong: made up a different hours base)"
+      "10.00"
     ],
     "answerIndex": 1,
     "explanation": "IR=5x200,000/850,000=1.18.",
@@ -4094,7 +4094,7 @@
     "choices": [
       "23.3 ppm",
       "46.6 ppm",
-      "250.0 ppm (wrong: this is the peak, not the TWA)",
+      "250.0 ppm",
       "145.0 ppm"
     ],
     "answerIndex": 1,
@@ -4131,7 +4131,7 @@
       "25 mCi",
       "50 mCi",
       "100 mCi",
-      "100 mCi (wrong: linear decay)"
+      "75 mCi"
     ],
     "answerIndex": 1,
     "explanation": "n=30/10=3 half-lives. N=400x(0.5)^3=50 mCi.",
@@ -4195,7 +4195,7 @@
       "12 days",
       "24 days",
       "48 days",
-      "8 days (wrong: just the half-life itself)"
+      "8 days"
     ],
     "answerIndex": 1,
     "explanation": "600/75=8=2^3, so 3 half-lives. t=3x8=24 days.",
@@ -4227,7 +4227,7 @@
       "7 days",
       "13 days",
       "27 days",
-      "20 days (wrong: arbitrary halving of elapsed time)"
+      "20 days"
     ],
     "answerIndex": 1,
     "explanation": "250/31.25=8=2^3, so 3 half-lives occurred in 40 days. Half-life=40/3=13.3 days.",
@@ -4259,7 +4259,7 @@
       "40%",
       "80%",
       "160%",
-      "0% (wrong: assumes decay alone is already sufficient)"
+      "0%"
     ],
     "answerIndex": 1,
     "explanation": "After 18 days (3 half-lives): N=2000x0.5^3=250 mCi. Still above 50 mCi limit, so shielding must reduce it further: reduction=1-(50/250)=80%.",
@@ -4395,7 +4395,7 @@
       "3.6 years",
       "7.3 years",
       "14.5 years",
-      "9.4 years (wrong: simple interest approach)"
+      "9.4 years"
     ],
     "answerIndex": 1,
     "explanation": "n=ln(14000/8000)/ln(1.08)=7.3 years.",
@@ -4426,7 +4426,7 @@
     "choices": [
       "$6,891",
       "$13,782",
-      "$13,960 (wrong: ignores quarterly compounding)",
+      "$13,960",
       "$27,563"
     ],
     "answerIndex": 1,
@@ -4492,10 +4492,10 @@
     "hint": "When both a real return target and inflation are given, you need to combine them into a single nominal rate before discounting.",
     "question": "An engineer wants a real (inflation-adjusted) return of 4% per year, with inflation running at 3%/year. What is the present worth of $50,000 received in 12 years, using the equivalent nominal discount rate?",
     "choices": [
-      "$31,230 (wrong: ignores inflation entirely)",
+      "$31,230",
       "$21,904",
       "$32,856",
-      "$22,201 (wrong: simply added the two rates)"
+      "$22,201"
     ],
     "answerIndex": 1,
     "explanation": "Nominal rate=(1.04)(1.03)-1=0.0712. PV=50000/(1+0.0712)^12=21,904.",
@@ -4531,7 +4531,7 @@
       "1250 units",
       "2500 units",
       "5000 units",
-      "1429 units (wrong: ignores variable cost)"
+      "1429 units"
     ],
     "answerIndex": 1,
     "explanation": "BE=40000/(28-12)=2500 units.",
@@ -4563,7 +4563,7 @@
       "$2,500",
       "$5,000",
       "$10,000",
-      "$5,455 (wrong: ignores salvage value)"
+      "$5,455"
     ],
     "answerIndex": 1,
     "explanation": "dep=(60000-5000)/11=5,000.",
@@ -4592,10 +4592,10 @@
     "hint": "Reaching a target PROFIT (not just breaking even) means treating the target profit like an additional fixed cost to cover.",
     "question": "Fixed costs are $75,000, variable cost is $18/unit, price is $45/unit. How many units must be sold to earn a profit of $30,000 (not just break even)?",
     "choices": [
-      "2778 units (wrong: this is just the breakeven point, ignoring the profit target)",
+      "2778 units",
       "3889 units",
       "7778 units",
-      "1111 units (wrong: ignores fixed costs entirely)"
+      "1111 units"
     ],
     "answerIndex": 1,
     "explanation": "Units=(FC+target profit)/(Price-VC)=(75000+30000)/(45-18)=3889.",
@@ -4624,10 +4624,10 @@
     "hint": "Book value is what's left after subtracting accumulated depreciation - not the annual depreciation amount itself.",
     "question": "Equipment costs $120,000, salvage $15,000, 8-year life, straight-line depreciation. What is the book value after 3 years?",
     "choices": [
-      "$39,375 (wrong: this is accumulated depreciation, not book value)",
+      "$39,375",
       "$80,625",
       "$56,438",
-      "$120,000 (wrong: no depreciation applied)"
+      "$120,000"
     ],
     "answerIndex": 1,
     "explanation": "dep/yr=(120000-15000)/8=13,125. Accumulated after 3 yr=39,375. Book value=120000-39,375=80,625.",
@@ -4663,7 +4663,7 @@
       "1500 units",
       "3000 units",
       "6000 units",
-      "-3000 units (wrong sign in denominator)"
+      "-3000 units"
     ],
     "answerIndex": 1,
     "explanation": "FC_A+VC_A x Q=FC_B+VC_B x Q. 20000+25Q=50000+15Q. 10Q=30000. Q=3000.",
@@ -4692,10 +4692,10 @@
     "hint": "Selling an asset above its book value triggers a taxable gain - find book value first, then the gain, then the tax owed on that gain.",
     "question": "Equipment ($200,000 cost, $20,000 salvage, 10-year life, straight-line) is sold after 4 years for $140,000. At a 30% tax rate, what tax is owed on the sale (if any)?",
     "choices": [
-      "$60,000 (wrong: taxed the full original cost)",
+      "$60,000",
       "$3,600",
-      "$42,000 (wrong: taxed the full sale price)",
-      "$0 (wrong: assumes no gain occurred)"
+      "$42,000",
+      "$0"
     ],
     "answerIndex": 1,
     "explanation": "dep/yr=(200000-20000)/10=18000. Book value after 4 yr=200000-18000x4=128,000. Gain=140000-128,000=12,000. Tax=gain x0.30=3,600.",
@@ -4798,7 +4798,7 @@
     "choices": [
       "$54,643",
       "$109,286",
-      "$101,494 (wrong: assumed a flat 3% annual escalation instead of using the actual index)",
+      "$101,494",
       "$218,571"
     ],
     "answerIndex": 1,
@@ -4824,7 +4824,7 @@
     "hint": "Find the effective annual rate first, then use it (not the nominal rate) in the compound growth formula.",
     "question": "$15,000 is invested at a nominal 8% annual rate, compounded quarterly, for 5 years. What is the future worth?",
     "choices": [
-      "$22,040 (wrong: used nominal rate directly, ignoring quarterly compounding)",
+      "$22,040",
       "$22,289",
       "$28,976",
       "$15,000"
@@ -4860,10 +4860,10 @@
     "hint": "This chains a cost-index escalation with a subsequent depreciation calculation - escalate the cost first, then depreciate the escalated value.",
     "question": "A piece of equipment cost $95,000 when the cost index was 350. Today's index is 490. If a NEW unit is purchased today at the escalated cost, with a 8,000 salvage value and 15-year life, what is the annual straight-line depreciation?",
     "choices": [
-      "$5,800 (wrong: used the old, non-escalated cost)",
+      "$5,800",
       "$8,333",
       "$16,667",
-      "$8,867 (wrong: ignored salvage value)"
+      "$8,867"
     ],
     "answerIndex": 1,
     "explanation": "Escalated cost=95000x(490/350)=133,000. Annual dep=(133,000-8000)/15=8,333.",
@@ -4896,7 +4896,7 @@
     "hint": "Continuous compounding uses e^(rn) rather than the standard (1+r/m)^m form - recognize which compounding scenario you're in.",
     "question": "$40,000 grows at a nominal 10% annual rate, compounded CONTINUOUSLY, for 6 years. What is the future worth? (F=Pe^(rn))",
     "choices": [
-      "$70,862 (wrong: used annual compounding instead of continuous)",
+      "$70,862",
       "$72,885",
       "$87,462",
       "$40,000"
@@ -5701,22 +5701,30 @@
     "difficulty": "hard",
     "question": "A manometer contains water and mercury. Starting at point A, you move 2 ft downward through water and then 1 ft upward through mercury to point B. If A is 10.0 psi, what is B approximately? Use γwater=62.4 and γHg=846 lb/ft³.",
     "choices": [
-      "4.9 psi",
+      "5.0 psi",
       "6.2 psi",
       "8.2 psi",
       "14.7 psi"
     ],
-    "answerIndex": 2,
-    "explanation": "Point B is approximately 8.2 psi.",
+    "answerIndex": 0,
+    "explanation": "Walking from A to B: moving 2 ft down through water adds (62.4)(2)/144 = 0.867 psi; moving 1 ft up through mercury subtracts (846)(1)/144 = 5.875 psi. P_B=10.0+0.867-5.875=4.99 psi, approximately 5.0 psi.",
     "concept": "Manometer direction determines the signs.",
     "steps": [
       {
-        "title": "Walk the pressure path",
-        "detail": "Going down through water adds pressure; going up through mercury subtracts pressure."
+        "title": "Start at point A",
+        "detail": "The pressure at A is 10.0 psi."
       },
       {
-        "title": "Calculate",
-        "detail": "$P_B=10+(62.4)(2)/144-(846)(1)/144=8.20\\,psi$. $\\boxed{P_B\\approx8.2\\,psi}$"
+        "title": "Move down through water",
+        "detail": "Pressure increases by γh=(62.4 lb/ft³)(2 ft)/144=0.867 psi."
+      },
+      {
+        "title": "Move up through mercury",
+        "detail": "Pressure decreases by γh=(846 lb/ft³)(1 ft)/144=5.875 psi."
+      },
+      {
+        "title": "Calculate pressure at B",
+        "detail": "P_B=10.0+0.867−5.875=4.99 psi, approximately 5.0 psi."
       }
     ],
     "shortcut": "Do not use water specific weight for the mercury segment.",
@@ -5729,22 +5737,30 @@
     "difficulty": "hard",
     "question": "A channel has roughness n=0.030, hydraulic radius 1.5 ft, and slope 0.0025. What is the approximate velocity?",
     "choices": [
-      "0.71 ft/s",
+      "3.25 ft/s",
       "0.75 ft/s",
       "1.06 ft/s",
       "2.50 ft/s"
     ],
-    "answerIndex": 2,
-    "explanation": "For U.S. customary units, v=(1.49/n)R^(2/3)S^(1/2)=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=1.06 ft/s.",
+    "answerIndex": 0,
+    "explanation": "For U.S. customary units, v=(1.49/n)R^(2/3)S^(1/2)=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=3.25 ft/s.",
     "concept": "Roughness, hydraulic radius, and slope are the recognition trio.",
     "steps": [
       {
         "title": "Recognize the open-channel setup",
-        "detail": "Roughness, hydraulic radius, and slope identify an open-channel resistance relationship."
+        "detail": "Roughness n, hydraulic radius R, and slope S identify Manning's equation."
       },
       {
-        "title": "Calculate",
-        "detail": "$v=(1.49/0.030)(1.5)^{2/3}(0.0025)^{1/2}\\approx1.06\\,ft/s$. $\\boxed{v\\approx1.06\\,ft/s}$"
+        "title": "Use the U.S. customary Manning equation",
+        "detail": "v=(1.49/n)R^(2/3)S^(1/2)."
+      },
+      {
+        "title": "Substitute the values",
+        "detail": "v=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=3.25 ft/s."
+      },
+      {
+        "title": "Answer",
+        "detail": "The approximate mean velocity is 3.25 ft/s."
       }
     ],
     "shortcut": "Do not use pipe diameter in place of hydraulic radius.",
@@ -5856,7 +5872,7 @@
       },
       {
         "title": "Calculate",
-        "detail": "$P=75000/(1.08)^3\\approx59,525$. $\\boxed{P\\approx\\$59,500}$"
+        "detail": "$P=75000/(1.08)^3\\approx59,525$. $\\boxed{P\\approx\\$59,525}$"
       }
     ],
     "shortcut": "Do not compound the future cost again.",
