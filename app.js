@@ -231,7 +231,7 @@ function renderHome(app) {
   const cardsDue = countDueCards();
   app.innerHTML = `
     <h1 class="hero">Study Bench</h1>
-    <p class="hero-sub">Flashcards and problem sets for the PE Environmental exam, organized by NCEES exam-spec area. ${cardsDue} card${cardsDue === 1 ? '' : 's'} due for review today.</p>
+    <p class="hero-sub">Flashcards and problem sets for the PE Environmental exam, organized by study topic, with a mixed practice set. ${cardsDue} card${cardsDue === 1 ? '' : 's'} due for review today.</p>
     <div class="topic-grid">
       ${state.topics.map(t => renderTopicCard(t)).join('')}
     </div>
