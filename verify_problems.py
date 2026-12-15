@@ -223,9 +223,12 @@ for x in D:
     expected=c if isinstance(c,tuple) else (c,)
     choice=x['choices'][x['answerIndex']]
     got=extract_values(choice)
+    explanation_values = extract_values(x.get('explanation', ''))
     for ev in expected:
         if not got or min(abs(n-ev)/max(abs(ev),1e-12) for n in got)>0.03:
-            errors.append((x['id'],ev,choice,got))
+            errors.append((x['id'], 'selected-choice mismatch', ev, choice, got))
+        if not explanation_values or min(abs(n-ev)/max(abs(ev),1e-12) for n in explanation_values)>0.03:
+            errors.append((x['id'], 'explanation mismatch', ev, x.get('explanation', ''), explanation_values))
 
 print('Quantitative problems independently recomputed:',qcount)
 print('Conceptual-only problems:',len(D)-qcount)
@@ -259,6 +262,8 @@ for p in D:
     idx = p.get("answerIndex")
     if len(choices) != 4:
         structural_errors.append(f"{pid}: expected 4 answer choices, found {len(choices)}.")
+    if len(choices) != len(set(choices)):
+        structural_errors.append(f"{pid}: duplicate answer choice text.")
     if not isinstance(idx, int) or not 0 <= idx < len(choices):
         structural_errors.append(f"{pid}: invalid answerIndex.")
     if any(re.search(r"\bwrong\s*:", str(c), re.I) for c in choices):
@@ -270,6 +275,8 @@ for p in D:
 for c in cards:
     if c.get("topic") not in topic_ids:
         structural_errors.append(f"{c.get('id','<missing-id>')}: flashcard topic is not defined.")
+    if not c.get("front") or not c.get("back"):
+        structural_errors.append(f"{c.get('id','<missing-id>')}: flashcard front/back is missing.")
 if set(guide) != topic_ids:
     structural_errors.append("Guide section IDs do not match topic IDs.")
 # Static app wiring checks: every local file referenced by the page must exist.
