@@ -279,3 +279,16 @@ if structural_errors:
         print(" -", e)
     raise SystemExit(1)
 print("All structural and cross-file checks passed.")
+
+# Static app wiring checks: every local file referenced by the page must exist.
+root = Path(__file__).resolve().parent
+html = (root / "index.html").read_text(encoding="utf-8")
+for asset in ("styles.css", "firebase-config.js", "app.js", "topics.json", "flashcards.json", "problems.json", "guide.json"):
+    if not (root / asset).is_file():
+        structural_errors.append(f"Missing app asset: {asset}.")
+if "fetch('data/" in (root / "app.js").read_text(encoding="utf-8"):
+    structural_errors.append("app.js still points to a nonexistent data/ directory.")
+if 'href="styles.css"' in html and not (root / "styles.css").is_file():
+    structural_errors.append("index.html references a missing stylesheet.")
+if "228 flashcards" in (root / "README.md").read_text(encoding="utf-8") or "147 problems" in (root / "README.md").read_text(encoding="utf-8"):
+    structural_errors.append("README content counts are stale.")
