@@ -1,0 +1,50 @@
+[
+  {
+    "id": "basics",
+    "name": "Environmental Basics",
+    "description": "Core chemistry, physics, and environmental calculations.",
+    "color": "#0B84B0"
+  },
+  {
+    "id": "air-waste",
+    "name": "Air & Solid Waste",
+    "description": "Air pollution control, combustion, and waste management.",
+    "color": "#B66A38"
+  },
+  {
+    "id": "water-resources",
+    "name": "Water Resources",
+    "description": "Hydraulics, hydrology, open-channel flow, and groundwater.",
+    "color": "#287F9E"
+  },
+  {
+    "id": "water-treatment",
+    "name": "Water Treatment",
+    "description": "Treatment processes, chemical dosing, and unit sizing.",
+    "color": "#4A8C73"
+  },
+  {
+    "id": "wastewater",
+    "name": "Wastewater",
+    "description": "Biological treatment, process control, and solids handling.",
+    "color": "#8B6BA8"
+  },
+  {
+    "id": "site",
+    "name": "Site Assessment & Remediation",
+    "description": "Site investigation, contaminant transport, and remediation.",
+    "color": "#A47A45"
+  },
+  {
+    "id": "ehs",
+    "name": "Environmental Health & Safety",
+    "description": "Exposure, industrial hygiene, safety, and radiation.",
+    "color": "#B65C68"
+  },
+  {
+    "id": "pm-econ",
+    "name": "Project Management & Economics",
+    "description": "Engineering economics, project management, and data.",
+    "color": "#637D9C"
+  }
+]
