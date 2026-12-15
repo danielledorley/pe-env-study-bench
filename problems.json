@@ -3551,7 +3551,7 @@
       "20 ft",
       "40 ft",
       "80 ft",
-      "80 ft"
+      "60 ft"
     ],
     "answerIndex": 1,
     "explanation": "v_contam=0.8/2=0.4 ft/day. distance=0.4x100=40 ft.",
@@ -3761,7 +3761,7 @@
       "10 mrem/hr",
       "20 mrem/hr",
       "40 mrem/hr",
-      "40 mrem/hr"
+      "30 mrem/hr"
     ],
     "answerIndex": 1,
     "explanation": "I2=80(3/6)^2=80x0.25=20 mrem/hr.",
