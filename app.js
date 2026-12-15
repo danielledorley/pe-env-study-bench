@@ -41,7 +41,14 @@ function saveProgress() {
   }
 }
 
-function localDateKey(date) {\n  const y = date.getFullYear();\n  const m = String(date.getMonth() + 1).padStart(2, '0');\n  const d = String(date.getDate()).padStart(2, '0');\n  return `${y}-${m}-${d}`;\n}\n\nfunction recordActivity() {
+function localDateKey(date) {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function recordActivity() {
   const today = localDateKey(new Date());
   if (!state.progress.activityDates.includes(today)) {
     state.progress.activityDates.push(today);
@@ -109,7 +116,15 @@ async function pullProgressFromCloud(uid) {
     const doc = await firestoreDb.collection('users').doc(uid).get();
     if (doc.exists) {
       const cloud = doc.data();
-      state.progress = {\n        ...loadProgress(),\n        ...cloud,\n        cards: cloud.cards || {},\n        problems: cloud.problems || {},\n        activityDates: cloud.activityDates || [],\n        mistakeTypes: cloud.mistakeTypes || {},\n        mistakeByProblem: cloud.mistakeByProblem || {}\n      };
+      state.progress = {
+        ...loadProgress(),
+        ...cloud,
+        cards: cloud.cards || {},
+        problems: cloud.problems || {},
+        activityDates: cloud.activityDates || [],
+        mistakeTypes: cloud.mistakeTypes || {},
+        mistakeByProblem: cloud.mistakeByProblem || {}
+      };
     } else {
       // First time this account has signed in — seed the cloud with whatever's in this browser already.
       await firestoreDb.collection('users').doc(uid).set(state.progress);
@@ -158,19 +173,39 @@ function renderAuthArea() {
 }
 
 async function loadData() {
+  async function loadJson(path) {
+    const response = await fetch(path);
+    if (!response.ok) throw new Error(`Could not load ${path} (HTTP ${response.status}).`);
+    return response.json();
+  }
   const [topics, flashcards, problems, guide] = await Promise.all([
-    fetch('data/topics.json').then(r => r.json()),
-    fetch('data/flashcards.json').then(r => r.json()),
-    fetch('data/problems.json').then(r => r.json()),
-    fetch('data/guide.json').then(r => r.json()),
+    loadJson('topics.json'),
+    loadJson('flashcards.json'),
+    loadJson('problems.json'),
+    loadJson('guide.json'),
   ]);
+  if (!Array.isArray(topics) || !Array.isArray(flashcards) || !Array.isArray(problems) || !guide || typeof guide !== 'object') {
+    throw new Error('Study data is present but has an unexpected format.');
+  }
   state.topics = topics;
   state.flashcards = flashcards.concat(loadCustomCards());
   state.problems = problems;
   state.guide = guide;
 }
 
-function renderLoadError(error) {\n  const app = document.getElementById('app');\n  if (!app) return;\n  app.innerHTML = `<section class="load-error"><h1>Study content could not load</h1><p>${String(error?.message || error || 'Unknown loading error').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}</p><p>Check that the JSON files are available beside index.html, then retry.</p><button class="btn primary" id="retry-load">Retry loading</button></section>`;\n  document.getElementById('retry-load').addEventListener('click', () => {\n    app.innerHTML = '<p class="loading-state">Loading your study materials…</p>';\n    loadData().then(render).catch(renderLoadError);\n  });\n}\n\nfunction setView(view) {
+function renderLoadError(error) {
+  const app = document.getElementById('app');
+  if (!app) return;
+  const message = String(error?.message || error || 'Unknown loading error')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  app.innerHTML = `<section class="load-error"><h1>Study content could not load</h1><p>${message}</p><p>Check that the JSON files are available beside index.html, then retry.</p><button class="btn primary" id="retry-load">Retry loading</button></section>`;
+  document.getElementById('retry-load').addEventListener('click', () => {
+    app.innerHTML = '<p class="loading-state">Loading your study materials…</p>';
+    loadData().then(render).catch(renderLoadError);
+  });
+}
+
+function setView(view) {
   state.view = view;
   state.session = null;
   document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
@@ -555,7 +590,11 @@ function answerProblem(prob, chosenIndex) {
   });
 }
 
-function escapeHtml(value) {\n  return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\"/g, '&quot;').replace(/'/g, '&#39;');\n}\n\nfunction renderMath(text) {
+function escapeHtml(value) {
+  return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function renderMath(text) {
   if (!text) return '';
   const parts = String(text).split(/(\$[^$]+\$)/g);
   const html = parts.map(part => {
@@ -718,9 +757,11 @@ function renderProgressHub(app) {
   const masteredCards = Object.values(state.progress.cards).filter(c => c.box >= 3).length;
 
   let totalAttempted = 0, totalCorrect = 0;
-  state.topics.forEach(t => {
-    const byDiff = state.progress.problems[t.id] || {};
-    Object.values(byDiff).forEach(d => { totalAttempted += d.attempted; totalCorrect += d.correct; });
+  Object.values(state.progress.problems || {}).forEach(byDiff => {
+    Object.values(byDiff || {}).forEach(d => {
+      totalAttempted += Number(d.attempted || 0);
+      totalCorrect += Number(d.correct || 0);
+    });
   });
   const overallAccuracy = totalAttempted ? Math.round((totalCorrect / totalAttempted) * 100) : null;
   const streak = computeStreak();
@@ -743,7 +784,11 @@ function renderProgressHub(app) {
   `;
 
   // Build per-topic stats and recommendations
-  const progressTopics = state.topics.slice();\n  if (!progressTopics.some(t => t.id === 'mixed')) progressTopics.push({ id: 'mixed', name: 'Mixed PE', color: '#6B8494', description: 'Cross-topic practice' });\n  const topicStats = progressTopics.map(t => {
+  const progressTopics = state.topics.slice();
+  if (!progressTopics.some(t => t.id === 'mixed')) {
+    progressTopics.push({ id: 'mixed', name: 'Mixed PE', color: '#6B8494', description: 'Cross-topic practice' });
+  }
+  const topicStats = progressTopics.map(t => {
     const cardsInTopic = state.flashcards.filter(c => c.topic === t.id);
     const masteredInTopic = cardsInTopic.filter(c => (state.progress.cards[c.id]?.box || 0) >= 3).length;
     const cardPct = cardsInTopic.length ? Math.round((masteredInTopic / cardsInTopic.length) * 100) : 0;
@@ -818,4 +863,5 @@ function renderSyncBannerHtml() {
 
 /* ---------- INIT ---------- */
 initAuth();
-loadData().then(render);
+document.getElementById('app').innerHTML = '<p class="loading-state">Loading your study materials…</p>';
+loadData().then(render).catch(renderLoadError);
