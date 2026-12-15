@@ -24,20 +24,22 @@ Your app will be live at `https://<your-username>.github.io/pe-env-study-bench/`
 If you'd rather keep it private, GitHub Pages works on private repos too if you're on a paid plan; otherwise just use it locally, or make the repo private and skip Pages.
 
 ## Content
+
+Current repository counts: **298 flashcards**, **178 practice questions**, and **8 study-guide sections**. Mixed PE is a cross-topic problem set and does not currently have a separate guide or flashcard deck.
 Flashcards and problem sets are organized around the 8 folders from your course structure: Environmental Basics, Air and Solid Waste, Water Resources, Water Treatment, Wastewater, Site Assessment & Remediation, Environmental Health & Safety, and Project Management/Economics/Data Management.
 
-- **228 flashcards** — originally-written cards covering your course concepts, cards built from your own Quizlet study sets, and cards mined from the concepts covered in your Live Course folder (DNAPL/LNAPL, remediation technology types, Reynolds number, orifice discharge, Phase I/II ESA specifics, and more) — not copied text, just the underlying ideas rewritten fresh.
-- **147 problems** across three difficulty levels (easy/medium/hard), each with a **Hint** button and a full step-by-step walkthrough after you answer. Every numeric answer was computed and cross-checked programmatically.
+- **298 flashcards** — originally-written cards covering your course concepts, cards built from your own Quizlet study sets, and cards mined from the concepts covered in your Live Course folder (DNAPL/LNAPL, remediation technology types, Reynolds number, orifice discharge, Phase I/II ESA specifics, and more) — not copied text, just the underlying ideas rewritten fresh.
+- **178 problems** across three difficulty levels (easy/medium/hard), each with a **Hint** button and a full step-by-step walkthrough after you answer. Question content is maintained in JSON files and should be independently checked before relying on it for exam preparation.
 - Use the **Difficulty** and **Topic** filters together on the Problem Sets tab to target practice.
 
 ## Design
-Bright, clean, professional look with your initials as the header mark. Color tokens live at the top of `styles.css` (`:root`) — change `--slate` to re-theme the header/buttons, or edit each topic's `color` in `data/topics.json` to re-theme that topic's accent everywhere (cards, flashcards, problem eyebrows, guide headings, progress bars all pull from the same value). Fonts: Space Grotesk (headings), Inter (body), IBM Plex Mono (data/formulas) — all loaded from Google Fonts in `index.html`.
+Bright, clean, professional look with your initials as the header mark. Color tokens live at the top of `styles.css` (`:root`) — change `--slate` to re-theme the header/buttons, or edit each topic's `color` in `topics.json` to re-theme that topic's accent everywhere (cards, flashcards, problem eyebrows, guide headings, progress bars all pull from the same value). Fonts: Space Grotesk (headings), Inter (body), IBM Plex Mono (data/formulas) — all loaded from Google Fonts in `index.html`.
 
 ## Progress dashboard
-The **Progress** tab tracks flashcard mastery %, quiz accuracy % (per topic, and by difficulty under the hood), a day streak, and total days studied — all from your local browser storage, nothing sent anywhere. It also surfaces simple recommendations: topics under 70% quiz accuracy (with at least 3 attempts) get flagged, as do topics you haven't tried any problems in yet.
+The **Progress** tab tracks flashcard mastery %, quiz accuracy % (including Mixed PE), a day streak, and total days studied. Progress is stored in local browser storage; if Firebase is configured, it can also sync to the signed-in user's private record. It also surfaces simple recommendations: topics under 70% quiz accuracy (with at least 3 attempts) get flagged, as do topics you haven't tried any problems in yet.
 
 ## Study Guide
-A long-form, section-by-section guide for each topic (roughly 1,000-1,700 words per topic, ~10,400 words total) — concepts, the principles behind them, real-world application, and exam strategy, not just a formula list. Each topic opens with an "On this page" jump-nav built automatically from its `## ` section headings, so you can read straight through or jump to a specific part. Meant to be read in a sitting, not drilled like flashcards. To edit, open `data/guide.json` — each key is a topic id; use `## Section Name` for a navigable top-level section and `### Subheading` for a smaller breakdown within one (supports `**bold**` and `- bullet` lists too).
+A long-form, section-by-section guide for each topic (roughly 1,000-1,700 words per topic, ~10,400 words total) — concepts, the principles behind them, real-world application, and exam strategy, not just a formula list. Each topic opens with an "On this page" jump-nav built automatically from its `## ` section headings, so you can read straight through or jump to a specific part. Meant to be read in a sitting, not drilled like flashcards. To edit, open `guide.json` — each key is a topic id; use `## Section Name` for a navigable top-level section and `### Subheading` for a smaller breakdown within one (supports `**bold**` and `- bullet` lists too).
 
 ## Multi-user sync (study group)
 By default, progress is saved per-browser (localStorage) — fine for one person on one device, but it won't follow anyone across devices or separate multiple people sharing a link. To get real per-person, cross-device progress tracking for you and your study group, set up a free Firebase project (Google's backend-as-a-service — the free tier comfortably covers a small study group: 50,000 reads and 20,000 writes per day).
@@ -85,11 +87,11 @@ That's it. Once live, a **"Sign in to sync progress"** button appears in the hea
 If you never do this setup, the app works exactly as before — local-only, no sign-in button shown.
 
 ## Adding your own content
-Everything lives in three JSON files under `data/` — no code changes needed:
+Everything lives in four JSON files in the repository root — no code changes needed:
 
-- **`data/topics.json`** — the six exam-spec areas (Water, Air, Solid & Hazardous Waste, Site Assessment & Remediation, EHS, Associated Engineering Principles). Edit `color` per topic if you want.
-- **`data/flashcards.json`** — array of `{ id, topic, front, back }`. `id` just needs to be unique. `topic` must match a topic `id`.
-- **`data/problems.json`** — array of `{ id, topic, question, choices[], answerIndex, explanation }`.
+- **`topics.json`** — the eight study areas (Water, Air, Solid & Hazardous Waste, Site Assessment & Remediation, EHS, Associated Engineering Principles). Edit `color` per topic if you want.
+- **`flashcards.json`** — array of `{ id, topic, front, back }`. `id` just needs to be unique. `topic` must match a topic `id`.
+- **`problems.json`** — array of `{ id, topic, question, choices[], answerIndex, explanation }`.
 
 Just append new objects to the arrays and refresh the page.
 
