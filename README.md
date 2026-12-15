@@ -23,6 +23,18 @@ Your app will be live at `https://<your-username>.github.io/pe-env-study-bench/`
 
 If you'd rather keep it private, GitHub Pages works on private repos too if you're on a paid plan; otherwise just use it locally, or make the repo private and skip Pages.
 
+## Alignment with the current NCEES exam specifications
+
+The NCEES PE Environmental specifications effective April 2026 organize the exam into six knowledge areas: Water (19–29 questions), Solid and Hazardous Waste (11–17), Sustainability (7–11), Air (13–20), Site Assessment and Remediation (13–20), and Environmental and Occupational Health (7–11). See the [official NCEES specifications](https://ncees.org/exams/pe-exam/environmental/).
+
+Study Bench currently organizes its materials into eight course-based topics plus Mixed PE practice. That organization is useful for learning, but it is not a one-to-one copy of the current NCEES blueprint. In particular:
+- **Sustainability is a coverage gap:** the current guide, flashcards, and problem bank do not contain a dedicated Sustainability unit.
+- **Air and Solid/Hazardous Waste are combined for study navigation** even though NCEES lists them as separate knowledge areas.
+- **Water Resources, Water Treatment, and Wastewater are separate study topics** but all fall within NCEES's broader Water area.
+- **Project Management & Economics is a supporting, cross-cutting study topic**, not a separate named NCEES knowledge area.
+
+The current bank is also multiple-choice practice, not a full exam simulator. NCEES identifies alternative item types in addition to multiple-choice questions, and the exam uses both SI and U.S. customary units. Study Bench does not yet provide alternative-item practice or a timed 80-question simulation. Use the NCEES specification and supplied reference materials as the authority for exam scope and format.
+
 ## Content
 
 Current repository counts: **298 flashcards**, **178 practice questions**, and **8 study-guide sections**. Mixed PE is a cross-topic problem set and does not currently have a separate guide or flashcard deck.
