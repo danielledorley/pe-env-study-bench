@@ -1960,7 +1960,7 @@
       "t≈1800 s exactly"
     ],
     "answerIndex": 1,
-    "explanation": "V=30x15x12=5400 ft3. Q=2.5x1.547=3.87 cfs. t=V/Q=5400/3.87=1396 s ≈ 23.3 min, which is below the 30-min requirement.",
+    "explanation": "V=30x15x12=5,400 ft³. Q=2.5 MGD x 1.547=3.87 cfs. t=V/Q=5,400/3.87=1,396 s=23.3 min, which is below the 30-min requirement.",
     "steps": [
       {
         "title": "Find the tank volume",
