@@ -46,5 +46,11 @@
     "name": "Project Management & Economics",
     "description": "Engineering economics, project management, and data.",
     "color": "#637D9C"
+  },
+  {
+    "id": "sustainability",
+    "name": "Sustainability",
+    "description": "Resource conservation, life-cycle analysis, and resilient infrastructure.",
+    "color": "#66865A"
   }
 ]

@@ -5962,5 +5962,237 @@
     "shortcut": "Do not halve only once when two half-lives have elapsed.",
     "gotcha": "Check the units and the direction of the calculation before selecting an answer.",
     "mixed": true
+  },
+  {
+    "id": "sust-ghg-e1",
+    "topic": "sustainability",
+    "difficulty": "easy",
+    "hint": "Multiply electricity use by the applicable emissions factor; keep kg and tonnes distinct.",
+    "question": "A facility uses 12,000 kWh of grid electricity. For this exercise, use an emissions factor of 0.40 kg CO2e/kWh. What are the associated emissions?",
+    "choices": [
+      "480 kg CO2e",
+      "4,800 kg CO2e",
+      "12,400 kg CO2e",
+      "30,000 kg CO2e"
+    ],
+    "answerIndex": 1,
+    "explanation": "Emissions = 12,000 kWh × 0.40 kg CO2e/kWh = 4,800 kg CO2e (4.8 metric tonnes). The factor is supplied for this calculation; real inventories should use an appropriate, current factor for the grid and reporting boundary.",
+    "steps": [
+      {
+        "title": "Identify the activity data and factor",
+        "detail": "Electricity use is 12,000 kWh and the supplied factor is 0.40 kg CO2e per kWh."
+      },
+      {
+        "title": "Multiply with units",
+        "detail": "12,000 kWh × 0.40 kg CO2e/kWh = 4,800 kg CO2e."
+      },
+      {
+        "title": "Check the scale",
+        "detail": "The kWh units cancel. 4,800 kg is 4.8 metric tonnes."
+      }
+    ]
+  },
+  {
+    "id": "sust-energy-e1",
+    "topic": "sustainability",
+    "difficulty": "easy",
+    "hint": "Energy savings = baseline use × fractional reduction.",
+    "question": "A building uses 500,000 kWh/year. A retrofit is expected to reduce annual energy use by 12% while maintaining the same service. What is the expected annual energy savings?",
+    "choices": [
+      "6,000 kWh/year",
+      "12,000 kWh/year",
+      "60,000 kWh/year",
+      "440,000 kWh/year"
+    ],
+    "answerIndex": 2,
+    "explanation": "Savings = 500,000 × 0.12 = 60,000 kWh/year. Expected post-retrofit use is 440,000 kWh/year.",
+    "steps": [
+      {
+        "title": "Convert percent to decimal",
+        "detail": "12% = 0.12."
+      },
+      {
+        "title": "Calculate savings",
+        "detail": "500,000 kWh/year × 0.12 = 60,000 kWh/year."
+      },
+      {
+        "title": "Sanity check",
+        "detail": "The remaining use is 88% of baseline, or 440,000 kWh/year."
+      }
+    ]
+  },
+  {
+    "id": "sust-payback-m1",
+    "topic": "sustainability",
+    "difficulty": "medium",
+    "hint": "Simple payback = initial incremental cost ÷ annual net savings.",
+    "question": "An efficiency project has an incremental installed cost of $180,000 and is expected to save $30,000 per year in utility costs. What is its simple payback period?",
+    "choices": [
+      "3 years",
+      "5 years",
+      "6 years",
+      "8 years"
+    ],
+    "answerIndex": 2,
+    "explanation": "Simple payback = $180,000 ÷ $30,000/year = 6 years. This metric ignores discounting, changing utility prices, degradation, maintenance changes, and benefits or costs after the payback date.",
+    "steps": [
+      {
+        "title": "Choose the metric",
+        "detail": "The question asks for simple payback and provides first cost and annual savings."
+      },
+      {
+        "title": "Divide cost by annual savings",
+        "detail": "$180,000 ÷ ($30,000/year) = 6 years."
+      },
+      {
+        "title": "Interpret the result",
+        "detail": "Undiscounted cumulative savings equal the initial cost after six years, assuming the annual savings persist."
+      }
+    ]
+  },
+  {
+    "id": "sust-bcr-m1",
+    "topic": "sustainability",
+    "difficulty": "medium",
+    "hint": "Benefit-cost ratio = present worth of benefits ÷ present worth of costs.",
+    "question": "A resilience project has a present worth of expected avoided-loss benefits of $480,000 and a present worth of costs of $400,000. What is the benefit-cost ratio?",
+    "choices": [
+      "0.83",
+      "1.00",
+      "1.20",
+      "1.80"
+    ],
+    "answerIndex": 2,
+    "explanation": "BCR = $480,000 ÷ $400,000 = 1.20. A ratio greater than 1 indicates that quantified benefits exceed quantified costs under the assumptions and valuation method used.",
+    "steps": [
+      {
+        "title": "Put values on the same basis",
+        "detail": "Both benefits and costs are already stated as present worth."
+      },
+      {
+        "title": "Calculate the ratio",
+        "detail": "BCR = 480,000 / 400,000 = 1.20."
+      },
+      {
+        "title": "Interpret carefully",
+        "detail": "The quantified present-worth benefits are 1.2 times the quantified costs; unquantified impacts and uncertainty still matter."
+      }
+    ]
+  },
+  {
+    "id": "sust-solar-e1",
+    "topic": "sustainability",
+    "difficulty": "easy",
+    "hint": "Annual energy = rated capacity × hours/year × capacity factor.",
+    "question": "A 100-kW solar array has an annual capacity factor of 22%. Using 8,760 hours per year, what is its estimated annual electricity generation?",
+    "choices": [
+      "19,272 kWh/year",
+      "87,600 kWh/year",
+      "192,720 kWh/year",
+      "876,000 kWh/year"
+    ],
+    "answerIndex": 2,
+    "explanation": "Annual generation = 100 kW × 8,760 h/year × 0.22 = 192,720 kWh/year. This is an estimate based on the stated capacity factor.",
+    "steps": [
+      {
+        "title": "Convert capacity factor",
+        "detail": "22% = 0.22."
+      },
+      {
+        "title": "Calculate full-capacity energy",
+        "detail": "100 kW × 8,760 h/year = 876,000 kWh/year."
+      },
+      {
+        "title": "Apply capacity factor",
+        "detail": "876,000 × 0.22 = 192,720 kWh/year."
+      }
+    ]
+  },
+  {
+    "id": "sust-water-e1",
+    "topic": "sustainability",
+    "difficulty": "medium",
+    "hint": "Convert MGD to m³/day, then multiply by kWh/m³.",
+    "question": "A treatment facility processes 2.5 MGD. Its electricity intensity is 0.80 kWh/m³. Using 1 MG = 3,785.4 m³, estimate daily electricity use.",
+    "choices": [
+      "757 kWh/day",
+      "3,785 kWh/day",
+      "7,571 kWh/day",
+      "18,927 kWh/day"
+    ],
+    "answerIndex": 2,
+    "explanation": "Flow = 2.5 MG/day × 3,785.4 m³/MG = 9,463.5 m³/day. Electricity = 9,463.5 m³/day × 0.80 kWh/m³ = 7,570.8, or approximately 7,571 kWh/day.",
+    "steps": [
+      {
+        "title": "Convert the flow",
+        "detail": "2.5 MG/day × 3,785.4 m³/MG = 9,463.5 m³/day."
+      },
+      {
+        "title": "Apply energy intensity",
+        "detail": "9,463.5 m³/day × 0.80 kWh/m³ = 7,570.8 kWh/day."
+      },
+      {
+        "title": "Round appropriately",
+        "detail": "Approximately 7,571 kWh/day."
+      }
+    ]
+  },
+  {
+    "id": "sust-capture-m1",
+    "topic": "sustainability",
+    "difficulty": "medium",
+    "hint": "Captured mass = generated mass × capture fraction.",
+    "question": "A landfill generates 40 metric tonnes of methane during a stated accounting period. A collection system captures 75% of the methane generated. How much methane is captured during that period?",
+    "choices": [
+      "10 metric tonnes",
+      "25 metric tonnes",
+      "30 metric tonnes",
+      "35 metric tonnes"
+    ],
+    "answerIndex": 2,
+    "explanation": "Captured methane = 40 × 0.75 = 30 metric tonnes. This simplified mass-balance question does not estimate methane oxidation, leakage, or destruction efficiency after collection.",
+    "steps": [
+      {
+        "title": "Identify the fraction captured",
+        "detail": "75% = 0.75."
+      },
+      {
+        "title": "Calculate captured mass",
+        "detail": "40 metric tonnes × 0.75 = 30 metric tonnes."
+      },
+      {
+        "title": "Check the remainder",
+        "detail": "10 metric tonnes are not captured in this simplified balance."
+      }
+    ]
+  },
+  {
+    "id": "sust-lca-e1",
+    "topic": "sustainability",
+    "difficulty": "easy",
+    "hint": "Multiply material mass by the stated cradle-to-gate impact factor.",
+    "question": "A project requires 2.0 metric tonnes of a material. A supplied cradle-to-gate factor is 5.0 kg CO2e per kg of material. What is the estimated embodied emissions for this material quantity?",
+    "choices": [
+      "1,000 kg CO2e",
+      "5,000 kg CO2e",
+      "10,000 kg CO2e",
+      "20,000 kg CO2e"
+    ],
+    "answerIndex": 2,
+    "explanation": "2.0 metric tonnes = 2,000 kg. Emissions = 2,000 kg × 5.0 kg CO2e/kg = 10,000 kg CO2e (10 metric tonnes). The result covers only the stated cradle-to-gate boundary and supplied factor.",
+    "steps": [
+      {
+        "title": "Convert material quantity",
+        "detail": "2.0 metric tonnes × 1,000 kg/tonne = 2,000 kg."
+      },
+      {
+        "title": "Multiply by the impact factor",
+        "detail": "2,000 kg × 5.0 kg CO2e/kg = 10,000 kg CO2e."
+      },
+      {
+        "title": "Check the boundary",
+        "detail": "This is the stated cradle-to-gate result, not a full life-cycle total."
+      }
+    ]
   }
 ]

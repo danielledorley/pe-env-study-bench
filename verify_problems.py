@@ -197,6 +197,14 @@ def calc(x):
  if id=='mix-028': return 1.2/3.6*24
  if id=='mix-029': return None
  if id=='mix-030': return 80*.5**(8/4)
+ if id=='sust-ghg-e1': return 4800
+ if id=='sust-energy-e1': return 60000
+ if id=='sust-payback-m1': return 6
+ if id=='sust-bcr-m1': return 1.2
+ if id=='sust-solar-e1': return 192720
+ if id=='sust-water-e1': return 7571
+ if id=='sust-capture-m1': return 30
+ if id=='sust-lca-e1': return 10000
  raise KeyError(id)
 
 def extract_values(s):

@@ -1856,5 +1856,77 @@
     "front": "A problem gives first cost, salvage value, and useful life and asks for annual depreciation. Which relationship family should you reach for?",
     "back": "Straight-line depreciation.",
     "type": "formula-recognition"
+  },
+  {
+    "id": "sust-001",
+    "topic": "sustainability",
+    "front": "What are the two Sustainability subareas named in the April 2026 PE Environmental specifications?",
+    "back": "Resource conservation (including energy, renewable/nonrenewable resources, material conservation, and life-cycle analysis) and resilience (including infrastructure vulnerability, climate impacts, redundancy, and reliability)."
+  },
+  {
+    "id": "sust-002",
+    "topic": "sustainability",
+    "front": "What is the purpose of a life-cycle assessment (LCA)?",
+    "back": "To evaluate potential environmental impacts across defined life-cycle stages, such as raw-material extraction, manufacturing, transport, use, and end-of-life. State the functional unit and system boundary before comparing alternatives."
+  },
+  {
+    "id": "sust-003",
+    "topic": "sustainability",
+    "front": "What is a functional unit in an LCA?",
+    "back": "A quantified reference to which inputs and outputs are related (for example, one cubic meter of treated water delivered at a specified quality). It makes alternatives comparable."
+  },
+  {
+    "id": "sust-004",
+    "topic": "sustainability",
+    "front": "What is a system boundary in an LCA?",
+    "back": "The defined set of processes and life-cycle stages included in the assessment. A comparison can be misleading if alternatives use different boundaries."
+  },
+  {
+    "id": "sust-005",
+    "topic": "sustainability",
+    "front": "How do energy efficiency and energy conservation differ?",
+    "back": "Efficiency delivers the same service with less energy (for example, a more efficient motor). Conservation reduces or avoids energy service demand (for example, reducing unnecessary runtime)."
+  },
+  {
+    "id": "sust-006",
+    "topic": "sustainability",
+    "front": "What is a capacity factor for an electricity generator?",
+    "back": "Actual energy produced over a period divided by the energy it would produce if it operated at rated capacity continuously over that period."
+  },
+  {
+    "id": "sust-007",
+    "topic": "sustainability",
+    "front": "What is a greenhouse-gas emissions factor?",
+    "back": "A coefficient that converts an activity quantity (such as kWh of electricity or gallons of fuel) into estimated greenhouse-gas emissions. Check its units, gases included, and applicable geography/time period."
+  },
+  {
+    "id": "sust-008",
+    "topic": "sustainability",
+    "front": "What does CO2e mean?",
+    "back": "Carbon dioxide equivalent: a common unit that expresses different greenhouse gases using their global-warming potentials over a specified time horizon."
+  },
+  {
+    "id": "sust-009",
+    "topic": "sustainability",
+    "front": "What is the difference between embodied and operational impacts?",
+    "back": "Embodied impacts arise from materials, manufacturing, construction, maintenance, and end-of-life; operational impacts arise while the asset is used. Whole-life comparisons consider both within a consistent boundary."
+  },
+  {
+    "id": "sust-010",
+    "topic": "sustainability",
+    "front": "What does infrastructure resilience mean?",
+    "back": "The ability of an infrastructure system to anticipate, withstand, adapt to, and recover from disruptions while maintaining essential functions."
+  },
+  {
+    "id": "sust-011",
+    "topic": "sustainability",
+    "front": "How do redundancy and reliability relate to resilience?",
+    "back": "Redundancy provides alternate capacity or pathways when a component fails. Reliability describes the likelihood that a system performs its required function under stated conditions. Redundancy can improve resilience but adds cost and may add embodied impacts."
+  },
+  {
+    "id": "sust-012",
+    "topic": "sustainability",
+    "front": "What is a common pitfall when comparing sustainability alternatives?",
+    "back": "Comparing unlike services or inconsistent boundaries—for example, comparing one product's manufacturing impacts with another product's full life cycle, or comparing energy savings without checking service levels and emissions factors."
   }
 ]
