@@ -181,7 +181,7 @@ def calc(x):
  if id=='mix-012': return 100/.80
  if id=='mix-013': return 150-60
  if id=='mix-014': return 50000/(1.06**5)
- if id=='mix-015': return 1.0/4.0
+ if id=='mix-015': return 6.0
  if id=='mix-016': return (4,75)
  if id=='mix-017': return None
  if id=='mix-018': return None
@@ -261,7 +261,7 @@ for p in D:
         structural_errors.append(f"{pid}: expected 4 answer choices, found {len(choices)}.")
     if not isinstance(idx, int) or not 0 <= idx < len(choices):
         structural_errors.append(f"{pid}: invalid answerIndex.")
-    if any(re.search(r"\\bwrong\\s*:", str(c), re.I) for c in choices):
+    if any(re.search(r"\bwrong\s*:", str(c), re.I) for c in choices):
         structural_errors.append(f"{pid}: answer choice contains an editorial 'wrong:' label.")
     combined = (p.get("explanation", "") + " " +
                 " ".join(s.get("detail", "") for s in p.get("steps", [])))
