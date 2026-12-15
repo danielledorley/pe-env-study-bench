@@ -28,7 +28,7 @@ If you'd rather keep it private, GitHub Pages works on private repos too if you'
 The NCEES PE Environmental specifications effective April 2026 organize the exam into six knowledge areas: Water (19–29 questions), Solid and Hazardous Waste (11–17), Sustainability (7–11), Air (13–20), Site Assessment and Remediation (13–20), and Environmental and Occupational Health (7–11). See the [official NCEES specifications](https://ncees.org/exams/pe-exam/environmental/).
 
 Study Bench currently organizes its materials into eight course-based topics plus Mixed PE practice. That organization is useful for learning, but it is not a one-to-one copy of the current NCEES blueprint. In particular:
-- **Sustainability is a coverage gap:** the current guide, flashcards, and problem bank do not contain a dedicated Sustainability unit.
+- **Sustainability now has a dedicated study unit:** its guide, flashcards, and practice questions cover resource conservation, life-cycle analysis, and resilience. This is an original study aid organized around the official specification, not a claim to reproduce every possible exam topic.
 - **Air and Solid/Hazardous Waste are combined for study navigation** even though NCEES lists them as separate knowledge areas.
 - **Water Resources, Water Treatment, and Wastewater are separate study topics** but all fall within NCEES's broader Water area.
 - **Project Management & Economics is a supporting, cross-cutting study topic**, not a separate named NCEES knowledge area.
@@ -37,7 +37,7 @@ The current bank is also multiple-choice practice, not a full exam simulator. NC
 
 ## Content
 
-Current repository counts: **298 flashcards**, **178 practice questions**, and **8 study-guide sections**. Mixed PE is a cross-topic problem set and does not currently have a separate guide or flashcard deck.
+Current repository counts: **310 flashcards**, **186 practice questions**, and **9 study-guide sections**. Mixed PE is a cross-topic problem set and does not currently have a separate guide or flashcard deck.
 Flashcards and problem sets are organized around the 8 folders from your course structure: Environmental Basics, Air and Solid Waste, Water Resources, Water Treatment, Wastewater, Site Assessment & Remediation, Environmental Health & Safety, and Project Management/Economics/Data Management.
 
 - **298 flashcards** — originally-written cards covering your course concepts, cards built from your own Quizlet study sets, and cards mined from the concepts covered in your Live Course folder (DNAPL/LNAPL, remediation technology types, Reynolds number, orifice discharge, Phase I/II ESA specifics, and more) — not copied text, just the underlying ideas rewritten fresh.
