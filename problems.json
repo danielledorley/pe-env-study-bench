@@ -151,24 +151,24 @@
     "explanation": "T = (80.3-32)/1.8+273.15 = 300 K. n=5/2=2.5 mol. V=nRT/P=2.5x0.08206x300/1=61.5 L, which is below the 65 L capacity.",
     "steps": [
       {
-        "title": "Convert temperature to Kelvin first",
-        "detail": "T = (80.3-32)/1.8 + 273.15 = 300 K - this step is easy to skip and is the whole trap here. The key relationship here is $PV=nRT$."
+        "title": "Convert temperature to Kelvin",
+        "detail": "T=(80.3−32)/1.8+273.15≈300 K. Use absolute temperature in the ideal gas law."
       },
       {
-        "title": "Convert mass to moles",
-        "detail": "n = 5.0/2 = 2.5 mol. The key relationship here is $n=m/MW$."
+        "title": "Convert hydrogen mass to moles",
+        "detail": "n=5.0 g ÷ 2.0 g/mol=2.5 mol H₂."
       },
       {
-        "title": "Solve for volume",
-        "detail": "V = nRT/P = 2.5 x 0.08206 x 300 / 1. The key relationship here is $PV=nRT$."
+        "title": "Solve the ideal gas law for volume",
+        "detail": "V=nRT/P=(2.5)(0.08206)(300)/1≈61.5 L."
       },
       {
-        "title": "Compare to capacity",
-        "detail": "102.6 L is more than the balloon's 65 L capacity. The key relationship here is $PV=nRT$."
+        "title": "Compare with the balloon capacity",
+        "detail": "61.5 L is less than the 65 L capacity, so the gas fits."
       },
       {
         "title": "Answer",
-        "detail": "The completed calculation gives $\\boxed{\\text{61.5 L - fits}}$ as the correct result."
+        "detail": "The volume is approximately 61.5 L; it fits."
       }
     ],
     "concept": "A gas sample responds to its amount of gas, temperature, volume, and pressure: warming or adding gas tends to expand the sample or raise its pressure, while a larger container lowers the pressure.",
@@ -5729,13 +5729,13 @@
     "difficulty": "hard",
     "question": "A channel has roughness n=0.030, hydraulic radius 1.5 ft, and slope 0.0025. What is the approximate velocity?",
     "choices": [
-      "0.18 ft/s",
+      "0.71 ft/s",
       "0.75 ft/s",
       "1.06 ft/s",
       "2.50 ft/s"
     ],
     "answerIndex": 2,
-    "explanation": "The velocity is approximately 1.06 ft/s.",
+    "explanation": "For U.S. customary units, v=(1.49/n)R^(2/3)S^(1/2)=(1.49/0.030)(1.5)^(2/3)(0.0025)^(1/2)=1.06 ft/s.",
     "concept": "Roughness, hydraulic radius, and slope are the recognition trio.",
     "steps": [
       {
@@ -5744,7 +5744,7 @@
       },
       {
         "title": "Calculate",
-        "detail": "$v=(1/0.030)(1.5)^{2/3}(0.0025)^{1/2}\\approx1.06\\,ft/s$. $\\boxed{v\\approx1.06\\,ft/s}$"
+        "detail": "$v=(1.49/0.030)(1.5)^{2/3}(0.0025)^{1/2}\\approx1.06\\,ft/s$. $\\boxed{v\\approx1.06\\,ft/s}$"
       }
     ],
     "shortcut": "Do not use pipe diameter in place of hydraulic radius.",
@@ -5842,12 +5842,12 @@
     "question": "A $75,000 cost occurs 3 years from now at 8% annual interest. What is its present worth?",
     "choices": [
       "$59,500",
-      "$66,140",
+      "$59,525",
       "$75,000",
       "$94,460"
     ],
     "answerIndex": 1,
-    "explanation": "The present worth is about $59,500.",
+    "explanation": "Present worth discounts a future cost: P=F/(1+i)^n=75,000/(1.08)^3=$59,525 (approximately).",
     "concept": "Moving a future value to today means dividing by the growth factor.",
     "steps": [
       {
@@ -5935,12 +5935,12 @@
     "concept": "Count half-lives before calculating.",
     "steps": [
       {
-        "title": "Recognize the time pattern",
-        "detail": "Eight years equals two half-lives of four years each."
+        "title": "Calculate the number of half-lives",
+        "detail": "8 years ÷ 4 years per half-life = 2 half-lives."
       },
       {
-        "title": "Apply the repeated reduction",
-        "detail": "After one half-life: 40 mg/L. After two: 20 mg/L. Wait: starting at 80, two half-lives gives $80(1/2)^2=20\\,mg/L$. $\\boxed{C=20\\,mg/L}$"
+        "title": "Apply the repeated halving",
+        "detail": "After 1 half-life: 80/2 = 40 mg/L. After 2 half-lives: 40/2 = 20 mg/L. Equivalently, C=80(1/2)^2=20 mg/L."
       }
     ],
     "shortcut": "Do not halve only once when two half-lives have elapsed.",
