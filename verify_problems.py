@@ -272,14 +272,6 @@ for c in cards:
         structural_errors.append(f"{c.get('id','<missing-id>')}: flashcard topic is not defined.")
 if set(guide) != topic_ids:
     structural_errors.append("Guide section IDs do not match topic IDs.")
-print("Flashcards:", len(cards), "| Topics:", len(topics), "| Guide sections:", len(guide))
-if structural_errors:
-    print("STRUCTURAL ERRORS")
-    for e in structural_errors:
-        print(" -", e)
-    raise SystemExit(1)
-print("All structural and cross-file checks passed.")
-
 # Static app wiring checks: every local file referenced by the page must exist.
 root = Path(__file__).resolve().parent
 html = (root / "index.html").read_text(encoding="utf-8")
@@ -292,3 +284,11 @@ if 'href="styles.css"' in html and not (root / "styles.css").is_file():
     structural_errors.append("index.html references a missing stylesheet.")
 if "228 flashcards" in (root / "README.md").read_text(encoding="utf-8") or "147 problems" in (root / "README.md").read_text(encoding="utf-8"):
     structural_errors.append("README content counts are stale.")
+
+print("Flashcards:", len(cards), "| Topics:", len(topics), "| Guide sections:", len(guide))
+if structural_errors:
+    print("STRUCTURAL / APP ERRORS")
+    for e in structural_errors:
+        print(" -", e)
+    raise SystemExit(1)
+print("All numerical, structural, cross-file, and app-wiring checks passed.")
