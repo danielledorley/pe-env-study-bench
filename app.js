@@ -527,6 +527,7 @@ function renderProblemSession() {
     </div>
     <div class="session-controls" style="margin-top:16px;">
       ${prob.hint ? '<button class="btn small" id="hint-btn">💡 Hint</button>' : ''}
+      ${(prob.formula || prob.concept || prob.shortcut || prob.gotcha) ? '<button class="btn small" id="deep-hint-btn">Formula &amp; deeper hint</button>' : ''}
       <button class="btn" id="next-question" style="display:none;">Next question →</button>
     </div>
   `;
@@ -538,6 +539,20 @@ function renderProblemSession() {
     hintBtn.addEventListener('click', () => {
       document.getElementById('hint-slot').innerHTML = `<div class="hint-box">💡 ${renderMath(prob.hint)}</div>`;
       hintBtn.style.display = 'none';
+    });
+  }
+
+  const deepHintBtn = document.getElementById('deep-hint-btn');
+  if (deepHintBtn) {
+    deepHintBtn.addEventListener('click', () => {
+      const sections = [
+        prob.formula ? `<div><strong>Formula</strong><div>${renderMath(prob.formula)}</div></div>` : '',
+        prob.concept ? `<div><strong>Why this works</strong><div>${renderMath(prob.concept)}</div></div>` : '',
+        prob.shortcut ? `<div><strong>How to approach it</strong><div>${renderMath(prob.shortcut)}</div></div>` : '',
+        prob.gotcha ? `<div><strong>Watch out</strong><div>${renderMath(prob.gotcha)}</div></div>` : ''
+      ].filter(Boolean).join('');
+      document.getElementById('hint-slot').innerHTML += `<div class="hint-box expanded-hint">${sections}</div>`;
+      deepHintBtn.style.display = 'none';
     });
   }
 }
